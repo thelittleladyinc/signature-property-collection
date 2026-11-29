@@ -79,11 +79,10 @@
 
   var ALERTS_ENDPOINT = (location.hostname.indexOf('signaturepropertycollection') === -1
     ? 'https://signaturepropertycollection.com' : '') + '/.netlify/functions/area-alerts';
-  // Full-MLS escape hatch for areas the IRES feed reaches thinly (resort
-  // markets especially): her RealScout agent search. Searches made there are
-  // visible to her as buyer activity, so an empty area is a tracked lead
-  // action instead of a dead end.
-  var REALSCOUT_URL = 'https://christinegwinnup.realscout.com/agent/search';
+  // 2026-11-29 (Christine: "remove outdated RealScout messaging"; buyers go to
+  // Lofty): an empty area no longer links to her RealScout search. It offers her
+  // Lofty home search for its towns (below), and "Ask Christine About This Area"
+  // always follows, so an empty area is still a lead action, not a dead end.
   // 2026-09-28: when the site's listings come from Lofty (build.py bakes
   // window.SPC_HOME_SEARCH = 'lofty' next to the map), this site holds only
   // Christine's own listings and her Lofty site is the home search. Then the
@@ -1292,11 +1291,12 @@
     html += '<button id="xm-dr-clear">Clear</button></div>' +
       // Only when the area came up empty: the full-MLS escape hatch, so a
       // thin-feed area (mountain towns especially) never reads as "no homes".
-      (r.listings.length ? '' :
+      // Her Lofty search only (it carries the full MLS for those towns); an area
+      // with no towns, or the site's own IRES backend, gets just the ask below.
+      (r.listings.length || !(LOFTY_SEARCH && r.towns.length) ? '' :
         '<div class="dr-actions" style="margin-top:8px"><a href="' +
-        (LOFTY_SEARCH && r.towns.length ? '/search-homes.html?' + q + '&noFloor=true' : REALSCOUT_URL) +
-        '"' + (LOFTY_SEARCH && r.towns.length ? '' : ' target="_blank" rel="noopener"') +
-        ' style="width:100%;text-align:center">' +
+        '/search-homes.html?' + q + '&noFloor=true' +
+        '" style="width:100%;text-align:center">' +
         'Search The Full MLS With Christine &rsaquo;</a></div>') +
       // The lead net. Every portal map converts attention into contacts;
       // this one converts it into a conversation with the person who
