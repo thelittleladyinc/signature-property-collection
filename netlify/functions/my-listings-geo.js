@@ -24,6 +24,7 @@ const { getStore } = require("@netlify/blobs");
 const { getBlobStore, MINE_LISTINGS_KEY, SYNC_STATE_KEY } = require("./lib/_mls-shared");
 const { idxGate, UNAVAILABLE_CACHE_CONTROL } = require("./lib/_idx-display");
 const { geocodeAddress } = require("./lib/_geocode");
+const { isLoftyPhoto, sizedPhoto, CARD_PHOTO_WIDTH } = require("./lib/_lofty-listings");
 
 const GEOCODE_STORE_NAME = "my-listings-geocode-cache";
 // Google's ceiling for cached Geocoding coordinates, not a tuning knob.
@@ -70,6 +71,24 @@ async function mapWithConcurrency(items, limit, worker) {
   return results;
 }
 
+// 2026-11-30 (Christine, on the Dec 1 newsletter previews: "these dont have all of
+// the good photos"). The newsletter reads her listings from this feed, and a card
+// in an email needs a cover photo an inbox can still fetch days later. Only a
+// permanent URL is offered: the Cloudinary copy the sync makes of her own
+// listings, else Lofty's photo (its image server keeps it). Never an MLS Grid
+// media URL, which expires within about two hours, and never this site's
+// listing-photo proxy, which spends MLS Grid calls on every open.
+function pinPhoto(l) {
+  if (!l) return null;
+  if (typeof l.cloudinaryPhoto === "string" && l.cloudinaryPhoto.indexOf("res.cloudinary.com") !== -1) {
+    return l.cloudinaryPhoto;
+  }
+  const first = Array.isArray(l.cloudinaryPhotos) ? l.cloudinaryPhotos[0] : null;
+  if (typeof first === "string" && first.indexOf("res.cloudinary.com") !== -1) return first;
+  if (isLoftyPhoto(l.photo)) return sizedPhoto(l.photo, CARD_PHOTO_WIDTH);
+  return null;
+}
+
 function toPin(l, geo) {
   return {
     listingId: l.listingId,
@@ -82,6 +101,7 @@ function toPin(l, geo) {
     status: l.status || null,
     propertyType: l.propertyType || null,
     url: l.listingId ? `/listing/${l.listingId}` : null,
+    photo: pinPhoto(l),
     lat: geo.lat,
     lng: geo.lng,
   };
@@ -180,3 +200,7 @@ exports.handler = async () => {
     return corsJson({ error: "exception", message: err && err.message, pins: [] }, "no-store");
   }
 };
+
+// For tests only.
+exports._pinPhoto = pinPhoto;
+exports._toPin = toPin;
