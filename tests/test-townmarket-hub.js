@@ -166,6 +166,13 @@ const cli = (tree, args, env) => exec(process.execPath, ["build/tools/town-marke
   const realNow = Date.parse(real.generated_at + "T12:00:00Z");
   check("the checks accept the file this site produces today (they are not stricter than the contract)",
     tool.validateHub(real, real, realNow) === null, tool.validateHub(real, real, realNow));
+  const residential = mkCurrent({ scope: "homes", towns: mkTowns(189) });
+  const homes = (n) => mkPayload({ scope: "homes", towns: mkTowns(n) });
+  check("189 residential towns allow at most nine missing towns", tool.validateHub(homes(180), residential, NOW) === null &&
+    /at most 9 fewer/.test(tool.validateHub(homes(179), residential, NOW)));
+  check("an unscoped feed cannot overwrite residential figures", /scope/.test(tool.validateHub(mkPayload({ towns: mkTowns(229) }), residential, NOW)));
+  check("a change of scope requires a reviewed baseline", /scope/.test(tool.validateHub(homes(189), mkCurrent({ towns: mkTowns(229) }), NOW)));
+  check("unknown scopes fail even on an empty installation", /scope/.test(tool.validateHub(mkPayload({ scope: "unknown" }), null, NOW)));
   check("a current answer is accepted", tool.validateHub(mkPayload(), mkCurrent(), NOW) === null);
   check("the same date as the committed file is accepted (a no-op)", tool.validateHub(mkPayload({ generated_at: "2026-10-01" }), mkCurrent(), NOW) === null);
   check("exactly 21 days old is accepted", tool.validateHub(mkPayload({ generated_at: "2026-09-15" }), null, NOW) === null);
