@@ -321,6 +321,11 @@ function validateHub(pub, current, now) {
       return `town "${city}" has no usable median_price_per_sqft`;
     }
   }
+  // Hub migration 0177 limits "homes" to residential listings. Mixing a
+  // previous all-property file with this series would compare different
+  // populations. Require an explicit reviewed baseline for any transition.
+  if (pub.scope !== undefined && pub.scope !== "homes") return "unknown town market scope";
+  if (current && current.scope !== pub.scope) return "town market scope differs from the committed baseline";
   const have = Object.keys(towns).length;
   const had = current && current.towns && typeof current.towns === "object" ? Object.keys(current.towns).length : 0;
   const allowed = Math.max(TOWN_COUNT_TOLERANCE_MIN, Math.floor(had * TOWN_COUNT_TOLERANCE));
@@ -334,7 +339,7 @@ const HUB_README = [
   "Per-town ACTIVE-inventory statistics, copied by",
   "build/tools/town-market-stats.js --source hub from the Seller Intelligence",
   "hub's GET /v1/market/towns: the hub computes them from its own copy of the",
-  "IRES MLS feed with the same rules as the Blobs path of that script.",
+  "IRES MLS feed. The homes scope counts residential listings only.",
   "",
   "DO NOT HAND-EDIT. Re-run the script instead — the whole point of this",
   "file is that nobody types a market number into this repo by hand.",
