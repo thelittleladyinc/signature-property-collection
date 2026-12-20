@@ -7,7 +7,7 @@
   "hi_there": false,
   "subject": "Still thinking about selling?",
   "file": "out/email/O2-01.html",
-  "chars": 25053
+  "chars": 25993
  },
  {
   "name": "O2-01-N",
@@ -17,7 +17,7 @@
   "hi_there": true,
   "subject": "Still thinking about selling?",
   "file": "out/email/O2-01-N.html",
-  "chars": 25041
+  "chars": 25981
  },
  {
   "name": "O2-02",
@@ -27,7 +27,7 @@
   "hi_there": false,
   "subject": "What your marketing should be able to show you",
   "file": "out/email/O2-02.html",
-  "chars": 7067
+  "chars": 7197
  },
  {
   "name": "O2-02-N",
@@ -37,7 +37,7 @@
   "hi_there": true,
   "subject": "What your marketing should be able to show you",
   "file": "out/email/O2-02-N.html",
-  "chars": 7055
+  "chars": 7185
  },
  {
   "name": "O2-03",
@@ -47,7 +47,7 @@
   "hi_there": false,
   "subject": "How I reach buyers before they start looking",
   "file": "out/email/O2-03.html",
-  "chars": 8272
+  "chars": 8418
  },
  {
   "name": "O2-03-N",
@@ -57,7 +57,7 @@
   "hi_there": true,
   "subject": "How I reach buyers before they start looking",
   "file": "out/email/O2-03-N.html",
-  "chars": 8260
+  "chars": 8406
  },
  {
   "name": "O2-04",
@@ -67,7 +67,7 @@
   "hi_there": false,
   "subject": "A price change should have a reason behind it",
   "file": "out/email/O2-04.html",
-  "chars": 6938
+  "chars": 7068
  },
  {
   "name": "O2-04-N",
@@ -77,7 +77,7 @@
   "hi_there": true,
   "subject": "A price change should have a reason behind it",
   "file": "out/email/O2-04-N.html",
-  "chars": 6926
+  "chars": 7056
  },
  {
   "name": "O2-05",
@@ -87,7 +87,7 @@
   "hi_there": false,
   "subject": "Your best feature shouldn't be photo 23",
   "file": "out/email/O2-05.html",
-  "chars": 8419
+  "chars": 8695
  },
  {
   "name": "O2-05-N",
@@ -97,7 +97,7 @@
   "hi_there": true,
   "subject": "Your best feature shouldn't be photo 23",
   "file": "out/email/O2-05-N.html",
-  "chars": 8407
+  "chars": 8683
  },
  {
   "name": "O2-06",
@@ -107,7 +107,7 @@
   "hi_there": false,
   "subject": "3 questions to ask any agent you interview",
   "file": "out/email/O2-06.html",
-  "chars": 10139
+  "chars": 10285
  },
  {
   "name": "O2-06-N",
@@ -117,7 +117,7 @@
   "hi_there": true,
   "subject": "3 questions to ask any agent you interview",
   "file": "out/email/O2-06-N.html",
-  "chars": 10127
+  "chars": 10273
  },
  {
   "name": "O2-07",
@@ -127,7 +127,7 @@
   "hi_there": false,
   "subject": "What buyer feedback is really telling you",
   "file": "out/email/O2-07.html",
-  "chars": 9234
+  "chars": 9364
  },
  {
   "name": "O2-07-N",
@@ -137,7 +137,7 @@
   "hi_there": true,
   "subject": "What buyer feedback is really telling you",
   "file": "out/email/O2-07-N.html",
-  "chars": 9222
+  "chars": 9352
  },
  {
   "name": "O2-08",
@@ -147,7 +147,7 @@
   "hi_there": false,
   "subject": "The square footage question that changes your value",
   "file": "out/email/O2-08.html",
-  "chars": 7090
+  "chars": 7220
  },
  {
   "name": "O2-08-N",
@@ -157,7 +157,7 @@
   "hi_there": true,
   "subject": "The square footage question that changes your value",
   "file": "out/email/O2-08-N.html",
-  "chars": 7078
+  "chars": 7208
  },
  {
   "name": "O2-09",
@@ -167,7 +167,7 @@
   "hi_there": false,
   "subject": "What the sale down the street really means",
   "file": "out/email/O2-09.html",
-  "chars": 9486
+  "chars": 9632
  },
  {
   "name": "O2-09-N",
@@ -177,7 +177,7 @@
   "hi_there": true,
   "subject": "What the sale down the street really means",
   "file": "out/email/O2-09-N.html",
-  "chars": 9474
+  "chars": 9620
  },
  {
   "name": "O2-10",
@@ -187,7 +187,7 @@
   "hi_there": false,
   "subject": "Please don't remodel the kitchen yet",
   "file": "out/email/O2-10.html",
-  "chars": 8500
+  "chars": 8630
  },
  {
   "name": "O2-10-N",
@@ -197,7 +197,7 @@
   "hi_there": true,
   "subject": "Please don't remodel the kitchen yet",
   "file": "out/email/O2-10-N.html",
-  "chars": 8488
+  "chars": 8618
  },
  {
   "name": "O2-11",
@@ -207,7 +207,7 @@
   "hi_there": false,
   "subject": "Which home would you compare yours to?",
   "file": "out/email/O2-11.html",
-  "chars": 6846
+  "chars": 6976
  },
  {
   "name": "O2-11-N",
@@ -217,7 +217,7 @@
   "hi_there": true,
   "subject": "Which home would you compare yours to?",
   "file": "out/email/O2-11-N.html",
-  "chars": 6834
+  "chars": 6964
  },
  {
   "name": "O3-01",
@@ -227,7 +227,7 @@
   "hi_there": false,
   "subject": "Still thinking about selling?",
   "file": "out/email/O3-01.html",
-  "chars": 25380
+  "chars": 26320
  },
  {
   "name": "O3-01-N",
@@ -237,7 +237,7 @@
   "hi_there": true,
   "subject": "Still thinking about selling?",
   "file": "out/email/O3-01-N.html",
-  "chars": 25368
+  "chars": 26308
  },
  {
   "name": "O3-02",
@@ -247,7 +247,7 @@
   "hi_there": false,
   "subject": "I made two videos to sell one home",
   "file": "out/email/O3-02.html",
-  "chars": 8095
+  "chars": 8371
  },
  {
   "name": "O3-02-N",
@@ -257,7 +257,7 @@
   "hi_there": true,
   "subject": "I made two videos to sell one home",
   "file": "out/email/O3-02-N.html",
-  "chars": 8083
+  "chars": 8359
  },
  {
   "name": "O3-03",
@@ -267,7 +267,7 @@
   "hi_there": false,
   "subject": "What I'd want to know every week",
   "file": "out/email/O3-03.html",
-  "chars": 6927
+  "chars": 7057
  },
  {
   "name": "O3-03-N",
@@ -277,7 +277,7 @@
   "hi_there": true,
   "subject": "What I'd want to know every week",
   "file": "out/email/O3-03-N.html",
-  "chars": 6915
+  "chars": 7045
  },
  {
   "name": "O3-04",
@@ -287,7 +287,7 @@
   "hi_there": false,
   "subject": "Before you reconsider your price",
   "file": "out/email/O3-04.html",
-  "chars": 7097
+  "chars": 7227
  },
  {
   "name": "O3-04-N",
@@ -297,7 +297,7 @@
   "hi_there": true,
   "subject": "Before you reconsider your price",
   "file": "out/email/O3-04-N.html",
-  "chars": 7085
+  "chars": 7215
  },
  {
   "name": "O3-05",
@@ -307,7 +307,7 @@
   "hi_there": false,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/O3-05.html",
-  "chars": 6706
+  "chars": 6836
  },
  {
   "name": "O3-05-N",
@@ -317,7 +317,7 @@
   "hi_there": true,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/O3-05-N.html",
-  "chars": 6694
+  "chars": 6824
  },
  {
   "name": "O3-06",
@@ -327,7 +327,7 @@
   "hi_there": false,
   "subject": "What should change before you list again",
   "file": "out/email/O3-06.html",
-  "chars": 10123
+  "chars": 10269
  },
  {
   "name": "O3-06-N",
@@ -337,7 +337,7 @@
   "hi_there": true,
   "subject": "What should change before you list again",
   "file": "out/email/O3-06-N.html",
-  "chars": 10111
+  "chars": 10257
  },
  {
   "name": "O3-07",
@@ -347,7 +347,7 @@
   "hi_there": false,
   "subject": "What your showings revealed",
   "file": "out/email/O3-07.html",
-  "chars": 7221
+  "chars": 7351
  },
  {
   "name": "O3-07-N",
@@ -357,7 +357,7 @@
   "hi_there": true,
   "subject": "What your showings revealed",
   "file": "out/email/O3-07-N.html",
-  "chars": 7209
+  "chars": 7339
  },
  {
   "name": "O3-08",
@@ -367,7 +367,7 @@
   "hi_there": false,
   "subject": "The closest sale may be the wrong comparison",
   "file": "out/email/O3-08.html",
-  "chars": 7817
+  "chars": 7963
  },
  {
   "name": "O3-08-N",
@@ -377,7 +377,7 @@
   "hi_there": true,
   "subject": "The closest sale may be the wrong comparison",
   "file": "out/email/O3-08-N.html",
-  "chars": 7805
+  "chars": 7951
  },
  {
   "name": "O3-09",
@@ -387,7 +387,7 @@
   "hi_there": false,
   "subject": "What the sold price doesn't tell you",
   "file": "out/email/O3-09.html",
-  "chars": 7713
+  "chars": 7859
  },
  {
   "name": "O3-09-N",
@@ -397,7 +397,7 @@
   "hi_there": true,
   "subject": "What the sold price doesn't tell you",
   "file": "out/email/O3-09-N.html",
-  "chars": 7701
+  "chars": 7847
  },
  {
   "name": "O3-10",
@@ -407,7 +407,7 @@
   "hi_there": false,
   "subject": "Would you spend $15,000 to make $10,000?",
   "file": "out/email/O3-10.html",
-  "chars": 8872
+  "chars": 9002
  },
  {
   "name": "O3-10-N",
@@ -417,7 +417,7 @@
   "hi_there": true,
   "subject": "Would you spend $15,000 to make $10,000?",
   "file": "out/email/O3-10-N.html",
-  "chars": 8860
+  "chars": 8990
  },
  {
   "name": "O3-11",
@@ -427,7 +427,7 @@
   "hi_there": false,
   "subject": "What would be hardest to replace?",
   "file": "out/email/O3-11.html",
-  "chars": 6763
+  "chars": 6893
  },
  {
   "name": "O3-11-N",
@@ -437,6 +437,6 @@
   "hi_there": true,
   "subject": "What would be hardest to replace?",
   "file": "out/email/O3-11-N.html",
-  "chars": 6751
+  "chars": 6881
  }
 ]
