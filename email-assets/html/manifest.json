@@ -207,7 +207,7 @@
   "hi_there": false,
   "subject": "Which home would you compare yours to?",
   "file": "out/email/E2-11.html",
-  "chars": 11157
+  "chars": 11218
  },
  {
   "name": "E2-11-N",
@@ -217,7 +217,7 @@
   "hi_there": true,
   "subject": "Which home would you compare yours to?",
   "file": "out/email/E2-11-N.html",
-  "chars": 11145
+  "chars": 11206
  },
  {
   "name": "E3-01",
@@ -427,7 +427,7 @@
   "hi_there": false,
   "subject": "What would be hardest to replace?",
   "file": "out/email/E3-11.html",
-  "chars": 11396
+  "chars": 11409
  },
  {
   "name": "E3-11-N",
@@ -437,6 +437,6 @@
   "hi_there": true,
   "subject": "What would be hardest to replace?",
   "file": "out/email/E3-11-N.html",
-  "chars": 11384
+  "chars": 11397
  }
 ]
