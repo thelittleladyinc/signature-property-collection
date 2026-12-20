@@ -27,7 +27,7 @@
   "hi_there": false,
   "subject": "What your marketing should be able to show you",
   "file": "out/email/E2-02.html",
-  "chars": 8274
+  "chars": 8334
  },
  {
   "name": "E2-02-N",
@@ -37,7 +37,7 @@
   "hi_there": true,
   "subject": "What your marketing should be able to show you",
   "file": "out/email/E2-02-N.html",
-  "chars": 8262
+  "chars": 8322
  },
  {
   "name": "E2-03",
@@ -287,7 +287,7 @@
   "hi_there": false,
   "subject": "Before you reconsider your price",
   "file": "out/email/E3-04.html",
-  "chars": 8278
+  "chars": 8345
  },
  {
   "name": "E3-04-N",
@@ -297,7 +297,7 @@
   "hi_there": true,
   "subject": "Before you reconsider your price",
   "file": "out/email/E3-04-N.html",
-  "chars": 8266
+  "chars": 8333
  },
  {
   "name": "E3-05",
