@@ -27,7 +27,7 @@
   "hi_there": false,
   "subject": "What your marketing should be able to show you",
   "file": "out/email/O2-02.html",
-  "chars": 7197
+  "chars": 7198
  },
  {
   "name": "O2-02-N",
@@ -37,7 +37,7 @@
   "hi_there": true,
   "subject": "What your marketing should be able to show you",
   "file": "out/email/O2-02-N.html",
-  "chars": 7185
+  "chars": 7186
  },
  {
   "name": "O2-03",
