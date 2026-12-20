@@ -67,7 +67,7 @@
   "hi_there": false,
   "subject": "A price change should have a reason behind it",
   "file": "out/email/E2-04.html",
-  "chars": 13758
+  "chars": 13766
  },
  {
   "name": "E2-04-N",
@@ -77,7 +77,7 @@
   "hi_there": true,
   "subject": "A price change should have a reason behind it",
   "file": "out/email/E2-04-N.html",
-  "chars": 13746
+  "chars": 13754
  },
  {
   "name": "E2-05",
@@ -287,7 +287,7 @@
   "hi_there": false,
   "subject": "Before you reconsider your price",
   "file": "out/email/E3-04.html",
-  "chars": 14071
+  "chars": 14079
  },
  {
   "name": "E3-04-N",
@@ -297,7 +297,7 @@
   "hi_there": true,
   "subject": "Before you reconsider your price",
   "file": "out/email/E3-04-N.html",
-  "chars": 14059
+  "chars": 14067
  },
  {
   "name": "E3-05",
