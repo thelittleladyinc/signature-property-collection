@@ -15,10 +15,11 @@ BODY = [
 ]
 # The log cabin video's default thumbnail is the old "Proudly Presents" curtain card; frame 2 shows the land.
 THUMB = {'XzmrJS3zUI0': 'hq2'}
-BAND = 'Three properties, filmed for the land.'
-VIDS = [('5W3w3-0U4eg', '35 acres outside Nunn'), ('XzmrJS3zUI0', 'A log cabin on 10 acres near Cheyenne'), ('dCyU9WVBNZ0', '45 acres in Carr, sold')]
+BAND = 'Two properties, filmed for the land.'
+# Christine, Dec 20 12:31 PM MT: take the Cheyenne log cabin out of her emails.
+VIDS = [('5W3w3-0U4eg', '35 acres outside Nunn'), ('dCyU9WVBNZ0', '45 acres in Carr, sold')]
 REPLY = 'How many acres do you have, and what&rsquo;s on them? Reply and tell me what you&rsquo;d want a buyer to see first.'
-STAT = ('4,300+', 'views on these three land videos')
+STAT = ('2,600+', 'views on these two land videos')
 PS = ' If there&rsquo;s equipment, animals or a shop full of things you&rsquo;d leave behind, tell me early. On land, what stays can matter to a buyer as much as the house.'
 
 def one(pat, repl, s, flags=re.S):
@@ -47,10 +48,8 @@ def build(tpl, code, hi_there):
         return (f'<div style="display: inline-block; width: 100%; max-width: {w + pad[1]}px; vertical-align: top; font-size: 16px; box-sizing: border-box; padding: 0 {pad[1]}px 20px 0">'
                 f'<a href="{u(v)}" target="_blank" style="text-decoration: none"><img src="https://i.ytimg.com/vi/{v}/{THUMB.get(v, 'hqdefault')}.jpg" width="{w}" height="{h}" alt="{t}" style="display: block; width: 100%; max-width: {w}px; height: auto; border: 0"></a>'
                 f'<a href="{u(v)}" target="_blank" style="display: block; padding-top: 12px; {cap_style}; font-size: {fs}px">&#9654; {t}</a></div>')
-    (v1, t1), (v2, t2), (v3, t3) = VIDS
     band = (f'<p style="margin: 0 0 20px; font-family: Georgia, \'Times New Roman\', serif; font-size: 22px; line-height: 1.35; color: #FFFFFF">{BAND}</p>'
-            f'<div style="font-size: 0; text-align: left">{vid(v1, t1, 536, 302, 18, (0, 0))}</div>'
-            f'<div style="font-size: 0; text-align: left">{vid(v2, t2, 256, 144, 15, (0, 24))}{vid(v3, t3, 256, 144, 15, (0, 0))}</div>')
+            + ''.join(f'<div style="font-size: 0; text-align: left">{vid(v, t, 536, 302, 18, (0, 0))}</div>' for v, t in VIDS))
     s = one(r'(<td style="background-color: #(?:0A0A0A|141415); padding: 36px 32px">).*?(</td></tr>)', lambda m: m.group(1) + band + m.group(2), s)
     s = one(r'(font-size: 22px; line-height: 1\.3; color: #(?:0A0A0A|141415)">)[^<]*(?:<[^/][^>]*>[^<]*</[^>]*>[^<]*)*(</td>)', lambda m: m.group(1) + REPLY + m.group(2), s)
     s = one(r'(white-space: nowrap">)[^<]*(</td><td[^>]*>)[^<]*(</td>)', lambda m: m.group(1) + STAT[0] + m.group(2) + STAT[1] + m.group(3), s)
