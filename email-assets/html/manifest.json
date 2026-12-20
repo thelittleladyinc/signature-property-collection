@@ -27,7 +27,7 @@
   "hi_there": false,
   "subject": "What your marketing should be able to show you",
   "file": "out/email/E2-02.html",
-  "chars": 7197
+  "chars": 8274
  },
  {
   "name": "E2-02-N",
@@ -37,7 +37,7 @@
   "hi_there": true,
   "subject": "What your marketing should be able to show you",
   "file": "out/email/E2-02-N.html",
-  "chars": 7185
+  "chars": 8262
  },
  {
   "name": "E2-03",
@@ -67,7 +67,7 @@
   "hi_there": false,
   "subject": "A price change should have a reason behind it",
   "file": "out/email/E2-04.html",
-  "chars": 7067
+  "chars": 8153
  },
  {
   "name": "E2-04-N",
@@ -77,7 +77,7 @@
   "hi_there": true,
   "subject": "A price change should have a reason behind it",
   "file": "out/email/E2-04-N.html",
-  "chars": 7055
+  "chars": 8141
  },
  {
   "name": "E2-05",
@@ -127,7 +127,7 @@
   "hi_there": false,
   "subject": "What buyer feedback is really telling you",
   "file": "out/email/E2-07.html",
-  "chars": 9706
+  "chars": 10841
  },
  {
   "name": "E2-07-N",
@@ -137,7 +137,7 @@
   "hi_there": true,
   "subject": "What buyer feedback is really telling you",
   "file": "out/email/E2-07-N.html",
-  "chars": 9694
+  "chars": 10829
  },
  {
   "name": "E2-08",
@@ -147,7 +147,7 @@
   "hi_there": false,
   "subject": "The square footage question that changes your value",
   "file": "out/email/E2-08.html",
-  "chars": 7330
+  "chars": 9500
  },
  {
   "name": "E2-08-N",
@@ -157,7 +157,7 @@
   "hi_there": true,
   "subject": "The square footage question that changes your value",
   "file": "out/email/E2-08-N.html",
-  "chars": 7318
+  "chars": 9488
  },
  {
   "name": "E2-09",
@@ -187,7 +187,7 @@
   "hi_there": false,
   "subject": "Please don't remodel the kitchen yet",
   "file": "out/email/E2-10.html",
-  "chars": 9049
+  "chars": 10180
  },
  {
   "name": "E2-10-N",
@@ -197,7 +197,7 @@
   "hi_there": true,
   "subject": "Please don't remodel the kitchen yet",
   "file": "out/email/E2-10-N.html",
-  "chars": 9037
+  "chars": 10168
  },
  {
   "name": "E2-11",
@@ -207,7 +207,7 @@
   "hi_there": false,
   "subject": "Which home would you compare yours to?",
   "file": "out/email/E2-11.html",
-  "chars": 6976
+  "chars": 8085
  },
  {
   "name": "E2-11-N",
@@ -217,7 +217,7 @@
   "hi_there": true,
   "subject": "Which home would you compare yours to?",
   "file": "out/email/E2-11-N.html",
-  "chars": 6964
+  "chars": 8073
  },
  {
   "name": "E3-01",
@@ -267,7 +267,7 @@
   "hi_there": false,
   "subject": "What I'd want to know every week",
   "file": "out/email/E3-03.html",
-  "chars": 7057
+  "chars": 8210
  },
  {
   "name": "E3-03-N",
@@ -277,7 +277,7 @@
   "hi_there": true,
   "subject": "What I'd want to know every week",
   "file": "out/email/E3-03-N.html",
-  "chars": 7045
+  "chars": 8198
  },
  {
   "name": "E3-04",
@@ -287,7 +287,7 @@
   "hi_there": false,
   "subject": "Before you reconsider your price",
   "file": "out/email/E3-04.html",
-  "chars": 7227
+  "chars": 8278
  },
  {
   "name": "E3-04-N",
@@ -297,7 +297,7 @@
   "hi_there": true,
   "subject": "Before you reconsider your price",
   "file": "out/email/E3-04-N.html",
-  "chars": 7215
+  "chars": 8266
  },
  {
   "name": "E3-05",
@@ -307,7 +307,7 @@
   "hi_there": false,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/E3-05.html",
-  "chars": 9299
+  "chars": 10342
  },
  {
   "name": "E3-05-N",
@@ -317,7 +317,7 @@
   "hi_there": true,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/E3-05-N.html",
-  "chars": 9287
+  "chars": 10330
  },
  {
   "name": "E3-06",
@@ -347,7 +347,7 @@
   "hi_there": false,
   "subject": "What your showings revealed",
   "file": "out/email/E3-07.html",
-  "chars": 7351
+  "chars": 8482
  },
  {
   "name": "E3-07-N",
@@ -357,7 +357,7 @@
   "hi_there": true,
   "subject": "What your showings revealed",
   "file": "out/email/E3-07-N.html",
-  "chars": 7339
+  "chars": 8470
  },
  {
   "name": "E3-08",
@@ -407,7 +407,7 @@
   "hi_there": false,
   "subject": "Would you spend $15,000 to make $10,000?",
   "file": "out/email/E3-10.html",
-  "chars": 9001
+  "chars": 10085
  },
  {
   "name": "E3-10-N",
@@ -417,7 +417,7 @@
   "hi_there": true,
   "subject": "Would you spend $15,000 to make $10,000?",
   "file": "out/email/E3-10-N.html",
-  "chars": 8989
+  "chars": 10073
  },
  {
   "name": "E3-11",
@@ -427,7 +427,7 @@
   "hi_there": false,
   "subject": "What would be hardest to replace?",
   "file": "out/email/E3-11.html",
-  "chars": 7187
+  "chars": 8315
  },
  {
   "name": "E3-11-N",
@@ -437,6 +437,6 @@
   "hi_there": true,
   "subject": "What would be hardest to replace?",
   "file": "out/email/E3-11-N.html",
-  "chars": 7175
+  "chars": 8303
  }
 ]
