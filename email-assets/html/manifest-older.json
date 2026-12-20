@@ -7,7 +7,7 @@
   "hi_there": false,
   "subject": "Still thinking about selling?",
   "file": "out/email/O2-01.html",
-  "chars": 25993
+  "chars": 26261
  },
  {
   "name": "O2-01-N",
@@ -17,7 +17,7 @@
   "hi_there": true,
   "subject": "Still thinking about selling?",
   "file": "out/email/O2-01-N.html",
-  "chars": 25981
+  "chars": 26249
  },
  {
   "name": "O2-02",
@@ -107,7 +107,7 @@
   "hi_there": false,
   "subject": "3 questions to ask any agent you interview",
   "file": "out/email/O2-06.html",
-  "chars": 14291
+  "chars": 14559
  },
  {
   "name": "O2-06-N",
@@ -117,7 +117,7 @@
   "hi_there": true,
   "subject": "3 questions to ask any agent you interview",
   "file": "out/email/O2-06-N.html",
-  "chars": 14279
+  "chars": 14547
  },
  {
   "name": "O2-07",
@@ -227,7 +227,7 @@
   "hi_there": false,
   "subject": "Still thinking about selling?",
   "file": "out/email/O3-01.html",
-  "chars": 26320
+  "chars": 26588
  },
  {
   "name": "O3-01-N",
@@ -237,7 +237,7 @@
   "hi_there": true,
   "subject": "Still thinking about selling?",
   "file": "out/email/O3-01-N.html",
-  "chars": 26308
+  "chars": 26576
  },
  {
   "name": "O3-02",
@@ -327,7 +327,7 @@
   "hi_there": false,
   "subject": "What should change before you list again",
   "file": "out/email/O3-06.html",
-  "chars": 16062
+  "chars": 16330
  },
  {
   "name": "O3-06-N",
@@ -337,7 +337,7 @@
   "hi_there": true,
   "subject": "What should change before you list again",
   "file": "out/email/O3-06-N.html",
-  "chars": 16050
+  "chars": 16318
  },
  {
   "name": "O3-07",

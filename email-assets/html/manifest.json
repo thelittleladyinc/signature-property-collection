@@ -7,7 +7,7 @@
   "hi_there": false,
   "subject": "A lower price isn't always the answer",
   "file": "out/email/E2-01.html",
-  "chars": 25822
+  "chars": 26089
  },
  {
   "name": "E2-01-N",
@@ -17,7 +17,7 @@
   "hi_there": true,
   "subject": "A lower price isn't always the answer",
   "file": "out/email/E2-01-N.html",
-  "chars": 25810
+  "chars": 26077
  },
  {
   "name": "E2-02",
@@ -107,7 +107,7 @@
   "hi_there": false,
   "subject": "3 questions to ask any agent you interview",
   "file": "out/email/E2-06.html",
-  "chars": 14286
+  "chars": 14553
  },
  {
   "name": "E2-06-N",
@@ -117,7 +117,7 @@
   "hi_there": true,
   "subject": "3 questions to ask any agent you interview",
   "file": "out/email/E2-06-N.html",
-  "chars": 14274
+  "chars": 14541
  },
  {
   "name": "E2-07",
@@ -227,7 +227,7 @@
   "hi_there": false,
   "subject": "A private second look at your property",
   "file": "out/email/E3-01.html",
-  "chars": 26038
+  "chars": 26305
  },
  {
   "name": "E3-01-N",
@@ -237,7 +237,7 @@
   "hi_there": true,
   "subject": "A private second look at your property",
   "file": "out/email/E3-01-N.html",
-  "chars": 26026
+  "chars": 26293
  },
  {
   "name": "E3-02",
@@ -327,7 +327,7 @@
   "hi_there": false,
   "subject": "What should change before you list again",
   "file": "out/email/E3-06.html",
-  "chars": 16052
+  "chars": 16319
  },
  {
   "name": "E3-06-N",
@@ -337,7 +337,7 @@
   "hi_there": true,
   "subject": "What should change before you list again",
   "file": "out/email/E3-06-N.html",
-  "chars": 16040
+  "chars": 16307
  },
  {
   "name": "E3-07",
