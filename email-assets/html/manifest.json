@@ -107,7 +107,7 @@
   "hi_there": false,
   "subject": "3 questions to ask any agent you interview",
   "file": "out/email/E2-06.html",
-  "chars": 10282
+  "chars": 11209
  },
  {
   "name": "E2-06-N",
@@ -117,7 +117,7 @@
   "hi_there": true,
   "subject": "3 questions to ask any agent you interview",
   "file": "out/email/E2-06-N.html",
-  "chars": 10270
+  "chars": 11197
  },
  {
   "name": "E2-07",
@@ -127,7 +127,7 @@
   "hi_there": false,
   "subject": "What buyer feedback is really telling you",
   "file": "out/email/E2-07.html",
-  "chars": 9364
+  "chars": 9706
  },
  {
   "name": "E2-07-N",
@@ -137,7 +137,7 @@
   "hi_there": true,
   "subject": "What buyer feedback is really telling you",
   "file": "out/email/E2-07-N.html",
-  "chars": 9352
+  "chars": 9694
  },
  {
   "name": "E2-08",
@@ -147,7 +147,7 @@
   "hi_there": false,
   "subject": "The square footage question that changes your value",
   "file": "out/email/E2-08.html",
-  "chars": 7220
+  "chars": 7330
  },
  {
   "name": "E2-08-N",
@@ -157,7 +157,7 @@
   "hi_there": true,
   "subject": "The square footage question that changes your value",
   "file": "out/email/E2-08-N.html",
-  "chars": 7208
+  "chars": 7318
  },
  {
   "name": "E2-09",
@@ -167,7 +167,7 @@
   "hi_there": false,
   "subject": "What the sale down the street really means",
   "file": "out/email/E2-09.html",
-  "chars": 9629
+  "chars": 10725
  },
  {
   "name": "E2-09-N",
@@ -177,7 +177,7 @@
   "hi_there": true,
   "subject": "What the sale down the street really means",
   "file": "out/email/E2-09-N.html",
-  "chars": 9617
+  "chars": 10713
  },
  {
   "name": "E2-10",
@@ -187,7 +187,7 @@
   "hi_there": false,
   "subject": "Please don't remodel the kitchen yet",
   "file": "out/email/E2-10.html",
-  "chars": 8629
+  "chars": 9049
  },
  {
   "name": "E2-10-N",
@@ -197,7 +197,7 @@
   "hi_there": true,
   "subject": "Please don't remodel the kitchen yet",
   "file": "out/email/E2-10-N.html",
-  "chars": 8617
+  "chars": 9037
  },
  {
   "name": "E2-11",
@@ -307,7 +307,7 @@
   "hi_there": false,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/E3-05.html",
-  "chars": 6836
+  "chars": 9299
  },
  {
   "name": "E3-05-N",
@@ -317,7 +317,7 @@
   "hi_there": true,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/E3-05-N.html",
-  "chars": 6824
+  "chars": 9287
  },
  {
   "name": "E3-06",
@@ -367,7 +367,7 @@
   "hi_there": false,
   "subject": "The closest sale may be the wrong comparison",
   "file": "out/email/E3-08.html",
-  "chars": 7961
+  "chars": 8316
  },
  {
   "name": "E3-08-N",
@@ -377,7 +377,7 @@
   "hi_there": true,
   "subject": "The closest sale may be the wrong comparison",
   "file": "out/email/E3-08-N.html",
-  "chars": 7949
+  "chars": 8304
  },
  {
   "name": "E3-09",
@@ -387,7 +387,7 @@
   "hi_there": false,
   "subject": "What the sold price doesn't tell you",
   "file": "out/email/E3-09.html",
-  "chars": 7856
+  "chars": 10798
  },
  {
   "name": "E3-09-N",
@@ -397,7 +397,7 @@
   "hi_there": true,
   "subject": "What the sold price doesn't tell you",
   "file": "out/email/E3-09-N.html",
-  "chars": 7844
+  "chars": 10786
  },
  {
   "name": "E3-10",
@@ -427,7 +427,7 @@
   "hi_there": false,
   "subject": "What would be hardest to replace?",
   "file": "out/email/E3-11.html",
-  "chars": 6893
+  "chars": 7187
  },
  {
   "name": "E3-11-N",
@@ -437,6 +437,6 @@
   "hi_there": true,
   "subject": "What would be hardest to replace?",
   "file": "out/email/E3-11-N.html",
-  "chars": 6881
+  "chars": 7175
  }
 ]
