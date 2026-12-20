@@ -7,7 +7,7 @@
   "hi_there": false,
   "subject": "A lower price isn't always the answer",
   "file": "out/email/E2-01.html",
-  "chars": 24883
+  "chars": 24882
  },
  {
   "name": "E2-01-N",
@@ -17,7 +17,7 @@
   "hi_there": true,
   "subject": "A lower price isn't always the answer",
   "file": "out/email/E2-01-N.html",
-  "chars": 24871
+  "chars": 24870
  },
  {
   "name": "E2-02",

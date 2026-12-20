@@ -7,7 +7,7 @@
   "hi_there": false,
   "subject": "Still thinking about selling?",
   "file": "out/email/O2-01.html",
-  "chars": 25174
+  "chars": 25053
  },
  {
   "name": "O2-01-N",
@@ -17,7 +17,7 @@
   "hi_there": true,
   "subject": "Still thinking about selling?",
   "file": "out/email/O2-01-N.html",
-  "chars": 25162
+  "chars": 25041
  },
  {
   "name": "O2-02",
@@ -227,7 +227,7 @@
   "hi_there": false,
   "subject": "Still thinking about selling?",
   "file": "out/email/O3-01.html",
-  "chars": 25492
+  "chars": 25380
  },
  {
   "name": "O3-01-N",
@@ -237,7 +237,7 @@
   "hi_there": true,
   "subject": "Still thinking about selling?",
   "file": "out/email/O3-01-N.html",
-  "chars": 25480
+  "chars": 25368
  },
  {
   "name": "O3-02",
