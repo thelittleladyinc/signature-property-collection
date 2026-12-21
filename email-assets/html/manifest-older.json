@@ -137,8 +137,8 @@
   "no": 7,
   "day": 12,
   "hi_there": false,
-  "subject": "3 questions to ask any agent you interview",
-  "match_subject": null,
+  "subject": "3 questions to ask me before we work together",
+  "match_subject": "3 questions to ask any agent you interview",
   "file": "out/email/O2-07.html",
   "chars": 14625
  },
@@ -148,8 +148,8 @@
   "no": 7,
   "day": 12,
   "hi_there": true,
-  "subject": "3 questions to ask any agent you interview",
-  "match_subject": null,
+  "subject": "3 questions to ask me before we work together",
+  "match_subject": "3 questions to ask any agent you interview",
   "file": "out/email/O2-07-N.html",
   "chars": 14613
  },
