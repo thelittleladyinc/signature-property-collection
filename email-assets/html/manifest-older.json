@@ -52,7 +52,7 @@
   "subject": "What I'd do first for your home",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/O2-03.html",
-  "chars": 16946
+  "chars": 16863
  },
  {
   "name": "O2-03-N",
@@ -63,7 +63,7 @@
   "subject": "What I'd do first for your home",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/O2-03-N.html",
-  "chars": 16934
+  "chars": 16851
  },
  {
   "name": "O2-04",
@@ -316,7 +316,7 @@
   "subject": "What I'd do first for your property",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/O3-03.html",
-  "chars": 17080
+  "chars": 16993
  },
  {
   "name": "O3-03-N",
@@ -327,7 +327,7 @@
   "subject": "What I'd do first for your property",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/O3-03-N.html",
-  "chars": 17068
+  "chars": 16981
  },
  {
   "name": "O3-04",
