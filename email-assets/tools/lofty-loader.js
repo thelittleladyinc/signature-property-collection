@@ -24,22 +24,23 @@
     const list = window.__man.filter(m => m.plan === planKey && !!m.hi_there === !!hi && (!only || only.includes(m.no))).sort((a, b) => a.no - b.no);
     for (const t of list) {
       try {
-        const nodes = window.__nodeBySubject(t.subject);
+        let want = t.match_subject || t.subject; let nodes = window.__nodeBySubject(want); if (nodes.length === 0 && t.match_subject) { want = t.subject; nodes = window.__nodeBySubject(want); }
         if (nodes.length !== 1) { res.bad.push(t.no + ': ' + nodes.length + ' nodes for ' + t.subject); continue; }
         const html = await window.__fetchRaw('html/' + t.name + '.html').then(r => r.text());
         const o = await window.__openEl(nodes[0]); if (o !== 'opened') { res.bad.push(t.no + ':' + o); continue; }
-        let p = await window.__waitPanel(t.subject); if (!p) { await window.__openEl(nodes[0]); p = await window.__waitPanel(t.subject); } if (!p) { res.bad.push(t.no + ': panel never showed'); continue; }
-        if (window.__same(p.d, html)) { res.ok.push(t.no + ': same'); continue; }
+        let p = await window.__waitPanel(want); if (!p) { await window.__openEl(nodes[0]); p = await window.__waitPanel(want); } if (!p) { res.bad.push(t.no + ': panel never showed'); continue; }
+        const subjOk = norm(p.s.value) === norm(t.subject); if (subjOk && window.__same(p.d, html)) { res.ok.push(t.no + ': same'); continue; }
+        if (!subjOk) { const setter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set; setter.call(p.s, t.subject); p.s.dispatchEvent(new Event('input', { bubbles: true })); p.s.dispatchEvent(new Event('change', { bubbles: true })); await sleep(300); }
         p.ed.setData(html); await sleep(900);
         const now = p.ed.getData(); lastData = now;
         const okBody = window.__same(now, html);
         const sv = window.__panelSave(); if (!sv) { res.bad.push(t.no + ': no save'); continue; }
         sv.click(); await sleep(1800); res.changed++;
-        res.ok.push(t.no + ': replaced' + (okBody ? '' : ' BODY?'));
+        res.ok.push(t.no + ': replaced' + (okBody ? '' : ' BODY?') + (subjOk ? '' : ' +subject'));
       } catch (e) { res.bad.push(t.no + ':' + (e && e.message)); }
     }
     res.done = true; return res;
   };
   window.__go = async (planKey, hi, only) => { for (let i = 0; i < 40 && window.__emailNodes().length < 13; i++) await sleep(500); if (!window.__man) await window.__loadMan(); return window.__syncPlan(planKey, hi, only); };
-  return 'v8 ready, nodes ' + window.__emailNodes().length;
+  return 'v9 ready, nodes ' + window.__emailNodes().length;
 })()

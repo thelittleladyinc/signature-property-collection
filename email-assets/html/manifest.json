@@ -6,8 +6,9 @@
   "day": 0,
   "hi_there": false,
   "subject": "A lower price isn't always the answer",
+  "match_subject": null,
   "file": "out/email/E2-01.html",
-  "chars": 27458
+  "chars": 27487
  },
  {
   "name": "E2-01-N",
@@ -16,8 +17,9 @@
   "day": 0,
   "hi_there": true,
   "subject": "A lower price isn't always the answer",
+  "match_subject": null,
   "file": "out/email/E2-01-N.html",
-  "chars": 27446
+  "chars": 27475
  },
  {
   "name": "E2-02",
@@ -26,6 +28,7 @@
   "day": 1,
   "hi_there": false,
   "subject": "What your marketing should be able to show you",
+  "match_subject": null,
   "file": "out/email/E2-02.html",
   "chars": 14049
  },
@@ -36,6 +39,7 @@
   "day": 1,
   "hi_there": true,
   "subject": "What your marketing should be able to show you",
+  "match_subject": null,
   "file": "out/email/E2-02-N.html",
   "chars": 14037
  },
@@ -45,9 +49,10 @@
   "no": 3,
   "day": 2,
   "hi_there": false,
-  "subject": "What to ask for from your last listing",
+  "subject": "What I'd do first for your home",
+  "match_subject": "What to ask for from your last listing",
   "file": "out/email/E2-03.html",
-  "chars": 16727
+  "chars": 16894
  },
  {
   "name": "E2-03-N",
@@ -55,9 +60,10 @@
   "no": 3,
   "day": 2,
   "hi_there": true,
-  "subject": "What to ask for from your last listing",
+  "subject": "What I'd do first for your home",
+  "match_subject": "What to ask for from your last listing",
   "file": "out/email/E2-03-N.html",
-  "chars": 16715
+  "chars": 16882
  },
  {
   "name": "E2-04",
@@ -66,8 +72,9 @@
   "day": 3,
   "hi_there": false,
   "subject": "How I reach buyers before they start looking",
+  "match_subject": null,
   "file": "out/email/E2-04.html",
-  "chars": 11752
+  "chars": 11726
  },
  {
   "name": "E2-04-N",
@@ -76,8 +83,9 @@
   "day": 3,
   "hi_there": true,
   "subject": "How I reach buyers before they start looking",
+  "match_subject": null,
   "file": "out/email/E2-04-N.html",
-  "chars": 11740
+  "chars": 11714
  },
  {
   "name": "E2-05",
@@ -86,6 +94,7 @@
   "day": 5,
   "hi_there": false,
   "subject": "A price change should have a reason behind it",
+  "match_subject": null,
   "file": "out/email/E2-05.html",
   "chars": 13714
  },
@@ -96,6 +105,7 @@
   "day": 5,
   "hi_there": true,
   "subject": "A price change should have a reason behind it",
+  "match_subject": null,
   "file": "out/email/E2-05-N.html",
   "chars": 13702
  },
@@ -106,8 +116,9 @@
   "day": 8,
   "hi_there": false,
   "subject": "Your best feature shouldn't be photo 23",
+  "match_subject": null,
   "file": "out/email/E2-06.html",
-  "chars": 14439
+  "chars": 14448
  },
  {
   "name": "E2-06-N",
@@ -116,8 +127,9 @@
   "day": 8,
   "hi_there": true,
   "subject": "Your best feature shouldn't be photo 23",
+  "match_subject": null,
   "file": "out/email/E2-06-N.html",
-  "chars": 14427
+  "chars": 14436
  },
  {
   "name": "E2-07",
@@ -126,8 +138,9 @@
   "day": 12,
   "hi_there": false,
   "subject": "3 questions to ask any agent you interview",
+  "match_subject": null,
   "file": "out/email/E2-07.html",
-  "chars": 14501
+  "chars": 14479
  },
  {
   "name": "E2-07-N",
@@ -136,8 +149,9 @@
   "day": 12,
   "hi_there": true,
   "subject": "3 questions to ask any agent you interview",
+  "match_subject": null,
   "file": "out/email/E2-07-N.html",
-  "chars": 14489
+  "chars": 14467
  },
  {
   "name": "E2-08",
@@ -146,6 +160,7 @@
   "day": 18,
   "hi_there": false,
   "subject": "What buyer feedback is really telling you",
+  "match_subject": null,
   "file": "out/email/E2-08.html",
   "chars": 16938
  },
@@ -156,6 +171,7 @@
   "day": 18,
   "hi_there": true,
   "subject": "What buyer feedback is really telling you",
+  "match_subject": null,
   "file": "out/email/E2-08-N.html",
   "chars": 16926
  },
@@ -166,6 +182,7 @@
   "day": 28,
   "hi_there": false,
   "subject": "The square footage question that changes your value",
+  "match_subject": null,
   "file": "out/email/E2-09.html",
   "chars": 12539
  },
@@ -176,6 +193,7 @@
   "day": 28,
   "hi_there": true,
   "subject": "The square footage question that changes your value",
+  "match_subject": null,
   "file": "out/email/E2-09-N.html",
   "chars": 12527
  },
@@ -186,6 +204,7 @@
   "day": 45,
   "hi_there": false,
   "subject": "What the sale down the street really means",
+  "match_subject": null,
   "file": "out/email/E2-10.html",
   "chars": 13819
  },
@@ -196,6 +215,7 @@
   "day": 45,
   "hi_there": true,
   "subject": "What the sale down the street really means",
+  "match_subject": null,
   "file": "out/email/E2-10-N.html",
   "chars": 13807
  },
@@ -206,6 +226,7 @@
   "day": 60,
   "hi_there": false,
   "subject": "Please don't remodel the kitchen yet",
+  "match_subject": null,
   "file": "out/email/E2-11.html",
   "chars": 16237
  },
@@ -216,6 +237,7 @@
   "day": 60,
   "hi_there": true,
   "subject": "Please don't remodel the kitchen yet",
+  "match_subject": null,
   "file": "out/email/E2-11-N.html",
   "chars": 16225
  },
@@ -226,6 +248,7 @@
   "day": 90,
   "hi_there": false,
   "subject": "Which home would you compare yours to?",
+  "match_subject": null,
   "file": "out/email/E2-12.html",
   "chars": 11142
  },
@@ -236,6 +259,7 @@
   "day": 90,
   "hi_there": true,
   "subject": "Which home would you compare yours to?",
+  "match_subject": null,
   "file": "out/email/E2-12-N.html",
   "chars": 11130
  },
@@ -246,8 +270,9 @@
   "day": 0,
   "hi_there": false,
   "subject": "A private second look at your property",
+  "match_subject": null,
   "file": "out/email/E3-01.html",
-  "chars": 27419
+  "chars": 27528
  },
  {
   "name": "E3-01-N",
@@ -256,8 +281,9 @@
   "day": 0,
   "hi_there": true,
   "subject": "A private second look at your property",
+  "match_subject": null,
   "file": "out/email/E3-01-N.html",
-  "chars": 27407
+  "chars": 27516
  },
  {
   "name": "E3-02",
@@ -266,8 +292,9 @@
   "day": 1,
   "hi_there": false,
   "subject": "I made two videos to sell one home",
+  "match_subject": null,
   "file": "out/email/E3-02.html",
-  "chars": 14330
+  "chars": 14321
  },
  {
   "name": "E3-02-N",
@@ -276,8 +303,9 @@
   "day": 1,
   "hi_there": true,
   "subject": "I made two videos to sell one home",
+  "match_subject": null,
   "file": "out/email/E3-02-N.html",
-  "chars": 14318
+  "chars": 14309
  },
  {
   "name": "E3-03",
@@ -285,9 +313,10 @@
   "no": 3,
   "day": 2,
   "hi_there": false,
-  "subject": "What to ask for from your last listing",
+  "subject": "What I'd do first for your property",
+  "match_subject": "What to ask for from your last listing",
   "file": "out/email/E3-03.html",
-  "chars": 16837
+  "chars": 17019
  },
  {
   "name": "E3-03-N",
@@ -295,9 +324,10 @@
   "no": 3,
   "day": 2,
   "hi_there": true,
-  "subject": "What to ask for from your last listing",
+  "subject": "What I'd do first for your property",
+  "match_subject": "What to ask for from your last listing",
   "file": "out/email/E3-03-N.html",
-  "chars": 16825
+  "chars": 17007
  },
  {
   "name": "E3-04",
@@ -306,6 +336,7 @@
   "day": 3,
   "hi_there": false,
   "subject": "What I'd want to know every week",
+  "match_subject": null,
   "file": "out/email/E3-04.html",
   "chars": 11317
  },
@@ -316,6 +347,7 @@
   "day": 3,
   "hi_there": true,
   "subject": "What I'd want to know every week",
+  "match_subject": null,
   "file": "out/email/E3-04-N.html",
   "chars": 11305
  },
@@ -326,6 +358,7 @@
   "day": 5,
   "hi_there": false,
   "subject": "Before you reconsider your price",
+  "match_subject": null,
   "file": "out/email/E3-05.html",
   "chars": 14035
  },
@@ -336,6 +369,7 @@
   "day": 5,
   "hi_there": true,
   "subject": "Before you reconsider your price",
+  "match_subject": null,
   "file": "out/email/E3-05-N.html",
   "chars": 14023
  },
@@ -346,8 +380,9 @@
   "day": 8,
   "hi_there": false,
   "subject": "What buyers can't see in a 20-minute showing",
+  "match_subject": null,
   "file": "out/email/E3-06.html",
-  "chars": 13459
+  "chars": 13452
  },
  {
   "name": "E3-06-N",
@@ -356,8 +391,9 @@
   "day": 8,
   "hi_there": true,
   "subject": "What buyers can't see in a 20-minute showing",
+  "match_subject": null,
   "file": "out/email/E3-06-N.html",
-  "chars": 13447
+  "chars": 13440
  },
  {
   "name": "E3-07",
@@ -366,8 +402,9 @@
   "day": 12,
   "hi_there": false,
   "subject": "What should change before you list again",
+  "match_subject": null,
   "file": "out/email/E3-07.html",
-  "chars": 16267
+  "chars": 16276
  },
  {
   "name": "E3-07-N",
@@ -376,8 +413,9 @@
   "day": 12,
   "hi_there": true,
   "subject": "What should change before you list again",
+  "match_subject": null,
   "file": "out/email/E3-07-N.html",
-  "chars": 16255
+  "chars": 16264
  },
  {
   "name": "E3-08",
@@ -386,6 +424,7 @@
   "day": 18,
   "hi_there": false,
   "subject": "What your showings revealed",
+  "match_subject": null,
   "file": "out/email/E3-08.html",
   "chars": 14600
  },
@@ -396,6 +435,7 @@
   "day": 18,
   "hi_there": true,
   "subject": "What your showings revealed",
+  "match_subject": null,
   "file": "out/email/E3-08-N.html",
   "chars": 14588
  },
@@ -406,6 +446,7 @@
   "day": 28,
   "hi_there": false,
   "subject": "The closest sale may be the wrong comparison",
+  "match_subject": null,
   "file": "out/email/E3-09.html",
   "chars": 11279
  },
@@ -416,6 +457,7 @@
   "day": 28,
   "hi_there": true,
   "subject": "The closest sale may be the wrong comparison",
+  "match_subject": null,
   "file": "out/email/E3-09-N.html",
   "chars": 11267
  },
@@ -426,6 +468,7 @@
   "day": 45,
   "hi_there": false,
   "subject": "What the sold price doesn't tell you",
+  "match_subject": null,
   "file": "out/email/E3-10.html",
   "chars": 13904
  },
@@ -436,6 +479,7 @@
   "day": 45,
   "hi_there": true,
   "subject": "What the sold price doesn't tell you",
+  "match_subject": null,
   "file": "out/email/E3-10-N.html",
   "chars": 13892
  },
@@ -446,6 +490,7 @@
   "day": 60,
   "hi_there": false,
   "subject": "Would you spend $15,000 to make $10,000?",
+  "match_subject": null,
   "file": "out/email/E3-11.html",
   "chars": 16111
  },
@@ -456,6 +501,7 @@
   "day": 60,
   "hi_there": true,
   "subject": "Would you spend $15,000 to make $10,000?",
+  "match_subject": null,
   "file": "out/email/E3-11-N.html",
   "chars": 16099
  },
@@ -466,6 +512,7 @@
   "day": 90,
   "hi_there": false,
   "subject": "What would be hardest to replace?",
+  "match_subject": null,
   "file": "out/email/E3-12.html",
   "chars": 11336
  },
@@ -476,6 +523,7 @@
   "day": 90,
   "hi_there": true,
   "subject": "What would be hardest to replace?",
+  "match_subject": null,
   "file": "out/email/E3-12-N.html",
   "chars": 11324
  }
