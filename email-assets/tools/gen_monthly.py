@@ -10,6 +10,29 @@ NEW = {(m['plan'], m['no']): m for m in hv_monthly_copy.EMAILS}
 # month -> source. 'hv' = quarterly email number, 'new' = monthly-only email number
 ORDER = [('hv', 3), ('new', 1), ('hv', 2), ('new', 2), ('new', 3), ('hv', 1), ('new', 4), ('new', 5), ('hv', 4), ('new', 6), ('new', 7), ('new', 8)]
 
+# Changes for readers who already got the 12 expired emails: no re-introduction, no "new" sample, no videos they saw.
+OVERRIDES = {
+    ('hv1', 3): dict(video=None),
+    ('hv1', 1): dict(action_head='Your page keeps up with sales.', action_text='It updates as homes near you sell. Take a look around, and if something’s off, tell me.',
+                     video=('kdR6wbWPMQU', 'This is what a camera can show that a record can’t.', 'A Windsor home, filmed the way buyers first see it')),
+    ('hv1', 4): dict(video=None),
+    ('hv2', 1): dict(body3='Your private property page is a good place to see where it stands today.',
+                     list3=('3', 'What’s changed since.', 'A finished shop or a new barn roof rarely reaches the records.'),
+                     action_head='See where it stands.',
+                     video=('dVonJhu_zCo', 'This is how I show a property like yours: the setting first, then the house.', 'A 20-acre ranch in Pierce, setting first')),
+    ('hv2', 2): dict(body1='While you’re there, take a look at the sample of what my sellers see when their property is on the market.'),
+}
+
+def apply_override(m, o):
+    if 'video' in o: m['video'] = o['video']
+    if 'action_head' in o: m['action']['head'] = o['action_head']
+    if 'action_text' in o: m['action']['text'] = o['action_text']
+    if 'body3' in o: m['body'][3] = o['body3']
+    if 'body1' in o: m['body'][1] = o['body1']
+    if 'list3' in o:
+        h, items, note = m['list']; items = list(items); items[2] = o['list3']; m['list'] = (h, items, note)
+    return m
+
 def retag(m, code):
     """Swap every tracked label in the email for the monthly one (page ?c=, utm_campaign=), keeping -selling suffixes."""
     s = json.dumps(m)
@@ -22,6 +45,7 @@ out = sys.argv[1]; os.makedirs(out, exist_ok=True); man = []
 for brand_plan, hvplan, newplan in (('HM1', 'hv1', 'hm1'), ('HM2', 'hv2', 'hm2')):
     for month, (src, no) in enumerate(ORDER, 1):
         base = copy.deepcopy(HV[(hvplan, no)] if src == 'hv' else NEW[(newplan, no)])
+        if src == 'hv' and (hvplan, no) in OVERRIDES: base = apply_override(base, OVERRIDES[(hvplan, no)])
         code = f'{newplan}-m{month:02d}'
         m = retag(base, code); m['no'] = month
         for hi in (False, True):

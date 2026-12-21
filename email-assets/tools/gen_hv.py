@@ -116,7 +116,7 @@ def build(m, hi_there):
     cb = m['close']
     rows.append(f'<tr><td style="background-color: {b["accent"]}; padding: 40px 32px; color: #FFFFFF"><div style="font-family: {SERIF}; font-size: 34px; line-height: 1.12; color: #FFFFFF; padding-bottom: 14px">{e(cb["head"])}</div>'
                 f'<p style="margin: 0 0 20px; font-family: {SANS}; font-size: 17px; line-height: 1.6; color: #FFFFFF">{e(cb["text"])}</p>'
-                f'{button(cb["href"], cb["label"], "#FFFFFF", b["accent"])}'
+                + (button(cb['href'], cb['label'], '#FFFFFF', b['accent']) if cb.get('href') else '')
                 + (f'<div style="font-family: {SANS}; font-size: 14px; color: #FFFFFF; padding-top: 18px">{e(cb["alt_text"])} <a href="{cb["alt_href"]}" target="_blank" style="color: #FFFFFF; font-weight: bold">{e(cb["alt_label"])}</a></div>' if cb.get('alt_href') else '')
                 + '</td></tr>')
     # signature

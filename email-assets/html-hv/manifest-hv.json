@@ -32,7 +32,7 @@
   "subject": "Your equity, this season",
   "match_subject": null,
   "file": "html-hv/HV1-02.html",
-  "chars": 13136,
+  "chars": 12443,
   "code": "hv1-d91"
  },
  {
@@ -44,7 +44,7 @@
   "subject": "Your equity, this season",
   "match_subject": null,
   "file": "html-hv/HV1-02-N.html",
-  "chars": 13124,
+  "chars": 12431,
   "code": "hv1-d91"
  },
  {
@@ -56,7 +56,7 @@
   "subject": "Dreaming, planning, or just curious?",
   "match_subject": null,
   "file": "html-hv/HV1-03.html",
-  "chars": 11782,
+  "chars": 11773,
   "code": "hv1-d181"
  },
  {
@@ -68,7 +68,7 @@
   "subject": "Dreaming, planning, or just curious?",
   "match_subject": null,
   "file": "html-hv/HV1-03-N.html",
-  "chars": 11770,
+  "chars": 11761,
   "code": "hv1-d181"
  },
  {
@@ -80,7 +80,7 @@
   "subject": "A year of your home",
   "match_subject": null,
   "file": "html-hv/HV1-04.html",
-  "chars": 10744,
+  "chars": 10685,
   "code": "hv1-d271"
  },
  {
@@ -92,7 +92,7 @@
   "subject": "A year of your home",
   "match_subject": null,
   "file": "html-hv/HV1-04-N.html",
-  "chars": 10732,
+  "chars": 10673,
   "code": "hv1-d271"
  },
  {
@@ -104,7 +104,7 @@
   "subject": "Where your property stands today",
   "match_subject": null,
   "file": "html-hv/HV2-01.html",
-  "chars": 13852,
+  "chars": 13868,
   "code": "hv2-d01"
  },
  {
@@ -116,7 +116,7 @@
   "subject": "Where your property stands today",
   "match_subject": null,
   "file": "html-hv/HV2-01-N.html",
-  "chars": 13840,
+  "chars": 13856,
   "code": "hv2-d01"
  },
  {
@@ -152,7 +152,7 @@
   "subject": "Not whether, but when",
   "match_subject": null,
   "file": "html-hv/HV2-03.html",
-  "chars": 12076,
+  "chars": 12041,
   "code": "hv2-d181"
  },
  {
@@ -164,7 +164,7 @@
   "subject": "Not whether, but when",
   "match_subject": null,
   "file": "html-hv/HV2-03-N.html",
-  "chars": 12064,
+  "chars": 12029,
   "code": "hv2-d181"
  },
  {
@@ -176,7 +176,7 @@
   "subject": "A year in your property\u2019s value",
   "match_subject": null,
   "file": "html-hv/HV2-04.html",
-  "chars": 8883,
+  "chars": 8890,
   "code": "hv2-d271"
  },
  {
@@ -188,7 +188,7 @@
   "subject": "A year in your property\u2019s value",
   "match_subject": null,
   "file": "html-hv/HV2-04-N.html",
-  "chars": 8871,
+  "chars": 8878,
   "code": "hv2-d271"
  }
 ]
