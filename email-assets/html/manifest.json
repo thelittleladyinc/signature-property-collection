@@ -7,7 +7,7 @@
   "hi_there": false,
   "subject": "A lower price isn't always the answer",
   "file": "out/email/E2-01.html",
-  "chars": 26089
+  "chars": 26110
  },
  {
   "name": "E2-01-N",
@@ -17,7 +17,7 @@
   "hi_there": true,
   "subject": "A lower price isn't always the answer",
   "file": "out/email/E2-01-N.html",
-  "chars": 26077
+  "chars": 26098
  },
  {
   "name": "E2-02",
@@ -187,7 +187,7 @@
   "hi_there": false,
   "subject": "Please don't remodel the kitchen yet",
   "file": "out/email/E2-10.html",
-  "chars": 16281
+  "chars": 16302
  },
  {
   "name": "E2-10-N",
@@ -197,7 +197,7 @@
   "hi_there": true,
   "subject": "Please don't remodel the kitchen yet",
   "file": "out/email/E2-10-N.html",
-  "chars": 16269
+  "chars": 16290
  },
  {
   "name": "E2-11",
@@ -227,7 +227,7 @@
   "hi_there": false,
   "subject": "A private second look at your property",
   "file": "out/email/E3-01.html",
-  "chars": 26305
+  "chars": 26326
  },
  {
   "name": "E3-01-N",
@@ -237,7 +237,7 @@
   "hi_there": true,
   "subject": "A private second look at your property",
   "file": "out/email/E3-01-N.html",
-  "chars": 26293
+  "chars": 26314
  },
  {
   "name": "E3-02",
@@ -407,7 +407,7 @@
   "hi_there": false,
   "subject": "Would you spend $15,000 to make $10,000?",
   "file": "out/email/E3-10.html",
-  "chars": 16152
+  "chars": 16173
  },
  {
   "name": "E3-10-N",
@@ -417,7 +417,7 @@
   "hi_there": true,
   "subject": "Would you spend $15,000 to make $10,000?",
   "file": "out/email/E3-10-N.html",
-  "chars": 16140
+  "chars": 16161
  },
  {
   "name": "E3-11",
