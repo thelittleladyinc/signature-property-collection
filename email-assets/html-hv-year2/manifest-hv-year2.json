@@ -271,7 +271,7 @@
   "hi_there": false,
   "subject": "Another year at your property",
   "file": "html-hv-year2/HV2-Y2-01.html",
-  "chars": 9782,
+  "chars": 9787,
   "code": "hv2y2-01"
  },
  {
@@ -282,7 +282,7 @@
   "hi_there": true,
   "subject": "Another year at your property",
   "file": "html-hv-year2/HV2-Y2-01-N.html",
-  "chars": 9770,
+  "chars": 9775,
   "code": "hv2y2-01"
  },
  {
@@ -293,7 +293,7 @@
   "hi_there": false,
   "subject": "Your Notice of Value is coming",
   "file": "html-hv-year2/HV2-Y2-02.html",
-  "chars": 10647,
+  "chars": 10591,
   "code": "hv2y2-02"
  },
  {
@@ -304,7 +304,7 @@
   "hi_there": true,
   "subject": "Your Notice of Value is coming",
   "file": "html-hv-year2/HV2-Y2-02-N.html",
-  "chars": 10635,
+  "chars": 10579,
   "code": "hv2y2-02"
  },
  {
@@ -313,9 +313,9 @@
   "no": 3,
   "day": 60,
   "hi_there": false,
-  "subject": "Improvements that add value to land",
+  "subject": "Projects that pay you back, and ones that don\u2019t",
   "file": "html-hv-year2/HV2-Y2-03.html",
-  "chars": 10473,
+  "chars": 10459,
   "code": "hv2y2-03"
  },
  {
@@ -324,9 +324,9 @@
   "no": 3,
   "day": 60,
   "hi_there": true,
-  "subject": "Improvements that add value to land",
+  "subject": "Projects that pay you back, and ones that don\u2019t",
   "file": "html-hv-year2/HV2-Y2-03-N.html",
-  "chars": 10461,
+  "chars": 10447,
   "code": "hv2y2-03"
  },
  {
@@ -359,7 +359,7 @@
   "hi_there": false,
   "subject": "How a property like yours is first seen",
   "file": "html-hv-year2/HV2-Y2-05.html",
-  "chars": 10044,
+  "chars": 10045,
   "code": "hv2y2-05"
  },
  {
@@ -370,7 +370,7 @@
   "hi_there": true,
   "subject": "How a property like yours is first seen",
   "file": "html-hv-year2/HV2-Y2-05-N.html",
-  "chars": 10032,
+  "chars": 10033,
   "code": "hv2y2-05"
  },
  {
@@ -381,7 +381,7 @@
   "hi_there": false,
   "subject": "What an appraiser looks at on a unique property",
   "file": "html-hv-year2/HV2-Y2-06.html",
-  "chars": 10503,
+  "chars": 10494,
   "code": "hv2y2-06"
  },
  {
@@ -392,7 +392,7 @@
   "hi_there": true,
   "subject": "What an appraiser looks at on a unique property",
   "file": "html-hv-year2/HV2-Y2-06-N.html",
-  "chars": 10491,
+  "chars": 10482,
   "code": "hv2y2-06"
  },
  {
@@ -403,7 +403,7 @@
   "hi_there": false,
   "subject": "Reading the sales around you",
   "file": "html-hv-year2/HV2-Y2-07.html",
-  "chars": 10483,
+  "chars": 10487,
   "code": "hv2y2-07"
  },
  {
@@ -414,7 +414,7 @@
   "hi_there": true,
   "subject": "Reading the sales around you",
   "file": "html-hv-year2/HV2-Y2-07-N.html",
-  "chars": 10471,
+  "chars": 10475,
   "code": "hv2y2-07"
  },
  {
@@ -425,7 +425,7 @@
   "hi_there": false,
   "subject": "Your seasonal property checklist",
   "file": "html-hv-year2/HV2-Y2-08.html",
-  "chars": 10228,
+  "chars": 10238,
   "code": "hv2y2-08"
  },
  {
@@ -436,7 +436,7 @@
   "hi_there": true,
   "subject": "Your seasonal property checklist",
   "file": "html-hv-year2/HV2-Y2-08-N.html",
-  "chars": 10216,
+  "chars": 10226,
   "code": "hv2y2-08"
  },
  {
@@ -447,7 +447,7 @@
   "hi_there": false,
   "subject": "What happens after you accept an offer",
   "file": "html-hv-year2/HV2-Y2-09.html",
-  "chars": 10839,
+  "chars": 10821,
   "code": "hv2y2-09"
  },
  {
@@ -458,7 +458,7 @@
   "hi_there": true,
   "subject": "What happens after you accept an offer",
   "file": "html-hv-year2/HV2-Y2-09-N.html",
-  "chars": 10827,
+  "chars": 10809,
   "code": "hv2y2-09"
  },
  {
@@ -469,7 +469,7 @@
   "hi_there": false,
   "subject": "Wildfire readiness and your property",
   "file": "html-hv-year2/HV2-Y2-10.html",
-  "chars": 10378,
+  "chars": 10392,
   "code": "hv2y2-10"
  },
  {
@@ -480,7 +480,7 @@
   "hi_there": true,
   "subject": "Wildfire readiness and your property",
   "file": "html-hv-year2/HV2-Y2-10-N.html",
-  "chars": 10366,
+  "chars": 10380,
   "code": "hv2y2-10"
  },
  {
@@ -491,7 +491,7 @@
   "hi_there": false,
   "subject": "If you ever want to sell quietly",
   "file": "html-hv-year2/HV2-Y2-11.html",
-  "chars": 9376,
+  "chars": 9367,
   "code": "hv2y2-11"
  },
  {
@@ -502,7 +502,7 @@
   "hi_there": true,
   "subject": "If you ever want to sell quietly",
   "file": "html-hv-year2/HV2-Y2-11-N.html",
-  "chars": 9364,
+  "chars": 9355,
   "code": "hv2y2-11"
  },
  {
