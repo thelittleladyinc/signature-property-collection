@@ -8,7 +8,7 @@
   "subject": "Still in Northern Colorado?",
   "match_subject": null,
   "file": "html-re/RE1-01.html",
-  "chars": 12708,
+  "chars": 12560,
   "code": "re1-d01"
  },
  {
@@ -20,7 +20,7 @@
   "subject": "Still in Northern Colorado?",
   "match_subject": null,
   "file": "html-re/RE1-01-N.html",
-  "chars": 12696,
+  "chars": 12548,
   "code": "re1-d01"
  },
  {
@@ -32,7 +32,7 @@
   "subject": "What's your home worth today?",
   "match_subject": null,
   "file": "html-re/RE1-02.html",
-  "chars": 12850,
+  "chars": 12702,
   "code": "re1-d08"
  },
  {
@@ -44,7 +44,7 @@
   "subject": "What's your home worth today?",
   "match_subject": null,
   "file": "html-re/RE1-02-N.html",
-  "chars": 12838,
+  "chars": 12690,
   "code": "re1-d08"
  },
  {
@@ -56,7 +56,7 @@
   "subject": "Buying, selling or both?",
   "match_subject": "Here whenever you\u2019re ready",
   "file": "html-re/RE1-03.html",
-  "chars": 13187,
+  "chars": 13039,
   "code": "re1-d22"
  },
  {
@@ -68,7 +68,7 @@
   "subject": "Buying, selling or both?",
   "match_subject": "Here whenever you\u2019re ready",
   "file": "html-re/RE1-03-N.html",
-  "chars": 13175,
+  "chars": 13027,
   "code": "re1-d22"
  },
  {
@@ -80,7 +80,7 @@
   "subject": "It has been some time",
   "match_subject": null,
   "file": "html-re/RE2-01.html",
-  "chars": 12639,
+  "chars": 12491,
   "code": "re2-d01"
  },
  {
@@ -92,7 +92,7 @@
   "subject": "It has been some time",
   "match_subject": null,
   "file": "html-re/RE2-01-N.html",
-  "chars": 12627,
+  "chars": 12479,
   "code": "re2-d01"
  },
  {
@@ -104,7 +104,7 @@
   "subject": "Your property's position today",
   "match_subject": null,
   "file": "html-re/RE2-02.html",
-  "chars": 12398,
+  "chars": 12250,
   "code": "re2-d08"
  },
  {
@@ -116,7 +116,7 @@
   "subject": "Your property's position today",
   "match_subject": null,
   "file": "html-re/RE2-02-N.html",
-  "chars": 12386,
+  "chars": 12238,
   "code": "re2-d08"
  },
  {
@@ -128,7 +128,7 @@
   "subject": "Selling and buying, in the right order",
   "match_subject": "Here when the timing is right",
   "file": "html-re/RE2-03.html",
-  "chars": 12968,
+  "chars": 12820,
   "code": "re2-d22"
  },
  {
@@ -140,7 +140,7 @@
   "subject": "Selling and buying, in the right order",
   "match_subject": "Here when the timing is right",
   "file": "html-re/RE2-03-N.html",
-  "chars": 12956,
+  "chars": 12808,
   "code": "re2-d22"
  }
 ]

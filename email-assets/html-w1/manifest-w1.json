@@ -8,7 +8,7 @@
   "subject": "A question about your home",
   "match_subject": null,
   "file": "html-w1/W1-01.html",
-  "chars": 12833,
+  "chars": 12685,
   "code": "w1-d01"
  },
  {
@@ -20,7 +20,7 @@
   "subject": "A question about your home",
   "match_subject": null,
   "file": "html-w1/W1-01-N.html",
-  "chars": 12821,
+  "chars": 12673,
   "code": "w1-d01"
  },
  {
@@ -32,7 +32,7 @@
   "subject": "What your home is worth right now",
   "match_subject": null,
   "file": "html-w1/W1-02.html",
-  "chars": 12147,
+  "chars": 11999,
   "code": "w1-d05"
  },
  {
@@ -44,7 +44,7 @@
   "subject": "What your home is worth right now",
   "match_subject": null,
   "file": "html-w1/W1-02-N.html",
-  "chars": 12135,
+  "chars": 11987,
   "code": "w1-d05"
  },
  {
@@ -56,7 +56,7 @@
   "subject": "Selling on your timeline",
   "match_subject": null,
   "file": "html-w1/W1-03.html",
-  "chars": 12925,
+  "chars": 12777,
   "code": "w1-d11"
  },
  {
@@ -68,7 +68,7 @@
   "subject": "Selling on your timeline",
   "match_subject": null,
   "file": "html-w1/W1-03-N.html",
-  "chars": 12913,
+  "chars": 12765,
   "code": "w1-d11"
  },
  {
@@ -80,7 +80,7 @@
   "subject": "Updates worth doing, and ones to skip",
   "match_subject": null,
   "file": "html-w1/W1-04.html",
-  "chars": 12727,
+  "chars": 12579,
   "code": "w1-d21"
  },
  {
@@ -92,7 +92,7 @@
   "subject": "Updates worth doing, and ones to skip",
   "match_subject": null,
   "file": "html-w1/W1-04-N.html",
-  "chars": 12715,
+  "chars": 12567,
   "code": "w1-d21"
  },
  {
@@ -104,7 +104,7 @@
   "subject": "Should I keep you posted?",
   "match_subject": null,
   "file": "html-w1/W1-05.html",
-  "chars": 12821,
+  "chars": 12673,
   "code": "w1-d36"
  },
  {
@@ -116,7 +116,7 @@
   "subject": "Should I keep you posted?",
   "match_subject": null,
   "file": "html-w1/W1-05-N.html",
-  "chars": 12809,
+  "chars": 12661,
   "code": "w1-d36"
  }
 ]
