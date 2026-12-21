@@ -7,7 +7,7 @@
   "hi_there": false,
   "subject": "A lower price isn't always the answer",
   "file": "out/email/E2-01.html",
-  "chars": 26110
+  "chars": 26101
  },
  {
   "name": "E2-01-N",
@@ -17,7 +17,7 @@
   "hi_there": true,
   "subject": "A lower price isn't always the answer",
   "file": "out/email/E2-01-N.html",
-  "chars": 26098
+  "chars": 26089
  },
  {
   "name": "E2-02",
@@ -27,7 +27,7 @@
   "hi_there": false,
   "subject": "What your marketing should be able to show you",
   "file": "out/email/E2-02.html",
-  "chars": 14071
+  "chars": 14067
  },
  {
   "name": "E2-02-N",
@@ -37,7 +37,7 @@
   "hi_there": true,
   "subject": "What your marketing should be able to show you",
   "file": "out/email/E2-02-N.html",
-  "chars": 14059
+  "chars": 14055
  },
  {
   "name": "E2-03",
@@ -227,7 +227,7 @@
   "hi_there": false,
   "subject": "A private second look at your property",
   "file": "out/email/E3-01.html",
-  "chars": 26326
+  "chars": 26320
  },
  {
   "name": "E3-01-N",
@@ -237,7 +237,7 @@
   "hi_there": true,
   "subject": "A private second look at your property",
   "file": "out/email/E3-01-N.html",
-  "chars": 26314
+  "chars": 26308
  },
  {
   "name": "E3-02",
@@ -307,7 +307,7 @@
   "hi_there": false,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/E3-05.html",
-  "chars": 13462
+  "chars": 13403
  },
  {
   "name": "E3-05-N",
@@ -317,7 +317,7 @@
   "hi_there": true,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/E3-05-N.html",
-  "chars": 13450
+  "chars": 13391
  },
  {
   "name": "E3-06",
@@ -367,7 +367,7 @@
   "hi_there": false,
   "subject": "The closest sale may be the wrong comparison",
   "file": "out/email/E3-08.html",
-  "chars": 11429
+  "chars": 11341
  },
  {
   "name": "E3-08-N",
@@ -377,7 +377,7 @@
   "hi_there": true,
   "subject": "The closest sale may be the wrong comparison",
   "file": "out/email/E3-08-N.html",
-  "chars": 11417
+  "chars": 11329
  },
  {
   "name": "E3-09",

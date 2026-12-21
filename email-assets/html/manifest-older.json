@@ -7,7 +7,7 @@
   "hi_there": false,
   "subject": "Still thinking about selling?",
   "file": "out/email/O2-01.html",
-  "chars": 26282
+  "chars": 26273
  },
  {
   "name": "O2-01-N",
@@ -17,7 +17,7 @@
   "hi_there": true,
   "subject": "Still thinking about selling?",
   "file": "out/email/O2-01-N.html",
-  "chars": 26270
+  "chars": 26261
  },
  {
   "name": "O2-02",
@@ -27,7 +27,7 @@
   "hi_there": false,
   "subject": "What your marketing should be able to show you",
   "file": "out/email/O2-02.html",
-  "chars": 14081
+  "chars": 14077
  },
  {
   "name": "O2-02-N",
@@ -37,7 +37,7 @@
   "hi_there": true,
   "subject": "What your marketing should be able to show you",
   "file": "out/email/O2-02-N.html",
-  "chars": 14069
+  "chars": 14065
  },
  {
   "name": "O2-03",
@@ -227,7 +227,7 @@
   "hi_there": false,
   "subject": "Still thinking about selling?",
   "file": "out/email/O3-01.html",
-  "chars": 26609
+  "chars": 26603
  },
  {
   "name": "O3-01-N",
@@ -237,7 +237,7 @@
   "hi_there": true,
   "subject": "Still thinking about selling?",
   "file": "out/email/O3-01-N.html",
-  "chars": 26597
+  "chars": 26591
  },
  {
   "name": "O3-02",
@@ -307,7 +307,7 @@
   "hi_there": false,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/O3-05.html",
-  "chars": 13466
+  "chars": 13407
  },
  {
   "name": "O3-05-N",
@@ -317,7 +317,7 @@
   "hi_there": true,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/O3-05-N.html",
-  "chars": 13454
+  "chars": 13395
  },
  {
   "name": "O3-06",
@@ -367,7 +367,7 @@
   "hi_there": false,
   "subject": "The closest sale may be the wrong comparison",
   "file": "out/email/O3-08.html",
-  "chars": 11433
+  "chars": 11345
  },
  {
   "name": "O3-08-N",
@@ -377,7 +377,7 @@
   "hi_there": true,
   "subject": "The closest sale may be the wrong comparison",
   "file": "out/email/O3-08-N.html",
-  "chars": 11421
+  "chars": 11333
  },
  {
   "name": "O3-09",
