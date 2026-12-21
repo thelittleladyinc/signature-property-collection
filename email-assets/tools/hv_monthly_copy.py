@@ -127,15 +127,15 @@ EMAILS = [
 
     # ───────────── HM2, Signature ─────────────
     M('hm2', 'signature', 1, 'hm2-01', 'What your buyer will ask about first', 'First questions',
-      'Water, septic, access and use. Have the answers ready.', ('Their first', 'questions.'),
+      'Systems, updates, HOA and costs. Have the answers ready.', ('Their first', 'questions.'),
       'A buyer at this level asks sharper questions, and often before they ask about the kitchen.',
-      ['Buyers for a property like yours usually come with a list. On land, it starts with water and septic. In town, it starts with the systems, the HOA and what’s been updated.',
+      ['Buyers for a property like yours usually come with a list, and they ask early.',
        'Having the answers ready keeps a buyer moving forward instead of wondering.'],
       list=('What they usually ask', [
-          ('1', 'Water.', 'Well permit, water rights and flow, or the water tap and what it cost.'),
-          ('2', 'Septic.', 'Age, size and the last time it was inspected.'),
-          ('3', 'Use.', 'Zoning, covenants, animals and outbuildings allowed.'),
-          ('4', 'Access.', 'The road, who maintains it and what winter looks like.')], None),
+          ('1', 'Systems.', 'The age of the roof, furnace, air conditioning and water heater.'),
+          ('2', 'Updates.', 'What was done, when, and whether it was permitted.'),
+          ('3', 'HOA and covenants.', 'Fees, rules and what’s allowed.'),
+          ('4', 'Costs to own.', 'Taxes, insurance and utilities for a typical year.')], None),
       ask=('Which of these would take you the longest to answer?', 'Reply and tell me. I’ll tell you where to find it.'),
       proof=TOP, close=dict(head='Buyers pay for certainty.', text='The more of these you can answer, the easier your property is to say yes to. Your page shows how it compares today.', href=page('hm2-01'), label='View my property page')),
 
@@ -153,22 +153,22 @@ EMAILS = [
                   href=utm(CAL, 'hm2-02'), label='Map out my move'), close=dict(head='Start with what yours might bring.', text='It’s the first number in any plan. Your property page shows recent sales near you.', href=page('hm2-02'), label='View my property page')),
 
     M('hm2', 'signature', 3, 'hm2-03', 'Start a property file this year', 'Property file',
-      'Surveys, permits, well and septic records. A buyer will ask.', ('Keep the', 'paperwork.'),
+      'Surveys, permits, receipts and warranties. A buyer will ask.', ('Keep the', 'paperwork.'),
       'A folder you start today can save weeks and protect your price the day you sell.',
       ['On a property like yours, the paperwork carries weight. A buyer’s lender, inspector and title company will all want pieces of it.',
        'An owner who can hand it over looks like an owner who took care of the place. That helps when it’s time to negotiate.'],
       list=('What goes in it', [
           ('1', 'Survey and plat.', 'Boundaries, easements and any improvement location certificate, if you have one.'),
-          ('2', 'Water and septic, if you have them.', 'Well permit, water rights, septic permit and inspections.'),
-          ('3', 'Permits.', 'Outbuildings, additions, finished spaces.'),
-          ('4', 'Receipts.', 'Roof, mechanicals, fencing, irrigation. Date and cost.')], None),
+          ('2', 'Warranties and manuals.', 'Especially ones that transfer to a new owner.'),
+          ('3', 'Permits.', 'Additions, finished spaces, decks.'),
+          ('4', 'Receipts.', 'Roof, mechanicals, windows, landscaping. Date and cost.')], None),
       ask=('Missing a piece?', 'Reply and tell me which one. I’ll tell you who usually has it.'),
       close=dict(head='Find something missing?', text='Reply with it. Then see how your property compares with recent sales.', href=page('hm2-03'), label='View my property page')),
 
     M('hm2', 'signature', 4, 'hm2-04', 'Why timing matters more for a property like yours', 'Timing',
-      'Land shows differently in June than in January.', ('The right', 'season.'),
+      'A property shows differently in June than in January.', ('The right', 'season.'),
       'Long evenings, green lawns and open roads do a lot of the selling.',
-      ['The calendar matters for every home. For yards, land and views, it can matter a lot.',
+      ['The calendar matters for every home. For yards, patios and views, it can matter a lot.',
        'Buyers want to walk the property, see the water and drive the road. Some months make that easy. Some months make it a project.',
        'The right season also depends on your plans, so I’d rather pick it with you than for you.'],
       ask=('Is there a month you’d pick?', 'Reply with it. I’ll map out the weeks leading up to it.'),
@@ -176,8 +176,8 @@ EMAILS = [
 
     M('hm2', 'signature', 5, 'hm2-05', 'What a pre-listing inspection can save you', 'Inspection',
       'Find it before the buyer’s inspector does.', ('Find it', 'first.'),
-      'On a larger property there is more to inspect, and more room for surprises.',
-      ['After an offer, the buyer’s inspectors go through the house and its systems, and on land the well, the septic and the outbuildings too. What they find comes back as a request.',
+      'On a property like yours there is more to inspect, and more room for surprises.',
+      ['After an offer, the buyer’s inspectors go through the house, the roof and every system. What they find comes back as a request.',
        'Finding those things first lets you decide what to fix, what to price in and what to disclose, on your schedule.'],
       list=('What it can do for you', [
           ('1', 'No surprises.', 'You hear about the roof or the furnace before the buyer’s agent does.'),
@@ -194,7 +194,7 @@ EMAILS = [
       ['Some owners keep a property as a rental or a second home. For some it works well. For others it becomes a second job.',
        'It mostly comes down to a few honest questions.'],
       list=('Ask yourself', [
-          ('1', 'The carrying cost.', 'Taxes, insurance, upkeep, and who looks after the land.'),
+          ('1', 'The carrying cost.', 'Taxes, insurance, upkeep, and who looks after the place.'),
           ('2', 'The work.', 'Who takes the call when the furnace quits in February?'),
           ('3', 'The money now.', 'What could your equity do for you if you sold instead?'),
           ('4', 'The taxes.', 'Selling, renting and keeping are taxed differently. A CPA should weigh in.')], None),
@@ -208,7 +208,7 @@ EMAILS = [
       list=('How it usually goes', [
           ('1', 'Getting ready.', 'Paperwork, small fixes, photos and video.'),
           ('2', 'On the market.', 'Fewer buyers for a special property, so the right one can take longer to find.'),
-          ('3', 'Under contract.', 'Inspections, water and septic, survey, appraisal and the loan.'),
+          ('3', 'Under contract.', 'Inspections, survey, appraisal and the loan.'),
           ('4', 'Closing.', 'Signing, keys and moving day.')],
            'Every property is different. I’ll give you a timeline for yours, not an average.'),
       action=dict(kind='calendly', head='Have a move date in mind?', text='Tell me the date and I’ll work backward to when you’d want to start.',
@@ -216,10 +216,10 @@ EMAILS = [
       close=dict(head='You’d never have to chase me.', text='You’d hear from me in writing every week without asking, and right away when something changes.')),
 
     M('hm2', 'signature', 8, 'hm2-08', 'When the property doesn’t fit anymore', 'Next chapter',
-      'More land than you need, or not enough. It happens.', ('When it doesn’t', 'fit anymore.'),
-      'The fences, the driveway in winter, the shop you don’t use. Lives change faster than land does.',
+      'More house than you need, or not enough. It happens.', ('When it doesn’t', 'fit anymore.'),
+      'The stairs, the driveway in winter, the rooms you don’t use. Lives change faster than houses do.',
       ['A property that was perfect ten years ago can start to ask more than it gives.',
-       'The kids leave, the horses go, the stairs get harder. Or the opposite: you need more room than you have.',
+       'The kids leave, the stairs get harder. Or the opposite: you need more room than you have.',
        'Noticing that is not the same as deciding to move. It’s worth saying out loud, though.'],
       ask=('What would your next place do better?', 'Reply with one thing. I’m happy to help you think it through, even if the move is years away.'),
       close=dict(head='Not sure what’s next?', text='Your property page is a good first step. It shows what your property might put toward the next one.', href=page('hm2-08'), label='View my property page')),
