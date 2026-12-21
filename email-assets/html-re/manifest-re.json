@@ -8,7 +8,7 @@
   "subject": "Still in Northern Colorado?",
   "match_subject": null,
   "file": "html-re/RE1-01.html",
-  "chars": 12560,
+  "chars": 12624,
   "code": "re1-d01"
  },
  {
@@ -20,7 +20,7 @@
   "subject": "Still in Northern Colorado?",
   "match_subject": null,
   "file": "html-re/RE1-01-N.html",
-  "chars": 12548,
+  "chars": 12612,
   "code": "re1-d01"
  },
  {
@@ -32,7 +32,7 @@
   "subject": "What's your home worth today?",
   "match_subject": null,
   "file": "html-re/RE1-02.html",
-  "chars": 12702,
+  "chars": 13170,
   "code": "re1-d08"
  },
  {
@@ -44,7 +44,7 @@
   "subject": "What's your home worth today?",
   "match_subject": null,
   "file": "html-re/RE1-02-N.html",
-  "chars": 12690,
+  "chars": 13158,
   "code": "re1-d08"
  },
  {
@@ -80,7 +80,7 @@
   "subject": "It has been some time",
   "match_subject": null,
   "file": "html-re/RE2-01.html",
-  "chars": 12491,
+  "chars": 12647,
   "code": "re2-d01"
  },
  {
@@ -92,7 +92,7 @@
   "subject": "It has been some time",
   "match_subject": null,
   "file": "html-re/RE2-01-N.html",
-  "chars": 12479,
+  "chars": 12635,
   "code": "re2-d01"
  },
  {
@@ -104,7 +104,7 @@
   "subject": "Your property's position today",
   "match_subject": null,
   "file": "html-re/RE2-02.html",
-  "chars": 12256,
+  "chars": 12260,
   "code": "re2-d08"
  },
  {
@@ -116,7 +116,7 @@
   "subject": "Your property's position today",
   "match_subject": null,
   "file": "html-re/RE2-02-N.html",
-  "chars": 12244,
+  "chars": 12248,
   "code": "re2-d08"
  },
  {
