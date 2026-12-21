@@ -8,7 +8,7 @@
   "subject": "Still thinking about selling?",
   "match_subject": null,
   "file": "out/email/O2-01.html",
-  "chars": 27521
+  "chars": 27531
  },
  {
   "name": "O2-01-N",
@@ -19,7 +19,7 @@
   "subject": "Still thinking about selling?",
   "match_subject": null,
   "file": "out/email/O2-01-N.html",
-  "chars": 27509
+  "chars": 27519
  },
  {
   "name": "O2-02",
@@ -162,7 +162,7 @@
   "subject": "What buyer feedback is really telling you",
   "match_subject": null,
   "file": "out/email/O2-08.html",
-  "chars": 16946
+  "chars": 16916
  },
  {
   "name": "O2-08-N",
@@ -173,7 +173,7 @@
   "subject": "What buyer feedback is really telling you",
   "match_subject": null,
   "file": "out/email/O2-08-N.html",
-  "chars": 16934
+  "chars": 16904
  },
  {
   "name": "O2-09",
@@ -272,7 +272,7 @@
   "subject": "Still thinking about selling?",
   "match_subject": null,
   "file": "out/email/O3-01.html",
-  "chars": 27640
+  "chars": 27655
  },
  {
   "name": "O3-01-N",
@@ -283,7 +283,7 @@
   "subject": "Still thinking about selling?",
   "match_subject": null,
   "file": "out/email/O3-01-N.html",
-  "chars": 27628
+  "chars": 27643
  },
  {
   "name": "O3-02",
@@ -426,7 +426,7 @@
   "subject": "What your showings revealed",
   "match_subject": null,
   "file": "out/email/O3-08.html",
-  "chars": 14608
+  "chars": 14586
  },
  {
   "name": "O3-08-N",
@@ -437,7 +437,7 @@
   "subject": "What your showings revealed",
   "match_subject": null,
   "file": "out/email/O3-08-N.html",
-  "chars": 14596
+  "chars": 14574
  },
  {
   "name": "O3-09",

@@ -8,7 +8,7 @@
   "subject": "A lower price isn't always the answer",
   "match_subject": null,
   "file": "out/email/E2-01.html",
-  "chars": 27496
+  "chars": 27475
  },
  {
   "name": "E2-01-N",
@@ -19,7 +19,7 @@
   "subject": "A lower price isn't always the answer",
   "match_subject": null,
   "file": "out/email/E2-01-N.html",
-  "chars": 27484
+  "chars": 27463
  },
  {
   "name": "E2-02",
@@ -162,7 +162,7 @@
   "subject": "What buyer feedback is really telling you",
   "match_subject": null,
   "file": "out/email/E2-08.html",
-  "chars": 16938
+  "chars": 16908
  },
  {
   "name": "E2-08-N",
@@ -173,7 +173,7 @@
   "subject": "What buyer feedback is really telling you",
   "match_subject": null,
   "file": "out/email/E2-08-N.html",
-  "chars": 16926
+  "chars": 16896
  },
  {
   "name": "E2-09",
@@ -272,7 +272,7 @@
   "subject": "A private second look at your property",
   "match_subject": null,
   "file": "out/email/E3-01.html",
-  "chars": 27537
+  "chars": 27540
  },
  {
   "name": "E3-01-N",
@@ -283,7 +283,7 @@
   "subject": "A private second look at your property",
   "match_subject": null,
   "file": "out/email/E3-01-N.html",
-  "chars": 27525
+  "chars": 27528
  },
  {
   "name": "E3-02",
@@ -426,7 +426,7 @@
   "subject": "What your showings revealed",
   "match_subject": null,
   "file": "out/email/E3-08.html",
-  "chars": 14600
+  "chars": 14578
  },
  {
   "name": "E3-08-N",
@@ -437,7 +437,7 @@
   "subject": "What your showings revealed",
   "match_subject": null,
   "file": "out/email/E3-08-N.html",
-  "chars": 14588
+  "chars": 14566
  },
  {
   "name": "E3-09",
