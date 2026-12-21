@@ -47,7 +47,7 @@
   "hi_there": false,
   "subject": "What to ask for from your last listing",
   "file": "out/email/E2-03.html",
-  "chars": 16728
+  "chars": 16727
  },
  {
   "name": "E2-03-N",
@@ -57,7 +57,7 @@
   "hi_there": true,
   "subject": "What to ask for from your last listing",
   "file": "out/email/E2-03-N.html",
-  "chars": 16716
+  "chars": 16715
  },
  {
   "name": "E2-04",
@@ -67,7 +67,7 @@
   "hi_there": false,
   "subject": "How I reach buyers before they start looking",
   "file": "out/email/E2-04.html",
-  "chars": 11759
+  "chars": 11752
  },
  {
   "name": "E2-04-N",
@@ -77,7 +77,7 @@
   "hi_there": true,
   "subject": "How I reach buyers before they start looking",
   "file": "out/email/E2-04-N.html",
-  "chars": 11747
+  "chars": 11740
  },
  {
   "name": "E2-05",
@@ -107,7 +107,7 @@
   "hi_there": false,
   "subject": "Your best feature shouldn't be photo 23",
   "file": "out/email/E2-06.html",
-  "chars": 14443
+  "chars": 14439
  },
  {
   "name": "E2-06-N",
@@ -117,7 +117,7 @@
   "hi_there": true,
   "subject": "Your best feature shouldn't be photo 23",
   "file": "out/email/E2-06-N.html",
-  "chars": 14431
+  "chars": 14427
  },
  {
   "name": "E2-07",
@@ -307,7 +307,7 @@
   "hi_there": false,
   "subject": "What I'd want to know every week",
   "file": "out/email/E3-04.html",
-  "chars": 11298
+  "chars": 11317
  },
  {
   "name": "E3-04-N",
@@ -317,7 +317,7 @@
   "hi_there": true,
   "subject": "What I'd want to know every week",
   "file": "out/email/E3-04-N.html",
-  "chars": 11286
+  "chars": 11305
  },
  {
   "name": "E3-05",
@@ -347,7 +347,7 @@
   "hi_there": false,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/E3-06.html",
-  "chars": 13479
+  "chars": 13459
  },
  {
   "name": "E3-06-N",
@@ -357,7 +357,7 @@
   "hi_there": true,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/E3-06-N.html",
-  "chars": 13467
+  "chars": 13447
  },
  {
   "name": "E3-07",
@@ -367,7 +367,7 @@
   "hi_there": false,
   "subject": "What should change before you list again",
   "file": "out/email/E3-07.html",
-  "chars": 16275
+  "chars": 16267
  },
  {
   "name": "E3-07-N",
@@ -377,7 +377,7 @@
   "hi_there": true,
   "subject": "What should change before you list again",
   "file": "out/email/E3-07-N.html",
-  "chars": 16263
+  "chars": 16255
  },
  {
   "name": "E3-08",

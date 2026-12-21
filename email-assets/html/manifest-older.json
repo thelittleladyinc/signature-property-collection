@@ -67,7 +67,7 @@
   "hi_there": false,
   "subject": "How I reach buyers before they start looking",
   "file": "out/email/O2-04.html",
-  "chars": 11764
+  "chars": 11757
  },
  {
   "name": "O2-04-N",
@@ -77,7 +77,7 @@
   "hi_there": true,
   "subject": "How I reach buyers before they start looking",
   "file": "out/email/O2-04-N.html",
-  "chars": 11752
+  "chars": 11745
  },
  {
   "name": "O2-05",
@@ -107,7 +107,7 @@
   "hi_there": false,
   "subject": "Your best feature shouldn't be photo 23",
   "file": "out/email/O2-06.html",
-  "chars": 14454
+  "chars": 14450
  },
  {
   "name": "O2-06-N",
@@ -117,7 +117,7 @@
   "hi_there": true,
   "subject": "Your best feature shouldn't be photo 23",
   "file": "out/email/O2-06-N.html",
-  "chars": 14442
+  "chars": 14438
  },
  {
   "name": "O2-07",
@@ -307,7 +307,7 @@
   "hi_there": false,
   "subject": "What I'd want to know every week",
   "file": "out/email/O3-04.html",
-  "chars": 11302
+  "chars": 11321
  },
  {
   "name": "O3-04-N",
@@ -317,7 +317,7 @@
   "hi_there": true,
   "subject": "What I'd want to know every week",
   "file": "out/email/O3-04-N.html",
-  "chars": 11290
+  "chars": 11309
  },
  {
   "name": "O3-05",
@@ -347,7 +347,7 @@
   "hi_there": false,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/O3-06.html",
-  "chars": 13483
+  "chars": 13463
  },
  {
   "name": "O3-06-N",
@@ -357,7 +357,7 @@
   "hi_there": true,
   "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/O3-06-N.html",
-  "chars": 13471
+  "chars": 13451
  },
  {
   "name": "O3-07",
@@ -367,7 +367,7 @@
   "hi_there": false,
   "subject": "What should change before you list again",
   "file": "out/email/O3-07.html",
-  "chars": 16286
+  "chars": 16278
  },
  {
   "name": "O3-07-N",
@@ -377,7 +377,7 @@
   "hi_there": true,
   "subject": "What should change before you list again",
   "file": "out/email/O3-07-N.html",
-  "chars": 16274
+  "chars": 16266
  },
  {
   "name": "O3-08",
