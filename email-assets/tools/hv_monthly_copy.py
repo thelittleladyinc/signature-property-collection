@@ -72,6 +72,12 @@ EMAILS = [
       ['Ask around and most people will tell you to sell in spring. Often they’re right.',
        'But a home with a big yard can look its best in June. A home near a school may suit a family who wants to move in July. And fewer homes for sale in winter can mean fewer homes to compete with.',
        'The right month is the one that shows off your home and fits your life.'],
+      list=('What each season tends to bring', [
+          ('1', 'Spring.', 'The most buyers, and the most homes competing for them.'),
+          ('2', 'Summer.', 'Yards and patios at their best, and families who want to move before school starts.'),
+          ('3', 'Fall.', 'Fewer, more serious buyers who want to be settled before the holidays.'),
+          ('4', 'Winter.', 'Fewer homes for sale, so the right one stands out. Warm light and a clear walk do a lot.')],
+           'These are patterns, not rules. Your street and your home can change the answer.'),
       ask=('Is there a month you’d pick?', 'Reply with it. I’ll map out the weeks leading up to it.'),
       close=dict(head='Spring starts in winter.', text='Small fixes, photos and paperwork take weeks. If spring is your season, winter is when I’d start.', href=utm(CAL, 'hm1-04'), label='Plan my season with me')),
 
@@ -122,6 +128,11 @@ EMAILS = [
       ['Homes don’t change much. Lives do.',
        'The kids move out, or more of them arrive. A job moves. The stairs get harder. The yard you loved becomes the yard you mow.',
        'Noticing that is not the same as deciding to move. It’s worth saying out loud, though.'],
+      list=('Before you decide, price out both', [
+          ('1', 'Making it fit.', 'A remodel, a main-floor bedroom or help with the yard. Get a real quote, not a guess.'),
+          ('2', 'Moving to fit.', 'What your home might sell for, what selling costs, and what the next one would cost.'),
+          ('3', 'The timing.', 'Which one you can do on your schedule, not someone else’s.')],
+           'Seeing both side by side usually makes the choice clearer. I’m glad to put the selling side together for you.'),
       ask=('What would your next home do better?', 'Reply with one thing. I’m happy to help you think it through, even if the move is years away.'),
       close=dict(head='Not sure what’s next?', text='Your home’s page is a good first step. It shows what your home might put toward the next one.', href=page('hm1-08'), label='See YOUR home’s page')),
 
@@ -169,8 +180,14 @@ EMAILS = [
       'A property shows differently in June than in January.', ('The right', 'season.'),
       'Long evenings, green lawns and open roads do a lot of the selling.',
       ['The calendar matters for every home. For yards, patios and views, it can matter a lot.',
-       'Buyers want to walk the property, see the water and drive the road. Some months make that easy. Some months make it a project.',
+       'Buyers want to walk the property, see the setting and drive the road. Some months make that easy. Some months make it a project.',
        'The right season also depends on your plans, so I’d rather pick it with you than for you.'],
+      list=('What each season tends to bring', [
+          ('1', 'Spring.', 'Buyers return, and so do the properties competing for them.'),
+          ('2', 'Summer.', 'Long evenings, green grounds and outdoor spaces at their best.'),
+          ('3', 'Fall.', 'Color, cooler days and serious buyers who want to be settled before winter.'),
+          ('4', 'Winter.', 'Fewer properties for sale, so the right one stands out. Interiors and views carry the photos.')],
+           'These are patterns, not rules. Your property and your plans can change the answer.'),
       ask=('Is there a month you’d pick?', 'Reply with it. I’ll map out the weeks leading up to it.'),
       close=dict(head='Your best season starts early.', text='Surveys, repairs, photos and video take time. If summer is your season, spring is when I’d start.', href=utm(CAL, 'hm2-04'), label='Plan my season with me')),
 
@@ -213,7 +230,7 @@ EMAILS = [
            'Every property is different. I’ll give you a timeline for yours, not an average.'),
       action=dict(kind='calendly', head='Have a move date in mind?', text='Tell me the date and I’ll work backward to when you’d want to start.',
                   href=utm(CAL, 'hm2-07'), label='Plan my timeline with me'),
-      close=dict(head='You’d never have to chase me.', text='You’d hear from me in writing every week without asking, and right away when something changes.')),
+      close=dict(head='Start from your date.', text='Pick the month you’d like to be moved by, and I’ll lay out every step that leads up to it.', href=utm(CAL, 'hm2-07'), label='Plan my timeline with me')),
 
     M('hm2', 'signature', 8, 'hm2-08', 'When the property doesn’t fit anymore', 'Next chapter',
       'More house than you need, or not enough. It happens.', ('When it doesn’t', 'fit anymore.'),
@@ -221,6 +238,11 @@ EMAILS = [
       ['A property that was perfect ten years ago can start to ask more than it gives.',
        'The kids leave, the stairs get harder. Or the opposite: you need more room than you have.',
        'Noticing that is not the same as deciding to move. It’s worth saying out loud, though.'],
+      list=('Before you decide, price out both', [
+          ('1', 'Making it fit.', 'A remodel, a main-level suite or help keeping up the grounds. Get a real quote, not a guess.'),
+          ('2', 'Moving to fit.', 'What your property might sell for, what selling costs, and what the next place would cost.'),
+          ('3', 'The timing.', 'Which one you can do on your schedule, not someone else’s.')],
+           'Seeing both side by side usually makes the choice clearer. I’m glad to put the selling side together for you.'),
       ask=('What would your next place do better?', 'Reply with one thing. I’m happy to help you think it through, even if the move is years away.'),
       close=dict(head='Not sure what’s next?', text='Your property page is a good first step. It shows what your property might put toward the next one.', href=page('hm2-08'), label='View my property page')),
 ]

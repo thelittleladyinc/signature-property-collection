@@ -4,8 +4,9 @@ Christine (card, Dec 21 10:56 AM MT): "Write a year 2, then repeat". After these
 Plan keys: hv1y2 = The Little Lady Sells Homes (Under $900k), hv2y2 = Signature ($900k+ or Acreage).
 Rules kept: no exclamation points, nothing against other agents, no invented stories or numbers, no "last email" or
 closing wording (the letters simply carry on), general guidance hedged. Proof lines reuse facts already approved
-in the live emails (Top 0.5% RealTrends Verified 2024, CREN, Friday written updates). No new videos: a video only
-goes in once Christine picks it from her library sheet.
+in the live emails (Top 0.5% RealTrends Verified 2024, CREN, Friday written updates). Videos only from her library
+sheet's "In your emails now" rows (L-uEVzq1bv4 Eaton, sold; e-_3Qs3liQ0 Erie, sold). Dec 21 second pass: Notice of
+Value facts made exact (odd years; Adams County assessor: notices by May 1, appeals due June 8).
 Public facts used: Colorado counties mail a Notice of Value each spring with a short protest window (larimer.gov
 assessor FAQ); radon is common in Colorado and often tested during inspections (cdphe.colorado.gov radon pages).
 """
@@ -40,10 +41,10 @@ EMAILS = [
 
     M('hv1y2', L, 2, 'hv1y2-02', 'Your Notice of Value is coming', 'Property taxes',
       'The county’s number and a buyer’s number are not the same thing.', ('The county’s', 'number.'),
-      'Every spring the county mails a value for your home. Here’s how to read it.',
-      ['Each spring, usually around the first of May, your county assessor mails a Notice of Value. It’s the number your property taxes start from.',
+      'Every other spring the county mails a new value for your home. Here’s how to read it.',
+      ['In odd-numbered years, like 2027, your county assessor mails a Notice of Value by May 1. It’s the number your property taxes start from for the next two years.',
        'It isn’t an appraisal and it isn’t what a buyer would pay. It comes from sales during a set period in the past, so it can run behind the market or ahead of it.',
-       'If it looks wrong, there is a short window to protest, and the notice tells you the deadline.'],
+       'If it looks wrong, there is a short window to appeal. For homes it usually closes June 8, and the notice tells you the exact date.'],
       list=('What I’d check', [
           ('1', 'The facts.', 'Square feet, bedrooms, basement finish. Mistakes happen.'),
           ('2', 'The sales they used.', 'Homes like yours, nearby, in the study period.'),
@@ -87,6 +88,7 @@ EMAILS = [
           ('1', 'Light.', 'Blinds open, bulbs matched, shot at the right time of day.'),
           ('2', 'Space.', 'Fewer things on counters and floors so rooms read bigger.'),
           ('3', 'The best part first.', 'If it’s the backyard, lead with the backyard.')], None),
+      video=('L-uEVzq1bv4', 'Here’s one of my tours. Watch what the camera leads with, and what it saves for later.', 'Small-town living in Eaton, Colorado'),
       ask=('What would you lead with?', 'Reply with the one room or view you’d want buyers to see first. I’ll tell you how I’d show it.'),
       close=pg('hv1y2-05', False)),
 
@@ -191,10 +193,10 @@ EMAILS = [
 
     M('hv2y2', S, 2, 'hv2y2-02', 'Your Notice of Value is coming', 'Property taxes',
       'The county’s number and a buyer’s number are not the same thing.', ('The county’s', 'number.'),
-      'Every spring the county mails a value for your property. Here’s how to read it.',
-      ['Each spring, usually around the first of May, your county assessor mails a Notice of Value. It’s the number your property taxes start from.',
+      'Every other spring the county mails a new value for your property. Here’s how to read it.',
+      ['In odd-numbered years, like 2027, your county assessor mails a Notice of Value by May 1. It’s the number your property taxes start from for the next two years.',
        'On a property like yours, it can miss what buyers actually pay for: the finish, the setting and recent updates.',
-       'If it looks wrong, there is a short window to protest, and the notice tells you the deadline.'],
+       'If it looks wrong, there is a short window to appeal. For homes it usually closes June 8, and the notice tells you the exact date.'],
       list=('What I’d check', [
           ('1', 'The facts.', 'Square feet, finished basement, bedrooms and baths.'),
           ('2', 'The sales they used.', 'Properties like yours, in the study period.'),
@@ -238,6 +240,7 @@ EMAILS = [
           ('1', 'The setting.', 'Aerial video shows what a single photo can’t.'),
           ('2', 'The light.', 'Golden hour does a lot for views and outdoor spaces.'),
           ('3', 'The best part first.', 'If it’s the view, lead with the view.')], None),
+      video=('e-_3Qs3liQ0', 'Here’s one of my tours. Watch how the setting and the finish come through before you ever reach the front door.', 'Inside a luxury home in small-town Colorado'),
       ask=('What would you lead with?', 'Reply with the one view or feature you’d want buyers to see first. I’ll tell you how I’d show it.'),
       close=pg('hv2y2-05', True)),
 

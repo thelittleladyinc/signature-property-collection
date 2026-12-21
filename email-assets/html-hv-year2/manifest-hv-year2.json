@@ -29,7 +29,7 @@
   "hi_there": false,
   "subject": "Your Notice of Value is coming",
   "file": "html-hv-year2/HV1-Y2-02.html",
-  "chars": 10655,
+  "chars": 10722,
   "code": "hv1y2-02"
  },
  {
@@ -40,7 +40,7 @@
   "hi_there": true,
   "subject": "Your Notice of Value is coming",
   "file": "html-hv-year2/HV1-Y2-02-N.html",
-  "chars": 10643,
+  "chars": 10710,
   "code": "hv1y2-02"
  },
  {
@@ -95,7 +95,7 @@
   "hi_there": false,
   "subject": "Your home\u2019s first showing happens online",
   "file": "html-hv-year2/HV1-Y2-05.html",
-  "chars": 10061,
+  "chars": 11184,
   "code": "hv1y2-05"
  },
  {
@@ -106,7 +106,7 @@
   "hi_there": true,
   "subject": "Your home\u2019s first showing happens online",
   "file": "html-hv-year2/HV1-Y2-05-N.html",
-  "chars": 10049,
+  "chars": 11172,
   "code": "hv1y2-05"
  },
  {
@@ -293,7 +293,7 @@
   "hi_there": false,
   "subject": "Your Notice of Value is coming",
   "file": "html-hv-year2/HV2-Y2-02.html",
-  "chars": 10591,
+  "chars": 10658,
   "code": "hv2y2-02"
  },
  {
@@ -304,7 +304,7 @@
   "hi_there": true,
   "subject": "Your Notice of Value is coming",
   "file": "html-hv-year2/HV2-Y2-02-N.html",
-  "chars": 10579,
+  "chars": 10646,
   "code": "hv2y2-02"
  },
  {
@@ -359,7 +359,7 @@
   "hi_there": false,
   "subject": "How a property like yours is first seen",
   "file": "html-hv-year2/HV2-Y2-05.html",
-  "chars": 10045,
+  "chars": 11207,
   "code": "hv2y2-05"
  },
  {
@@ -370,7 +370,7 @@
   "hi_there": true,
   "subject": "How a property like yours is first seen",
   "file": "html-hv-year2/HV2-Y2-05-N.html",
-  "chars": 10033,
+  "chars": 11195,
   "code": "hv2y2-05"
  },
  {
