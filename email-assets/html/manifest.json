@@ -8,7 +8,7 @@
   "subject": "A lower price isn't always the answer",
   "match_subject": null,
   "file": "out/email/E2-01.html",
-  "chars": 27487
+  "chars": 27496
  },
  {
   "name": "E2-01-N",
@@ -19,7 +19,7 @@
   "subject": "A lower price isn't always the answer",
   "match_subject": null,
   "file": "out/email/E2-01-N.html",
-  "chars": 27475
+  "chars": 27484
  },
  {
   "name": "E2-02",
@@ -52,7 +52,7 @@
   "subject": "What I'd do first for your home",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/E2-03.html",
-  "chars": 16894
+  "chars": 16906
  },
  {
   "name": "E2-03-N",
@@ -63,7 +63,7 @@
   "subject": "What I'd do first for your home",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/E2-03-N.html",
-  "chars": 16882
+  "chars": 16894
  },
  {
   "name": "E2-04",
@@ -272,7 +272,7 @@
   "subject": "A private second look at your property",
   "match_subject": null,
   "file": "out/email/E3-01.html",
-  "chars": 27528
+  "chars": 27537
  },
  {
   "name": "E3-01-N",
@@ -283,7 +283,7 @@
   "subject": "A private second look at your property",
   "match_subject": null,
   "file": "out/email/E3-01-N.html",
-  "chars": 27516
+  "chars": 27525
  },
  {
   "name": "E3-02",

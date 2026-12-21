@@ -8,7 +8,7 @@
   "subject": "Still thinking about selling?",
   "match_subject": null,
   "file": "out/email/O2-01.html",
-  "chars": 27512
+  "chars": 27521
  },
  {
   "name": "O2-01-N",
@@ -19,7 +19,7 @@
   "subject": "Still thinking about selling?",
   "match_subject": null,
   "file": "out/email/O2-01-N.html",
-  "chars": 27500
+  "chars": 27509
  },
  {
   "name": "O2-02",
@@ -52,7 +52,7 @@
   "subject": "What I'd do first for your home",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/O2-03.html",
-  "chars": 16934
+  "chars": 16946
  },
  {
   "name": "O2-03-N",
@@ -63,7 +63,7 @@
   "subject": "What I'd do first for your home",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/O2-03-N.html",
-  "chars": 16922
+  "chars": 16934
  },
  {
   "name": "O2-04",
@@ -272,7 +272,7 @@
   "subject": "Still thinking about selling?",
   "match_subject": null,
   "file": "out/email/O3-01.html",
-  "chars": 27631
+  "chars": 27640
  },
  {
   "name": "O3-01-N",
@@ -283,7 +283,7 @@
   "subject": "Still thinking about selling?",
   "match_subject": null,
   "file": "out/email/O3-01-N.html",
-  "chars": 27619
+  "chars": 27628
  },
  {
   "name": "O3-02",
@@ -316,7 +316,7 @@
   "subject": "What I'd do first for your property",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/O3-03.html",
-  "chars": 17072
+  "chars": 17080
  },
  {
   "name": "O3-03-N",
@@ -327,7 +327,7 @@
   "subject": "What I'd do first for your property",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/O3-03-N.html",
-  "chars": 17060
+  "chars": 17068
  },
  {
   "name": "O3-04",
