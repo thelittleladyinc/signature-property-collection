@@ -22,9 +22,8 @@ VIDEOS = {
     'bn3rConMMIM': 'video-home-value-tools', 'K8sjM8_7o5I': 'video-windsor-view', 'zFJtZuHf4fQ': 'video-negotiation',
     '5W3w3-0U4eg': 'video-dream-ranch', 'XzmrJS3zUI0': 'video-cabin-10-acres', 'JMsOXf8gg4Y': 'video-eaton-home',
     'PxB2iHNqT74': 'video-erie-short', 'dVonJhu_zCo': 'video-pierce-ranch', 'kdR6wbWPMQU': 'video-windsor-home',
+    'oNZBc-MxzUg': 'video-denver-tennyson',
 }
-# Known, but not on the live /go list yet: the link stays direct (it works, it is just not counted).
-PENDING = {'oNZBc-MxzUg'}  # Denver Tennyson home, Signature email 3; becomes video-denver-tennyson
 PLACES = {
     'calendly.com/thelittleladysellshomes/30min': 'calendar',
     'www.thelittleladysellshomes.com/search-homes.html': 'search-homes',
@@ -35,9 +34,11 @@ PLACES = {
     'www.facebook.com/thelittleladysellshomes': 'facebook',
     'www.instagram.com/thelittleladysellshomes': 'instagram',
     'www.tiktok.com/@thelittleladysellshomes': 'tiktok',
+    'www.zillow.com/how-much-is-my-home-worth': 'zillow',
+    'www.realtor.com/myhome': 'realtor',
 }
 KEEP = re.compile(r'^(tel:|#custom_field_|https://noco-newsletter\.onrender\.com/email-choices$|https://intelligence\.homeownerdb\.com/go/)')
-CODE = re.compile(r'^(?:e[23]o?|w1|re[12]|hv[12](?:m|y2))-(?:land|d?\d{2})$')
+CODE = re.compile(r'^(?:e[23]o?|w1|re[12]|hv[12](?:m|y2)|b1|pc)-(?:land|d?\d{2}s?)$')
 
 
 def place(url):
@@ -61,8 +62,6 @@ def track(text, given=None):
     def swap(m):
         nonlocal n
         if KEEP.match(m[1]):
-            return m[0]
-        if any(f'watch?v={v}' in m[1] for v in PENDING):
             return m[0]
         p = place(m[1])
         if not p:

@@ -372,9 +372,9 @@
   "subject": "What I'd do first for your property",
   "match_subject": "What to ask for from your last listing",
   "file": "tracked/E3-03.html",
-  "chars": 16840,
+  "chars": 16758,
   "code": "e3-d02",
-  "counted_links": 5
+  "counted_links": 7
  },
  {
   "name": "E3-03-N",
@@ -385,9 +385,9 @@
   "subject": "What I'd do first for your property",
   "match_subject": "What to ask for from your last listing",
   "file": "tracked/E3-03-N.html",
-  "chars": 16828,
+  "chars": 16746,
   "code": "e3-d02",
-  "counted_links": 5
+  "counted_links": 7
  },
  {
   "name": "E3-04",
@@ -1048,9 +1048,9 @@
   "subject": "What I'd do first for your property",
   "match_subject": "What to ask for from your last listing",
   "file": "tracked/O3-03.html",
-  "chars": 16878,
+  "chars": 16796,
   "code": "e3o-d02",
-  "counted_links": 5
+  "counted_links": 7
  },
  {
   "name": "O3-03-N",
@@ -1061,9 +1061,9 @@
   "subject": "What I'd do first for your property",
   "match_subject": "What to ask for from your last listing",
   "file": "tracked/O3-03-N.html",
-  "chars": 16866,
+  "chars": 16784,
   "code": "e3o-d02",
-  "counted_links": 5
+  "counted_links": 7
  },
  {
   "name": "O3-04",
@@ -2560,7 +2560,7 @@
   "subject": "A question about your home",
   "match_subject": null,
   "file": "tracked/W1-01.html",
-  "chars": 12568,
+  "chars": 12718,
   "code": "w1-d01",
   "counted_links": 7
  },
@@ -2573,7 +2573,7 @@
   "subject": "A question about your home",
   "match_subject": null,
   "file": "tracked/W1-01-N.html",
-  "chars": 12556,
+  "chars": 12706,
   "code": "w1-d01",
   "counted_links": 7
  },
@@ -2586,7 +2586,7 @@
   "subject": "What your home is worth right now",
   "match_subject": null,
   "file": "tracked/W1-02.html",
-  "chars": 11906,
+  "chars": 11941,
   "code": "w1-d05",
   "counted_links": 6
  },
@@ -2599,7 +2599,7 @@
   "subject": "What your home is worth right now",
   "match_subject": null,
   "file": "tracked/W1-02-N.html",
-  "chars": 11894,
+  "chars": 11929,
   "code": "w1-d05",
   "counted_links": 6
  },
@@ -2612,7 +2612,7 @@
   "subject": "Selling on your timeline",
   "match_subject": null,
   "file": "tracked/W1-03.html",
-  "chars": 12556,
+  "chars": 12581,
   "code": "w1-d11",
   "counted_links": 8
  },
@@ -2625,7 +2625,7 @@
   "subject": "Selling on your timeline",
   "match_subject": null,
   "file": "tracked/W1-03-N.html",
-  "chars": 12544,
+  "chars": 12569,
   "code": "w1-d11",
   "counted_links": 8
  },
@@ -2638,7 +2638,7 @@
   "subject": "Updates worth doing, and ones to skip",
   "match_subject": null,
   "file": "tracked/W1-04.html",
-  "chars": 12458,
+  "chars": 12447,
   "code": "w1-d21",
   "counted_links": 7
  },
@@ -2651,7 +2651,7 @@
   "subject": "Updates worth doing, and ones to skip",
   "match_subject": null,
   "file": "tracked/W1-04-N.html",
-  "chars": 12446,
+  "chars": 12435,
   "code": "w1-d21",
   "counted_links": 7
  },
@@ -2664,7 +2664,7 @@
   "subject": "Should I keep you posted?",
   "match_subject": null,
   "file": "tracked/W1-05.html",
-  "chars": 12552,
+  "chars": 12617,
   "code": "w1-d36",
   "counted_links": 7
  },
@@ -2677,7 +2677,7 @@
   "subject": "Should I keep you posted?",
   "match_subject": null,
   "file": "tracked/W1-05-N.html",
-  "chars": 12540,
+  "chars": 12605,
   "code": "w1-d36",
   "counted_links": 7
  },
@@ -2690,7 +2690,7 @@
   "subject": "Still in Northern Colorado?",
   "match_subject": null,
   "file": "tracked/RE1-01.html",
-  "chars": 12435,
+  "chars": 12499,
   "code": "re1-d01",
   "counted_links": 7
  },
@@ -2703,7 +2703,7 @@
   "subject": "Still in Northern Colorado?",
   "match_subject": null,
   "file": "tracked/RE1-01-N.html",
-  "chars": 12423,
+  "chars": 12487,
   "code": "re1-d01",
   "counted_links": 7
  },
@@ -2716,7 +2716,7 @@
   "subject": "What's your home worth today?",
   "match_subject": null,
   "file": "tracked/RE1-02.html",
-  "chars": 12529,
+  "chars": 12993,
   "code": "re1-d08",
   "counted_links": 8
  },
@@ -2729,7 +2729,7 @@
   "subject": "What's your home worth today?",
   "match_subject": null,
   "file": "tracked/RE1-02-N.html",
-  "chars": 12517,
+  "chars": 12981,
   "code": "re1-d08",
   "counted_links": 8
  },
@@ -2768,7 +2768,7 @@
   "subject": "It has been some time",
   "match_subject": null,
   "file": "tracked/RE2-01.html",
-  "chars": 12374,
+  "chars": 12530,
   "code": "re2-d01",
   "counted_links": 7
  },
@@ -2781,7 +2781,7 @@
   "subject": "It has been some time",
   "match_subject": null,
   "file": "tracked/RE2-01-N.html",
-  "chars": 12362,
+  "chars": 12518,
   "code": "re2-d01",
   "counted_links": 7
  },
@@ -2794,7 +2794,7 @@
   "subject": "Your property's position today",
   "match_subject": null,
   "file": "tracked/RE2-02.html",
-  "chars": 12078,
+  "chars": 12092,
   "code": "re2-d08",
   "counted_links": 8
  },
@@ -2807,7 +2807,7 @@
   "subject": "Your property's position today",
   "match_subject": null,
   "file": "tracked/RE2-02-N.html",
-  "chars": 12066,
+  "chars": 12080,
   "code": "re2-d08",
   "counted_links": 8
  },
@@ -2836,5 +2836,181 @@
   "chars": 12680,
   "code": "re2-d22",
   "counted_links": 8
+ },
+ {
+  "name": "B1-01",
+  "plan": "B1",
+  "no": 1,
+  "hi_there": false,
+  "subject": "What does the right home need to do for you?",
+  "file": "tracked/B1-01.html",
+  "code": "b1-01",
+  "chars": 11313,
+  "counted_links": 7
+ },
+ {
+  "name": "B1-01-N",
+  "plan": "B1",
+  "no": 1,
+  "hi_there": true,
+  "subject": "What does the right home need to do for you?",
+  "file": "tracked/B1-01-N.html",
+  "code": "b1-01",
+  "chars": 11301,
+  "counted_links": 7
+ },
+ {
+  "name": "B1-02",
+  "plan": "B1",
+  "no": 2,
+  "hi_there": false,
+  "subject": "The price is only part of the picture",
+  "file": "tracked/B1-02.html",
+  "code": "b1-02",
+  "chars": 11075,
+  "counted_links": 5
+ },
+ {
+  "name": "B1-02-N",
+  "plan": "B1",
+  "no": 2,
+  "hi_there": true,
+  "subject": "The price is only part of the picture",
+  "file": "tracked/B1-02-N.html",
+  "code": "b1-02",
+  "chars": 11063,
+  "counted_links": 5
+ },
+ {
+  "name": "B1-03",
+  "plan": "B1",
+  "no": 3,
+  "hi_there": false,
+  "subject": "A showing is your chance to ask better questions",
+  "file": "tracked/B1-03.html",
+  "code": "b1-03",
+  "chars": 11738,
+  "counted_links": 7
+ },
+ {
+  "name": "B1-03-N",
+  "plan": "B1",
+  "no": 3,
+  "hi_there": true,
+  "subject": "A showing is your chance to ask better questions",
+  "file": "tracked/B1-03-N.html",
+  "code": "b1-03",
+  "chars": 11726,
+  "counted_links": 7
+ },
+ {
+  "name": "B1-04",
+  "plan": "B1",
+  "no": 4,
+  "hi_there": false,
+  "subject": "The terms matter as much as the price",
+  "file": "tracked/B1-04.html",
+  "code": "b1-04",
+  "chars": 12476,
+  "counted_links": 6
+ },
+ {
+  "name": "B1-04-N",
+  "plan": "B1",
+  "no": 4,
+  "hi_there": true,
+  "subject": "The terms matter as much as the price",
+  "file": "tracked/B1-04-N.html",
+  "code": "b1-04",
+  "chars": 12464,
+  "counted_links": 6
+ },
+ {
+  "name": "B1-05",
+  "plan": "B1",
+  "no": 5,
+  "hi_there": false,
+  "subject": "What have the homes you have seen taught you?",
+  "file": "tracked/B1-05.html",
+  "code": "b1-05",
+  "chars": 11230,
+  "counted_links": 7
+ },
+ {
+  "name": "B1-05-N",
+  "plan": "B1",
+  "no": 5,
+  "hi_there": true,
+  "subject": "What have the homes you have seen taught you?",
+  "file": "tracked/B1-05-N.html",
+  "code": "b1-05",
+  "chars": 11218,
+  "counted_links": 7
+ },
+ {
+  "name": "B1-06",
+  "plan": "B1",
+  "no": 6,
+  "hi_there": false,
+  "subject": "Keep looking, change direction, or pause?",
+  "file": "tracked/B1-06.html",
+  "code": "b1-06",
+  "chars": 10338,
+  "counted_links": 5
+ },
+ {
+  "name": "B1-06-N",
+  "plan": "B1",
+  "no": 6,
+  "hi_there": true,
+  "subject": "Keep looking, change direction, or pause?",
+  "file": "tracked/B1-06-N.html",
+  "code": "b1-06",
+  "chars": 10326,
+  "counted_links": 5
+ },
+ {
+  "name": "PC-01",
+  "plan": "PC",
+  "no": 1,
+  "hi_there": false,
+  "subject": "Your home’s value, checked three ways",
+  "code": "pc-01",
+  "file": "tracked/PC-01.html",
+  "chars": 14446,
+  "counted_links": 7
+ },
+ {
+  "name": "PC-01-N",
+  "plan": "PC",
+  "no": 1,
+  "hi_there": true,
+  "subject": "Your home’s value, checked three ways",
+  "code": "pc-01",
+  "file": "tracked/PC-01-N.html",
+  "chars": 14434,
+  "counted_links": 7
+ },
+ {
+  "name": "PC-01S",
+  "plan": "PCS",
+  "no": 1,
+  "hi_there": false,
+  "subject": "Your property’s value, checked three ways",
+  "code": "pc-01s",
+  "file": "tracked/PC-01S.html",
+  "chars": 14507,
+  "counted_links": 7
+ },
+ {
+  "name": "PC-01S-N",
+  "plan": "PCS",
+  "no": 1,
+  "hi_there": true,
+  "subject": "Your property’s value, checked three ways",
+  "code": "pc-01s",
+  "file": "tracked/PC-01S-N.html",
+  "chars": 14495,
+  "counted_links": 7
  }
 ]
