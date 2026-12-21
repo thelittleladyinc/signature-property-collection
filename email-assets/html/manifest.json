@@ -7,7 +7,7 @@
   "hi_there": false,
   "subject": "A lower price isn't always the answer",
   "file": "out/email/E2-01.html",
-  "chars": 26101
+  "chars": 27458
  },
  {
   "name": "E2-01-N",
@@ -17,7 +17,7 @@
   "hi_there": true,
   "subject": "A lower price isn't always the answer",
   "file": "out/email/E2-01-N.html",
-  "chars": 26089
+  "chars": 27446
  },
  {
   "name": "E2-02",
@@ -43,180 +43,200 @@
   "name": "E2-03",
   "plan": "E2",
   "no": 3,
-  "day": 3,
+  "day": 2,
   "hi_there": false,
-  "subject": "How I reach buyers before they start looking",
+  "subject": "What to ask for from your last listing",
   "file": "out/email/E2-03.html",
-  "chars": 11525
+  "chars": 16728
  },
  {
   "name": "E2-03-N",
   "plan": "E2",
   "no": 3,
-  "day": 3,
+  "day": 2,
   "hi_there": true,
-  "subject": "How I reach buyers before they start looking",
+  "subject": "What to ask for from your last listing",
   "file": "out/email/E2-03-N.html",
-  "chars": 11513
+  "chars": 16716
  },
  {
   "name": "E2-04",
   "plan": "E2",
   "no": 4,
-  "day": 5,
+  "day": 3,
   "hi_there": false,
-  "subject": "A price change should have a reason behind it",
+  "subject": "How I reach buyers before they start looking",
   "file": "out/email/E2-04.html",
-  "chars": 13766
+  "chars": 11759
  },
  {
   "name": "E2-04-N",
   "plan": "E2",
   "no": 4,
-  "day": 5,
+  "day": 3,
   "hi_there": true,
-  "subject": "A price change should have a reason behind it",
+  "subject": "How I reach buyers before they start looking",
   "file": "out/email/E2-04-N.html",
-  "chars": 13754
+  "chars": 11747
  },
  {
   "name": "E2-05",
   "plan": "E2",
   "no": 5,
-  "day": 8,
+  "day": 5,
   "hi_there": false,
-  "subject": "Your best feature shouldn't be photo 23",
+  "subject": "A price change should have a reason behind it",
   "file": "out/email/E2-05.html",
-  "chars": 14495
+  "chars": 13766
  },
  {
   "name": "E2-05-N",
   "plan": "E2",
   "no": 5,
-  "day": 8,
+  "day": 5,
   "hi_there": true,
-  "subject": "Your best feature shouldn't be photo 23",
+  "subject": "A price change should have a reason behind it",
   "file": "out/email/E2-05-N.html",
-  "chars": 14483
+  "chars": 13754
  },
  {
   "name": "E2-06",
   "plan": "E2",
   "no": 6,
-  "day": 12,
+  "day": 8,
   "hi_there": false,
-  "subject": "3 questions to ask any agent you interview",
+  "subject": "Your best feature shouldn't be photo 23",
   "file": "out/email/E2-06.html",
-  "chars": 14553
+  "chars": 14495
  },
  {
   "name": "E2-06-N",
   "plan": "E2",
   "no": 6,
-  "day": 12,
+  "day": 8,
   "hi_there": true,
-  "subject": "3 questions to ask any agent you interview",
+  "subject": "Your best feature shouldn't be photo 23",
   "file": "out/email/E2-06-N.html",
-  "chars": 14541
+  "chars": 14483
  },
  {
   "name": "E2-07",
   "plan": "E2",
   "no": 7,
-  "day": 18,
+  "day": 12,
   "hi_there": false,
-  "subject": "What buyer feedback is really telling you",
+  "subject": "3 questions to ask any agent you interview",
   "file": "out/email/E2-07.html",
-  "chars": 16990
+  "chars": 14553
  },
  {
   "name": "E2-07-N",
   "plan": "E2",
   "no": 7,
-  "day": 18,
+  "day": 12,
   "hi_there": true,
-  "subject": "What buyer feedback is really telling you",
+  "subject": "3 questions to ask any agent you interview",
   "file": "out/email/E2-07-N.html",
-  "chars": 16978
+  "chars": 14541
  },
  {
   "name": "E2-08",
   "plan": "E2",
   "no": 8,
-  "day": 28,
+  "day": 18,
   "hi_there": false,
-  "subject": "The square footage question that changes your value",
+  "subject": "What buyer feedback is really telling you",
   "file": "out/email/E2-08.html",
-  "chars": 12604
+  "chars": 16990
  },
  {
   "name": "E2-08-N",
   "plan": "E2",
   "no": 8,
-  "day": 28,
+  "day": 18,
   "hi_there": true,
-  "subject": "The square footage question that changes your value",
+  "subject": "What buyer feedback is really telling you",
   "file": "out/email/E2-08-N.html",
-  "chars": 12592
+  "chars": 16978
  },
  {
   "name": "E2-09",
   "plan": "E2",
   "no": 9,
-  "day": 45,
+  "day": 28,
   "hi_there": false,
-  "subject": "What the sale down the street really means",
+  "subject": "The square footage question that changes your value",
   "file": "out/email/E2-09.html",
-  "chars": 13884
+  "chars": 12604
  },
  {
   "name": "E2-09-N",
   "plan": "E2",
   "no": 9,
-  "day": 45,
+  "day": 28,
   "hi_there": true,
-  "subject": "What the sale down the street really means",
+  "subject": "The square footage question that changes your value",
   "file": "out/email/E2-09-N.html",
-  "chars": 13872
+  "chars": 12592
  },
  {
   "name": "E2-10",
   "plan": "E2",
   "no": 10,
-  "day": 60,
+  "day": 45,
   "hi_there": false,
-  "subject": "Please don't remodel the kitchen yet",
+  "subject": "What the sale down the street really means",
   "file": "out/email/E2-10.html",
-  "chars": 16302
+  "chars": 13884
  },
  {
   "name": "E2-10-N",
   "plan": "E2",
   "no": 10,
-  "day": 60,
+  "day": 45,
   "hi_there": true,
-  "subject": "Please don't remodel the kitchen yet",
+  "subject": "What the sale down the street really means",
   "file": "out/email/E2-10-N.html",
-  "chars": 16290
+  "chars": 13872
  },
  {
   "name": "E2-11",
   "plan": "E2",
   "no": 11,
-  "day": 90,
+  "day": 60,
   "hi_there": false,
-  "subject": "Which home would you compare yours to?",
+  "subject": "Please don't remodel the kitchen yet",
   "file": "out/email/E2-11.html",
-  "chars": 11218
+  "chars": 16302
  },
  {
   "name": "E2-11-N",
   "plan": "E2",
   "no": 11,
+  "day": 60,
+  "hi_there": true,
+  "subject": "Please don't remodel the kitchen yet",
+  "file": "out/email/E2-11-N.html",
+  "chars": 16290
+ },
+ {
+  "name": "E2-12",
+  "plan": "E2",
+  "no": 12,
+  "day": 90,
+  "hi_there": false,
+  "subject": "Which home would you compare yours to?",
+  "file": "out/email/E2-12.html",
+  "chars": 11218
+ },
+ {
+  "name": "E2-12-N",
+  "plan": "E2",
+  "no": 12,
   "day": 90,
   "hi_there": true,
   "subject": "Which home would you compare yours to?",
-  "file": "out/email/E2-11-N.html",
+  "file": "out/email/E2-12-N.html",
   "chars": 11206
  },
  {
@@ -227,7 +247,7 @@
   "hi_there": false,
   "subject": "A private second look at your property",
   "file": "out/email/E3-01.html",
-  "chars": 26320
+  "chars": 27419
  },
  {
   "name": "E3-01-N",
@@ -237,7 +257,7 @@
   "hi_there": true,
   "subject": "A private second look at your property",
   "file": "out/email/E3-01-N.html",
-  "chars": 26308
+  "chars": 27407
  },
  {
   "name": "E3-02",
@@ -247,7 +267,7 @@
   "hi_there": false,
   "subject": "I made two videos to sell one home",
   "file": "out/email/E3-02.html",
-  "chars": 14112
+  "chars": 14335
  },
  {
   "name": "E3-02-N",
@@ -257,186 +277,206 @@
   "hi_there": true,
   "subject": "I made two videos to sell one home",
   "file": "out/email/E3-02-N.html",
-  "chars": 14100
+  "chars": 14323
  },
  {
   "name": "E3-03",
   "plan": "E3",
   "no": 3,
-  "day": 3,
+  "day": 2,
   "hi_there": false,
-  "subject": "What I'd want to know every week",
+  "subject": "What to ask for from your last listing",
   "file": "out/email/E3-03.html",
-  "chars": 11298
+  "chars": 16837
  },
  {
   "name": "E3-03-N",
   "plan": "E3",
   "no": 3,
-  "day": 3,
+  "day": 2,
   "hi_there": true,
-  "subject": "What I'd want to know every week",
+  "subject": "What to ask for from your last listing",
   "file": "out/email/E3-03-N.html",
-  "chars": 11286
+  "chars": 16825
  },
  {
   "name": "E3-04",
   "plan": "E3",
   "no": 4,
-  "day": 5,
+  "day": 3,
   "hi_there": false,
-  "subject": "Before you reconsider your price",
+  "subject": "What I'd want to know every week",
   "file": "out/email/E3-04.html",
-  "chars": 14079
+  "chars": 11298
  },
  {
   "name": "E3-04-N",
   "plan": "E3",
   "no": 4,
-  "day": 5,
+  "day": 3,
   "hi_there": true,
-  "subject": "Before you reconsider your price",
+  "subject": "What I'd want to know every week",
   "file": "out/email/E3-04-N.html",
-  "chars": 14067
+  "chars": 11286
  },
  {
   "name": "E3-05",
   "plan": "E3",
   "no": 5,
-  "day": 8,
+  "day": 5,
   "hi_there": false,
-  "subject": "What buyers can't see in a 20-minute showing",
+  "subject": "Before you reconsider your price",
   "file": "out/email/E3-05.html",
-  "chars": 13403
+  "chars": 14079
  },
  {
   "name": "E3-05-N",
   "plan": "E3",
   "no": 5,
-  "day": 8,
+  "day": 5,
   "hi_there": true,
-  "subject": "What buyers can't see in a 20-minute showing",
+  "subject": "Before you reconsider your price",
   "file": "out/email/E3-05-N.html",
-  "chars": 13391
+  "chars": 14067
  },
  {
   "name": "E3-06",
   "plan": "E3",
   "no": 6,
-  "day": 12,
+  "day": 8,
   "hi_there": false,
-  "subject": "What should change before you list again",
+  "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/E3-06.html",
-  "chars": 16319
+  "chars": 13523
  },
  {
   "name": "E3-06-N",
   "plan": "E3",
   "no": 6,
-  "day": 12,
+  "day": 8,
   "hi_there": true,
-  "subject": "What should change before you list again",
+  "subject": "What buyers can't see in a 20-minute showing",
   "file": "out/email/E3-06-N.html",
-  "chars": 16307
+  "chars": 13511
  },
  {
   "name": "E3-07",
   "plan": "E3",
   "no": 7,
-  "day": 18,
+  "day": 12,
   "hi_there": false,
-  "subject": "What your showings revealed",
+  "subject": "What should change before you list again",
   "file": "out/email/E3-07.html",
-  "chars": 14644
+  "chars": 16319
  },
  {
   "name": "E3-07-N",
   "plan": "E3",
   "no": 7,
-  "day": 18,
+  "day": 12,
   "hi_there": true,
-  "subject": "What your showings revealed",
+  "subject": "What should change before you list again",
   "file": "out/email/E3-07-N.html",
-  "chars": 14632
+  "chars": 16307
  },
  {
   "name": "E3-08",
   "plan": "E3",
   "no": 8,
-  "day": 28,
+  "day": 18,
   "hi_there": false,
-  "subject": "The closest sale may be the wrong comparison",
+  "subject": "What your showings revealed",
   "file": "out/email/E3-08.html",
-  "chars": 11341
+  "chars": 14644
  },
  {
   "name": "E3-08-N",
   "plan": "E3",
   "no": 8,
-  "day": 28,
+  "day": 18,
   "hi_there": true,
-  "subject": "The closest sale may be the wrong comparison",
+  "subject": "What your showings revealed",
   "file": "out/email/E3-08-N.html",
-  "chars": 11329
+  "chars": 14632
  },
  {
   "name": "E3-09",
   "plan": "E3",
   "no": 9,
-  "day": 45,
+  "day": 28,
   "hi_there": false,
-  "subject": "What the sold price doesn't tell you",
+  "subject": "The closest sale may be the wrong comparison",
   "file": "out/email/E3-09.html",
-  "chars": 13966
+  "chars": 11341
  },
  {
   "name": "E3-09-N",
   "plan": "E3",
   "no": 9,
-  "day": 45,
+  "day": 28,
   "hi_there": true,
-  "subject": "What the sold price doesn't tell you",
+  "subject": "The closest sale may be the wrong comparison",
   "file": "out/email/E3-09-N.html",
-  "chars": 13954
+  "chars": 11329
  },
  {
   "name": "E3-10",
   "plan": "E3",
   "no": 10,
-  "day": 60,
+  "day": 45,
   "hi_there": false,
-  "subject": "Would you spend $15,000 to make $10,000?",
+  "subject": "What the sold price doesn't tell you",
   "file": "out/email/E3-10.html",
-  "chars": 16173
+  "chars": 13966
  },
  {
   "name": "E3-10-N",
   "plan": "E3",
   "no": 10,
-  "day": 60,
+  "day": 45,
   "hi_there": true,
-  "subject": "Would you spend $15,000 to make $10,000?",
+  "subject": "What the sold price doesn't tell you",
   "file": "out/email/E3-10-N.html",
-  "chars": 16161
+  "chars": 13954
  },
  {
   "name": "E3-11",
   "plan": "E3",
   "no": 11,
-  "day": 90,
+  "day": 60,
   "hi_there": false,
-  "subject": "What would be hardest to replace?",
+  "subject": "Would you spend $15,000 to make $10,000?",
   "file": "out/email/E3-11.html",
-  "chars": 11409
+  "chars": 16173
  },
  {
   "name": "E3-11-N",
   "plan": "E3",
   "no": 11,
+  "day": 60,
+  "hi_there": true,
+  "subject": "Would you spend $15,000 to make $10,000?",
+  "file": "out/email/E3-11-N.html",
+  "chars": 16161
+ },
+ {
+  "name": "E3-12",
+  "plan": "E3",
+  "no": 12,
+  "day": 90,
+  "hi_there": false,
+  "subject": "What would be hardest to replace?",
+  "file": "out/email/E3-12.html",
+  "chars": 11409
+ },
+ {
+  "name": "E3-12-N",
+  "plan": "E3",
+  "no": 12,
   "day": 90,
   "hi_there": true,
   "subject": "What would be hardest to replace?",
-  "file": "out/email/E3-11-N.html",
+  "file": "out/email/E3-12-N.html",
   "chars": 11397
  }
 ]
