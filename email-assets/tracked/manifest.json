@@ -1984,7 +1984,7 @@
   "subject": "What your buyer will ask about first",
   "source": "new1",
   "file": "tracked/HV2-02.html",
-  "chars": 11234,
+  "chars": 11141,
   "code": "hv2m-02",
   "counted_links": 4
  },
@@ -1997,7 +1997,7 @@
   "subject": "What your buyer will ask about first",
   "source": "new1",
   "file": "tracked/HV2-02-N.html",
-  "chars": 11222,
+  "chars": 11129,
   "code": "hv2m-02",
   "counted_links": 4
  },
@@ -2036,9 +2036,9 @@
   "subject": "A refreshed view of your property",
   "source": "hv2",
   "file": "tracked/HV2-04.html",
-  "chars": 12483,
+  "chars": 11450,
   "code": "hv2m-04",
-  "counted_links": 6
+  "counted_links": 4
  },
  {
   "name": "HV2-04-N",
@@ -2049,9 +2049,9 @@
   "subject": "A refreshed view of your property",
   "source": "hv2",
   "file": "tracked/HV2-04-N.html",
-  "chars": 12471,
+  "chars": 11438,
   "code": "hv2m-04",
-  "counted_links": 6
+  "counted_links": 4
  },
  {
   "name": "HV2-05",
@@ -2062,7 +2062,7 @@
   "subject": "Start a property file this year",
   "source": "new3",
   "file": "tracked/HV2-05.html",
-  "chars": 10503,
+  "chars": 10473,
   "code": "hv2m-05",
   "counted_links": 4
  },
@@ -2075,7 +2075,7 @@
   "subject": "Start a property file this year",
   "source": "new3",
   "file": "tracked/HV2-05-N.html",
-  "chars": 10491,
+  "chars": 10461,
   "code": "hv2m-05",
   "counted_links": 4
  },
@@ -2088,7 +2088,7 @@
   "subject": "Why timing matters more for a property like yours",
   "source": "new4",
   "file": "tracked/HV2-06.html",
-  "chars": 8422,
+  "chars": 8430,
   "code": "hv2m-06",
   "counted_links": 5
  },
@@ -2101,7 +2101,7 @@
   "subject": "Why timing matters more for a property like yours",
   "source": "new4",
   "file": "tracked/HV2-06-N.html",
-  "chars": 8410,
+  "chars": 8418,
   "code": "hv2m-06",
   "counted_links": 5
  },
@@ -2114,7 +2114,7 @@
   "subject": "Not whether, but when",
   "source": "hv3",
   "file": "tracked/HV2-07.html",
-  "chars": 11862,
+  "chars": 11856,
   "code": "hv2m-07",
   "counted_links": 5
  },
@@ -2127,7 +2127,7 @@
   "subject": "Not whether, but when",
   "source": "hv3",
   "file": "tracked/HV2-07-N.html",
-  "chars": 11850,
+  "chars": 11844,
   "code": "hv2m-07",
   "counted_links": 5
  },
@@ -2140,7 +2140,7 @@
   "subject": "What a pre-listing inspection can save you",
   "source": "new5",
   "file": "tracked/HV2-08.html",
-  "chars": 10844,
+  "chars": 10800,
   "code": "hv2m-08",
   "counted_links": 5
  },
@@ -2153,7 +2153,7 @@
   "subject": "What a pre-listing inspection can save you",
   "source": "new5",
   "file": "tracked/HV2-08-N.html",
-  "chars": 10832,
+  "chars": 10788,
   "code": "hv2m-08",
   "counted_links": 5
  },
@@ -2166,7 +2166,7 @@
   "subject": "Keep it, rent it or sell it?",
   "source": "new6",
   "file": "tracked/HV2-09.html",
-  "chars": 10461,
+  "chars": 10462,
   "code": "hv2m-09",
   "counted_links": 4
  },
@@ -2179,7 +2179,7 @@
   "subject": "Keep it, rent it or sell it?",
   "source": "new6",
   "file": "tracked/HV2-09-N.html",
-  "chars": 10449,
+  "chars": 10450,
   "code": "hv2m-09",
   "counted_links": 4
  },
@@ -2192,7 +2192,7 @@
   "subject": "How long does selling really take?",
   "source": "new7",
   "file": "tracked/HV2-10.html",
-  "chars": 10208,
+  "chars": 10190,
   "code": "hv2m-10",
   "counted_links": 5
  },
@@ -2205,7 +2205,7 @@
   "subject": "How long does selling really take?",
   "source": "new7",
   "file": "tracked/HV2-10-N.html",
-  "chars": 10196,
+  "chars": 10178,
   "code": "hv2m-10",
   "counted_links": 5
  },
@@ -2218,7 +2218,7 @@
   "subject": "When the property doesn’t fit anymore",
   "source": "new8",
   "file": "tracked/HV2-11.html",
-  "chars": 8476,
+  "chars": 8463,
   "code": "hv2m-11",
   "counted_links": 4
  },
@@ -2231,7 +2231,7 @@
   "subject": "When the property doesn’t fit anymore",
   "source": "new8",
   "file": "tracked/HV2-11-N.html",
-  "chars": 8464,
+  "chars": 8451,
   "code": "hv2m-11",
   "counted_links": 4
  },
@@ -2557,7 +2557,7 @@
   "hi_there": false,
   "subject": "Another year at your property",
   "file": "tracked/HV2-Y2-01.html",
-  "chars": 9814,
+  "chars": 9819,
   "code": "hv2y2-01",
   "counted_links": 4
  },
@@ -2569,7 +2569,7 @@
   "hi_there": true,
   "subject": "Another year at your property",
   "file": "tracked/HV2-Y2-01-N.html",
-  "chars": 9802,
+  "chars": 9807,
   "code": "hv2y2-01",
   "counted_links": 4
  },
@@ -2581,7 +2581,7 @@
   "hi_there": false,
   "subject": "Your Notice of Value is coming",
   "file": "tracked/HV2-Y2-02.html",
-  "chars": 10679,
+  "chars": 10623,
   "code": "hv2y2-02",
   "counted_links": 4
  },
@@ -2593,7 +2593,7 @@
   "hi_there": true,
   "subject": "Your Notice of Value is coming",
   "file": "tracked/HV2-Y2-02-N.html",
-  "chars": 10667,
+  "chars": 10611,
   "code": "hv2y2-02",
   "counted_links": 4
  },
@@ -2603,9 +2603,9 @@
   "no": 3,
   "day": 60,
   "hi_there": false,
-  "subject": "Improvements that add value to land",
+  "subject": "Projects that pay you back, and ones that don’t",
   "file": "tracked/HV2-Y2-03.html",
-  "chars": 10505,
+  "chars": 10491,
   "code": "hv2y2-03",
   "counted_links": 4
  },
@@ -2615,9 +2615,9 @@
   "no": 3,
   "day": 60,
   "hi_there": true,
-  "subject": "Improvements that add value to land",
+  "subject": "Projects that pay you back, and ones that don’t",
   "file": "tracked/HV2-Y2-03-N.html",
-  "chars": 10493,
+  "chars": 10479,
   "code": "hv2y2-03",
   "counted_links": 4
  },
@@ -2653,7 +2653,7 @@
   "hi_there": false,
   "subject": "How a property like yours is first seen",
   "file": "tracked/HV2-Y2-05.html",
-  "chars": 10076,
+  "chars": 10077,
   "code": "hv2y2-05",
   "counted_links": 4
  },
@@ -2665,7 +2665,7 @@
   "hi_there": true,
   "subject": "How a property like yours is first seen",
   "file": "tracked/HV2-Y2-05-N.html",
-  "chars": 10064,
+  "chars": 10065,
   "code": "hv2y2-05",
   "counted_links": 4
  },
@@ -2677,7 +2677,7 @@
   "hi_there": false,
   "subject": "What an appraiser looks at on a unique property",
   "file": "tracked/HV2-Y2-06.html",
-  "chars": 10535,
+  "chars": 10526,
   "code": "hv2y2-06",
   "counted_links": 4
  },
@@ -2689,7 +2689,7 @@
   "hi_there": true,
   "subject": "What an appraiser looks at on a unique property",
   "file": "tracked/HV2-Y2-06-N.html",
-  "chars": 10523,
+  "chars": 10514,
   "code": "hv2y2-06",
   "counted_links": 4
  },
@@ -2701,7 +2701,7 @@
   "hi_there": false,
   "subject": "Reading the sales around you",
   "file": "tracked/HV2-Y2-07.html",
-  "chars": 10515,
+  "chars": 10519,
   "code": "hv2y2-07",
   "counted_links": 4
  },
@@ -2713,7 +2713,7 @@
   "hi_there": true,
   "subject": "Reading the sales around you",
   "file": "tracked/HV2-Y2-07-N.html",
-  "chars": 10503,
+  "chars": 10507,
   "code": "hv2y2-07",
   "counted_links": 4
  },
@@ -2725,7 +2725,7 @@
   "hi_there": false,
   "subject": "Your seasonal property checklist",
   "file": "tracked/HV2-Y2-08.html",
-  "chars": 10260,
+  "chars": 10270,
   "code": "hv2y2-08",
   "counted_links": 4
  },
@@ -2737,7 +2737,7 @@
   "hi_there": true,
   "subject": "Your seasonal property checklist",
   "file": "tracked/HV2-Y2-08-N.html",
-  "chars": 10248,
+  "chars": 10258,
   "code": "hv2y2-08",
   "counted_links": 4
  },
@@ -2749,7 +2749,7 @@
   "hi_there": false,
   "subject": "What happens after you accept an offer",
   "file": "tracked/HV2-Y2-09.html",
-  "chars": 10871,
+  "chars": 10853,
   "code": "hv2y2-09",
   "counted_links": 4
  },
@@ -2761,7 +2761,7 @@
   "hi_there": true,
   "subject": "What happens after you accept an offer",
   "file": "tracked/HV2-Y2-09-N.html",
-  "chars": 10859,
+  "chars": 10841,
   "code": "hv2y2-09",
   "counted_links": 4
  },
@@ -2773,7 +2773,7 @@
   "hi_there": false,
   "subject": "Wildfire readiness and your property",
   "file": "tracked/HV2-Y2-10.html",
-  "chars": 10410,
+  "chars": 10424,
   "code": "hv2y2-10",
   "counted_links": 4
  },
@@ -2785,7 +2785,7 @@
   "hi_there": true,
   "subject": "Wildfire readiness and your property",
   "file": "tracked/HV2-Y2-10-N.html",
-  "chars": 10398,
+  "chars": 10412,
   "code": "hv2y2-10",
   "counted_links": 4
  },
@@ -2797,7 +2797,7 @@
   "hi_there": false,
   "subject": "If you ever want to sell quietly",
   "file": "tracked/HV2-Y2-11.html",
-  "chars": 9351,
+  "chars": 9342,
   "code": "hv2y2-11",
   "counted_links": 5
  },
@@ -2809,7 +2809,7 @@
   "hi_there": true,
   "subject": "If you ever want to sell quietly",
   "file": "tracked/HV2-Y2-11-N.html",
-  "chars": 9339,
+  "chars": 9330,
   "code": "hv2y2-11",
   "counted_links": 5
  },
