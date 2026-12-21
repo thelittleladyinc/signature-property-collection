@@ -5,7 +5,7 @@ Days and subjects are the live ones (day-1 subjects decide the day-90 hand-off; 
 """
 import html, json, os, sys
 
-ASSET = 'https://raw.githubusercontent.com/thelittleladyinc/signature-property-collection/claude/project-thread-2j5ui2/email-assets/'
+ASSET = 'https://intelligence.homeownerdb.com/brand/email/'  # permanent host since Dec 21 (sellerintelligence dashboard/public/brand/email)
 PAGE = '#custom_field_Custom Field Web Page#'
 CAL = 'https://calendly.com/thelittleladysellshomes/30min'
 NEWS = 'https://www.thelittleladysellshomes.com/newsletter.html'
