@@ -7,7 +7,7 @@
   "hi_there": false,
   "subject": "Still thinking about selling?",
   "file": "out/email/O2-01.html",
-  "chars": 27505
+  "chars": 27512
  },
  {
   "name": "O2-01-N",
@@ -17,7 +17,7 @@
   "hi_there": true,
   "subject": "Still thinking about selling?",
   "file": "out/email/O2-01-N.html",
-  "chars": 27493
+  "chars": 27500
  },
  {
   "name": "O2-02",
@@ -47,7 +47,7 @@
   "hi_there": false,
   "subject": "What to ask for from your last listing",
   "file": "out/email/O2-03.html",
-  "chars": 16732
+  "chars": 16818
  },
  {
   "name": "O2-03-N",
@@ -57,7 +57,7 @@
   "hi_there": true,
   "subject": "What to ask for from your last listing",
   "file": "out/email/O2-03-N.html",
-  "chars": 16720
+  "chars": 16806
  },
  {
   "name": "O2-04",
@@ -247,7 +247,7 @@
   "hi_there": false,
   "subject": "Still thinking about selling?",
   "file": "out/email/O3-01.html",
-  "chars": 27532
+  "chars": 27543
  },
  {
   "name": "O3-01-N",
@@ -257,7 +257,7 @@
   "hi_there": true,
   "subject": "Still thinking about selling?",
   "file": "out/email/O3-01-N.html",
-  "chars": 27520
+  "chars": 27531
  },
  {
   "name": "O3-02",
@@ -287,7 +287,7 @@
   "hi_there": false,
   "subject": "What to ask for from your last listing",
   "file": "out/email/O3-03.html",
-  "chars": 16841
+  "chars": 16927
  },
  {
   "name": "O3-03-N",
@@ -297,7 +297,7 @@
   "hi_there": true,
   "subject": "What to ask for from your last listing",
   "file": "out/email/O3-03-N.html",
-  "chars": 16829
+  "chars": 16915
  },
  {
   "name": "O3-04",
