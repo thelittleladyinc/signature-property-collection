@@ -41,18 +41,23 @@ def retag(m, code):
     m = json.loads(s); m['code'] = code
     return m
 
+# Regular homeowners (not expired graduates): introduction first, the year-in-review last, full videos.
+ORDER_REGULAR = [('hv', 1), ('new', 1), ('new', 2), ('hv', 2), ('new', 3), ('new', 4), ('hv', 3), ('new', 5), ('new', 6), ('new', 7), ('new', 8), ('hv', 4)]
+REGULAR = len(sys.argv) > 2 and sys.argv[2] == 'regular'
+if REGULAR: ORDER, OVERRIDES = ORDER_REGULAR, {}
+PREFIX = ('HV1', 'HV2', 'hv1m', 'hv2m', 'manifest-hv1-hv2-monthly.json', 'html-hv-regular-monthly') if REGULAR else ('HM1', 'HM2', 'hm1', 'hm2', 'manifest-hv-monthly.json', 'html-hv-monthly')
 out = sys.argv[1]; os.makedirs(out, exist_ok=True); man = []
-for brand_plan, hvplan, newplan in (('HM1', 'hv1', 'hm1'), ('HM2', 'hv2', 'hm2')):
+for brand_plan, hvplan, newplan, tag in ((PREFIX[0], 'hv1', 'hm1', PREFIX[2]), (PREFIX[1], 'hv2', 'hm2', PREFIX[3])):
     for month, (src, no) in enumerate(ORDER, 1):
         base = copy.deepcopy(HV[(hvplan, no)] if src == 'hv' else NEW[(newplan, no)])
         if src == 'hv' and (hvplan, no) in OVERRIDES: base = apply_override(base, OVERRIDES[(hvplan, no)])
-        code = f'{newplan}-m{month:02d}'
+        code = f'{tag}-{month:02d}' if REGULAR else f'{newplan}-m{month:02d}'
         m = retag(base, code); m['no'] = month
         for hi in (False, True):
             name = f'{brand_plan}-{month:02d}' + ('-N' if hi else '')
             h = build(m, hi)
             open(os.path.join(out, name + '.html'), 'w').write(h)
             man.append(dict(name=name, plan=brand_plan, no=month, day=30 * (month - 1), hi_there=hi, subject=m['subject'],
-                            source=f'{src}{no}', file=f'html-hv-monthly/{name}.html', chars=len(h), code=code))
-json.dump(man, open(os.path.join(out, 'manifest-hv-monthly.json'), 'w'), indent=1)
+                            source=f'{src}{no}', file=f'{PREFIX[5]}/{name}.html', chars=len(h), code=code))
+json.dump(man, open(os.path.join(out, PREFIX[4]), 'w'), indent=1)
 print(len(man), 'files'); [print(x['name'], x['source'], x['subject']) for x in man if not x['hi_there']]
