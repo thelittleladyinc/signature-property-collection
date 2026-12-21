@@ -17,318 +17,310 @@
     "Aggregates only, and towns under 5 active listings are omitted —",
     "see the compliance note at the top of the generating script."
   ],
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-21",
   "source": "hub-mls",
   "min_sample": 5,
   "towns": {
     "Rye": {
-      "active": 16,
+      "active": 15,
       "new_30d": 0,
-      "median_dom": 117,
-      "median_list": 492450,
-      "pct_reduced": 31,
-      "median_price_per_sqft": 228
+      "median_dom": 122,
+      "median_list": 495000,
+      "pct_reduced": 33,
+      "median_price_per_sqft": 227
     },
     "Alma": {
       "active": 15,
       "new_30d": 1,
-      "median_dom": 157,
+      "median_dom": 161,
       "median_list": 650000,
       "pct_reduced": 60,
       "median_price_per_sqft": 461
     },
     "Ault": {
       "active": 23,
-      "new_30d": 4,
-      "median_dom": 85,
+      "new_30d": 3,
+      "median_dom": 89,
       "median_list": 450000,
       "pct_reduced": 61,
       "median_price_per_sqft": 268
     },
     "Carr": {
-      "active": 9,
+      "active": 8,
       "new_30d": 6,
-      "median_dom": 14,
-      "median_list": 530000,
-      "pct_reduced": 11,
-      "median_price_per_sqft": 334
+      "median_dom": 13,
+      "median_list": 527500,
+      "pct_reduced": 13,
+      "median_price_per_sqft": 319
     },
     "Como": {
-      "active": 22,
-      "new_30d": 1,
-      "median_dom": 126,
-      "median_list": 437000,
-      "pct_reduced": 64,
-      "median_price_per_sqft": 338
+      "active": 21,
+      "new_30d": 2,
+      "median_dom": 116,
+      "median_list": 499000,
+      "pct_reduced": 62,
+      "median_price_per_sqft": 332
     },
     "Erie": {
-      "active": 195,
-      "new_30d": 39,
-      "median_dom": 86,
-      "median_list": 700000,
+      "active": 190,
+      "new_30d": 27,
+      "median_dom": 89,
+      "median_list": 715000,
       "pct_reduced": 56,
-      "median_price_per_sqft": 299
+      "median_price_per_sqft": 301
     },
     "Gill": {
       "active": 5,
-      "new_30d": 2,
-      "median_dom": 73,
+      "new_30d": 1,
+      "median_dom": 77,
       "median_list": 585000,
       "pct_reduced": 60,
       "median_price_per_sqft": 254
     },
     "Hugo": {
       "active": 10,
-      "new_30d": 4,
-      "median_dom": 104,
+      "new_30d": 2,
+      "median_dom": 108,
       "median_list": 188930,
       "pct_reduced": 40,
       "median_price_per_sqft": 131
     },
     "Mead": {
       "active": 54,
-      "new_30d": 12,
-      "median_dom": 73,
+      "new_30d": 8,
+      "median_dom": 77,
       "median_list": 575000,
-      "pct_reduced": 50,
+      "pct_reduced": 52,
       "median_price_per_sqft": 268
     },
     "Nunn": {
-      "active": 13,
-      "new_30d": 3,
-      "median_dom": 97,
-      "median_list": 550000,
-      "pct_reduced": 54,
-      "median_price_per_sqft": 326
+      "active": 12,
+      "new_30d": 2,
+      "median_dom": 95,
+      "median_list": 574900,
+      "pct_reduced": 50,
+      "median_price_per_sqft": 329
     },
     "Pine": {
-      "active": 35,
-      "new_30d": 5,
-      "median_dom": 104,
-      "median_list": 799000,
-      "pct_reduced": 46,
-      "median_price_per_sqft": 368
+      "active": 34,
+      "new_30d": 2,
+      "median_dom": 105,
+      "median_list": 787000,
+      "pct_reduced": 44,
+      "median_price_per_sqft": 374
     },
     "Vail": {
       "active": 13,
-      "new_30d": 1,
-      "median_dom": 57,
+      "new_30d": 0,
+      "median_dom": 61,
       "median_list": 780000,
       "pct_reduced": 8,
       "median_price_per_sqft": 780
     },
     "Ward": {
-      "active": 6,
+      "active": 5,
       "new_30d": 0,
-      "median_dom": 125,
-      "median_list": 694500,
-      "pct_reduced": 67,
-      "median_price_per_sqft": 292
+      "median_dom": 122,
+      "median_list": 790000,
+      "pct_reduced": 60,
+      "median_price_per_sqft": 283
     },
     "Akron": {
       "active": 12,
       "new_30d": 3,
-      "median_dom": 90,
+      "median_dom": 94,
       "median_list": 223500,
       "pct_reduced": 50,
       "median_price_per_sqft": 138
     },
     "Brush": {
-      "active": 29,
-      "new_30d": 5,
-      "median_dom": 104,
-      "median_list": 300000,
-      "pct_reduced": 52,
-      "median_price_per_sqft": 200
+      "active": 28,
+      "new_30d": 4,
+      "median_dom": 109,
+      "median_list": 292450,
+      "pct_reduced": 50,
+      "median_price_per_sqft": 194
     },
     "Byers": {
-      "active": 14,
-      "new_30d": 1,
-      "median_dom": 95,
-      "median_list": 617250,
-      "pct_reduced": 64,
-      "median_price_per_sqft": 269
+      "active": 13,
+      "new_30d": 0,
+      "median_dom": 96,
+      "median_list": 600000,
+      "pct_reduced": 62,
+      "median_price_per_sqft": 271
     },
     "Drake": {
-      "active": 17,
+      "active": 16,
       "new_30d": 2,
-      "median_dom": 106,
-      "median_list": 492900,
-      "pct_reduced": 47,
-      "median_price_per_sqft": 390
+      "median_dom": 109,
+      "median_list": 489900,
+      "pct_reduced": 38,
+      "median_price_per_sqft": 386
     },
     "Eaton": {
-      "active": 45,
-      "new_30d": 11,
-      "median_dom": 59,
-      "median_list": 600000,
-      "pct_reduced": 36,
+      "active": 43,
+      "new_30d": 8,
+      "median_dom": 63,
+      "median_list": 610000,
+      "pct_reduced": 40,
       "median_price_per_sqft": 257
     },
     "Evans": {
-      "active": 77,
-      "new_30d": 16,
-      "median_dom": 64,
-      "median_list": 395000,
-      "pct_reduced": 53,
+      "active": 74,
+      "new_30d": 13,
+      "median_dom": 67,
+      "median_list": 397000,
+      "pct_reduced": 54,
       "median_price_per_sqft": 253
     },
     "Kiowa": {
-      "active": 14,
+      "active": 16,
       "new_30d": 2,
-      "median_dom": 108,
-      "median_list": 1024500,
-      "pct_reduced": 57,
-      "median_price_per_sqft": 402
+      "median_dom": 91,
+      "median_list": 997000,
+      "pct_reduced": 50,
+      "median_price_per_sqft": 376
     },
     "Limon": {
-      "active": 14,
-      "new_30d": 3,
-      "median_dom": 84,
-      "median_list": 288500,
-      "pct_reduced": 43,
-      "median_price_per_sqft": 179
+      "active": 15,
+      "new_30d": 4,
+      "median_dom": 87,
+      "median_list": 290000,
+      "pct_reduced": 40,
+      "median_price_per_sqft": 180
     },
     "Lyons": {
-      "active": 54,
-      "new_30d": 6,
-      "median_dom": 116,
-      "median_list": 812000,
-      "pct_reduced": 46,
-      "median_price_per_sqft": 385
+      "active": 50,
+      "new_30d": 4,
+      "median_dom": 133,
+      "median_list": 799000,
+      "pct_reduced": 44,
+      "median_price_per_sqft": 391
     },
     "Mosca": {
       "active": 5,
       "new_30d": 0,
-      "median_dom": 160,
+      "median_dom": 164,
       "median_list": 455000,
       "pct_reduced": 0,
-      "median_price_per_sqft": 218
+      "median_price_per_sqft": 184
     },
     "Niwot": {
-      "active": 22,
+      "active": 24,
       "new_30d": 1,
-      "median_dom": 98,
+      "median_dom": 96,
       "median_list": 1537500,
-      "pct_reduced": 45,
+      "pct_reduced": 46,
       "median_price_per_sqft": 409
     },
     "Ramah": {
       "active": 11,
       "new_30d": 0,
-      "median_dom": 126,
+      "median_dom": 130,
       "median_list": 697000,
       "pct_reduced": 64,
       "median_price_per_sqft": 257
     },
     "Yoder": {
-      "active": 8,
-      "new_30d": 3,
-      "median_dom": 212,
+      "active": 9,
+      "new_30d": 4,
+      "median_dom": 216,
       "median_list": 329900,
-      "pct_reduced": 50,
-      "median_price_per_sqft": 279
+      "pct_reduced": 44,
+      "median_price_per_sqft": 275
     },
     "Arriba": {
       "active": 5,
       "new_30d": 0,
-      "median_dom": 199,
+      "median_dom": 203,
       "median_list": 110000,
       "pct_reduced": 60,
       "median_price_per_sqft": 44
     },
     "Arvada": {
-      "active": 396,
-      "new_30d": 72,
-      "median_dom": 77,
+      "active": 374,
+      "new_30d": 59,
+      "median_dom": 74,
       "median_list": 600000,
-      "pct_reduced": 54,
-      "median_price_per_sqft": 299
+      "pct_reduced": 53,
+      "median_price_per_sqft": 301
     },
     "Aurora": {
-      "active": 1556,
-      "new_30d": 251,
-      "median_dom": 84,
-      "median_list": 439925,
-      "pct_reduced": 59,
+      "active": 1516,
+      "new_30d": 210,
+      "median_dom": 88,
+      "median_list": 439975,
+      "pct_reduced": 58,
       "median_price_per_sqft": 248
     },
     "Bailey": {
-      "active": 49,
-      "new_30d": 5,
-      "median_dom": 105,
-      "median_list": 515000,
-      "pct_reduced": 67,
-      "median_price_per_sqft": 312
+      "active": 47,
+      "new_30d": 4,
+      "median_dom": 109,
+      "median_list": 545000,
+      "pct_reduced": 66,
+      "median_price_per_sqft": 310
     },
     "Beulah": {
       "active": 6,
       "new_30d": 0,
-      "median_dom": 187,
+      "median_dom": 191,
       "median_list": 630000,
       "pct_reduced": 67,
       "median_price_per_sqft": 242
     },
-    "Blanca": {
-      "active": 5,
-      "new_30d": 0,
-      "median_dom": 92,
-      "median_list": 170000,
-      "pct_reduced": 40,
-      "median_price_per_sqft": 190
-    },
     "Calhan": {
-      "active": 26,
-      "new_30d": 2,
-      "median_dom": 113,
-      "median_list": 524900,
-      "pct_reduced": 46,
+      "active": 27,
+      "new_30d": 3,
+      "median_dom": 116,
+      "median_list": 499900,
+      "pct_reduced": 44,
       "median_price_per_sqft": 256
     },
     "Creede": {
       "active": 6,
       "new_30d": 1,
-      "median_dom": 203,
+      "median_dom": 207,
       "median_list": 697000,
       "pct_reduced": 33,
       "median_price_per_sqft": 319
     },
     "Dacono": {
-      "active": 30,
-      "new_30d": 9,
-      "median_dom": 56,
-      "median_list": 474950,
-      "pct_reduced": 40,
-      "median_price_per_sqft": 279
+      "active": 34,
+      "new_30d": 12,
+      "median_dom": 40,
+      "median_list": 478985,
+      "pct_reduced": 32,
+      "median_price_per_sqft": 261
     },
     "Denver": {
-      "active": 2818,
-      "new_30d": 435,
-      "median_dom": 90,
-      "median_list": 495000,
+      "active": 2718,
+      "new_30d": 376,
+      "median_dom": 93,
+      "median_list": 490000,
       "pct_reduced": 58,
-      "median_price_per_sqft": 341
+      "median_price_per_sqft": 337
     },
     "Dillon": {
-      "active": 54,
+      "active": 53,
       "new_30d": 9,
-      "median_dom": 132,
-      "median_list": 743000,
-      "pct_reduced": 59,
-      "median_price_per_sqft": 711
+      "median_dom": 122,
+      "median_list": 748000,
+      "pct_reduced": 58,
+      "median_price_per_sqft": 705
     },
     "Divide": {
-      "active": 32,
-      "new_30d": 6,
-      "median_dom": 141,
+      "active": 31,
+      "new_30d": 3,
+      "median_dom": 150,
       "median_list": 515000,
-      "pct_reduced": 59,
-      "median_price_per_sqft": 279
+      "pct_reduced": 61,
+      "median_price_per_sqft": 278
     },
     "Elbert": {
       "active": 16,
       "new_30d": 3,
-      "median_dom": 80,
+      "median_dom": 84,
       "median_list": 1224500,
       "pct_reduced": 81,
       "median_price_per_sqft": 338
@@ -336,47 +328,47 @@
     "Empire": {
       "active": 8,
       "new_30d": 0,
-      "median_dom": 137,
+      "median_dom": 141,
       "median_list": 505000,
       "pct_reduced": 38,
       "median_price_per_sqft": 334
     },
     "Fraser": {
-      "active": 54,
-      "new_30d": 16,
-      "median_dom": 61,
+      "active": 55,
+      "new_30d": 14,
+      "median_dom": 65,
       "median_list": 899000,
-      "pct_reduced": 31,
-      "median_price_per_sqft": 631
+      "pct_reduced": 33,
+      "median_price_per_sqft": 629
     },
     "Frisco": {
       "active": 30,
-      "new_30d": 2,
-      "median_dom": 134,
+      "new_30d": 0,
+      "median_dom": 138,
       "median_list": 1147500,
       "pct_reduced": 63,
       "median_price_per_sqft": 890
     },
     "Golden": {
-      "active": 174,
-      "new_30d": 27,
-      "median_dom": 83,
-      "median_list": 793500,
+      "active": 165,
+      "new_30d": 22,
+      "median_dom": 84,
+      "median_list": 799000,
       "pct_reduced": 50,
-      "median_price_per_sqft": 359
+      "median_price_per_sqft": 358
     },
     "Granby": {
-      "active": 67,
+      "active": 65,
       "new_30d": 7,
-      "median_dom": 169,
-      "median_list": 609000,
+      "median_dom": 165,
+      "median_list": 599000,
       "pct_reduced": 57,
       "median_price_per_sqft": 434
     },
     "Guffey": {
       "active": 15,
       "new_30d": 0,
-      "median_dom": 203,
+      "median_dom": 207,
       "median_list": 699000,
       "pct_reduced": 60,
       "median_price_per_sqft": 339
@@ -384,87 +376,87 @@
     "Haxtun": {
       "active": 10,
       "new_30d": 2,
-      "median_dom": 109,
+      "median_dom": 113,
       "median_list": 254950,
       "pct_reduced": 70,
       "median_price_per_sqft": 163
     },
     "Howard": {
-      "active": 7,
-      "new_30d": 1,
-      "median_dom": 253,
-      "median_list": 744000,
-      "pct_reduced": 71,
-      "median_price_per_sqft": 304
+      "active": 8,
+      "new_30d": 2,
+      "median_dom": 257,
+      "median_list": 697000,
+      "pct_reduced": 63,
+      "median_price_per_sqft": 323
     },
     "Hudson": {
-      "active": 23,
-      "new_30d": 2,
-      "median_dom": 139,
+      "active": 21,
+      "new_30d": 1,
+      "median_dom": 132,
       "median_list": 740500,
       "pct_reduced": 52,
-      "median_price_per_sqft": 382
+      "median_price_per_sqft": 381
     },
     "Kersey": {
       "active": 5,
       "new_30d": 1,
-      "median_dom": 147,
+      "median_dom": 151,
       "median_list": 1100000,
       "pct_reduced": 40,
       "median_price_per_sqft": 407
     },
     "Moffat": {
       "active": 19,
-      "new_30d": 2,
-      "median_dom": 149,
+      "new_30d": 1,
+      "median_dom": 153,
       "median_list": 229000,
-      "pct_reduced": 42,
+      "pct_reduced": 47,
       "median_price_per_sqft": 186
     },
     "Parker": {
-      "active": 426,
-      "new_30d": 72,
-      "median_dom": 83,
-      "median_list": 670750,
+      "active": 415,
+      "new_30d": 60,
+      "median_dom": 84,
+      "median_list": 669990,
       "pct_reduced": 59,
       "median_price_per_sqft": 277
     },
     "Peyton": {
       "active": 73,
       "new_30d": 14,
-      "median_dom": 85,
+      "median_dom": 88,
       "median_list": 599000,
-      "pct_reduced": 53,
+      "pct_reduced": 51,
       "median_price_per_sqft": 202
     },
     "Pierce": {
-      "active": 7,
-      "new_30d": 2,
-      "median_dom": 46,
-      "median_list": 525000,
-      "pct_reduced": 43,
-      "median_price_per_sqft": 286
+      "active": 6,
+      "new_30d": 1,
+      "median_dom": 63,
+      "median_list": 510000,
+      "pct_reduced": 50,
+      "median_price_per_sqft": 277
     },
     "Pueblo": {
-      "active": 123,
-      "new_30d": 19,
-      "median_dom": 108,
-      "median_list": 315000,
-      "pct_reduced": 60,
-      "median_price_per_sqft": 171
+      "active": 118,
+      "new_30d": 15,
+      "median_dom": 113,
+      "median_list": 319000,
+      "pct_reduced": 59,
+      "median_price_per_sqft": 172
     },
     "Salida": {
       "active": 112,
-      "new_30d": 6,
-      "median_dom": 113,
+      "new_30d": 5,
+      "median_dom": 117,
       "median_list": 820000,
-      "pct_reduced": 44,
-      "median_price_per_sqft": 469
+      "pct_reduced": 43,
+      "median_price_per_sqft": 466
     },
     "Victor": {
       "active": 6,
       "new_30d": 1,
-      "median_dom": 111,
+      "median_dom": 115,
       "median_list": 267500,
       "pct_reduced": 33,
       "median_price_per_sqft": 226
@@ -472,7 +464,7 @@
     "Walden": {
       "active": 12,
       "new_30d": 0,
-      "median_dom": 232,
+      "median_dom": 236,
       "median_list": 344450,
       "pct_reduced": 75,
       "median_price_per_sqft": 156
@@ -480,119 +472,119 @@
     "Aguilar": {
       "active": 6,
       "new_30d": 0,
-      "median_dom": 202,
+      "median_dom": 206,
       "median_list": 622000,
       "pct_reduced": 67,
       "median_price_per_sqft": 314
     },
     "Alamosa": {
-      "active": 10,
-      "new_30d": 4,
-      "median_dom": 54,
-      "median_list": 265000,
-      "pct_reduced": 50,
-      "median_price_per_sqft": 179
+      "active": 9,
+      "new_30d": 3,
+      "median_dom": 77,
+      "median_list": 269000,
+      "pct_reduced": 56,
+      "median_price_per_sqft": 177
     },
     "Bellvue": {
-      "active": 25,
+      "active": 24,
       "new_30d": 1,
-      "median_dom": 182,
-      "median_list": 822500,
-      "pct_reduced": 48,
-      "median_price_per_sqft": 303
+      "median_dom": 184,
+      "median_list": 823750,
+      "pct_reduced": 50,
+      "median_price_per_sqft": 306
     },
     "Bennett": {
-      "active": 89,
-      "new_30d": 15,
-      "median_dom": 77,
+      "active": 91,
+      "new_30d": 13,
+      "median_dom": 81,
       "median_list": 450000,
-      "pct_reduced": 37,
+      "pct_reduced": 40,
       "median_price_per_sqft": 257
     },
     "Boulder": {
-      "active": 457,
-      "new_30d": 61,
+      "active": 451,
+      "new_30d": 58,
       "median_dom": 97,
       "median_list": 929000,
-      "pct_reduced": 47,
-      "median_price_per_sqft": 536
+      "pct_reduced": 46,
+      "median_price_per_sqft": 535
     },
     "Conifer": {
-      "active": 54,
-      "new_30d": 4,
-      "median_dom": 98,
-      "median_list": 810000,
-      "pct_reduced": 56,
-      "median_price_per_sqft": 371
+      "active": 49,
+      "new_30d": 3,
+      "median_dom": 104,
+      "median_list": 825000,
+      "pct_reduced": 55,
+      "median_price_per_sqft": 372
     },
     "Gardner": {
       "active": 6,
       "new_30d": 1,
-      "median_dom": 87,
+      "median_dom": 91,
       "median_list": 467000,
       "pct_reduced": 83,
       "median_price_per_sqft": 199
     },
     "Greeley": {
-      "active": 345,
-      "new_30d": 52,
-      "median_dom": 78,
+      "active": 337,
+      "new_30d": 38,
+      "median_dom": 82,
       "median_list": 429900,
       "pct_reduced": 54,
       "median_price_per_sqft": 217
     },
     "Hartsel": {
-      "active": 37,
+      "active": 36,
       "new_30d": 1,
-      "median_dom": 169,
-      "median_list": 450000,
-      "pct_reduced": 59,
-      "median_price_per_sqft": 320
+      "median_dom": 173,
+      "median_list": 460000,
+      "pct_reduced": 58,
+      "median_price_per_sqft": 315
     },
     "Holyoke": {
-      "active": 9,
-      "new_30d": 3,
-      "median_dom": 121,
-      "median_list": 345000,
-      "pct_reduced": 44,
-      "median_price_per_sqft": 177
+      "active": 8,
+      "new_30d": 2,
+      "median_dom": 140,
+      "median_list": 326950,
+      "pct_reduced": 50,
+      "median_price_per_sqft": 164
     },
     "La Veta": {
       "active": 13,
-      "new_30d": 0,
-      "median_dom": 287,
+      "new_30d": 1,
+      "median_dom": 228,
       "median_list": 595000,
-      "pct_reduced": 54,
+      "pct_reduced": 46,
       "median_price_per_sqft": 210
     },
     "Laporte": {
       "active": 7,
       "new_30d": 1,
-      "median_dom": 62,
+      "median_dom": 66,
       "median_list": 785000,
       "pct_reduced": 57,
       "median_price_per_sqft": 435
     },
     "Nathrop": {
-      "active": 26,
+      "active": 25,
       "new_30d": 2,
-      "median_dom": 177,
-      "median_list": 762500,
-      "pct_reduced": 69,
-      "median_price_per_sqft": 463
+      "median_dom": 179,
+      "median_list": 775000,
+      "pct_reduced": 68,
+      "median_price_per_sqft": 458
     },
     "Orchard": {
       "active": 6,
       "new_30d": 0,
-      "median_dom": 137,
+      "median_dom": 141,
       "median_list": 353500,
       "pct_reduced": 33,
       "median_price_per_sqft": 277
     },
     "Penrose": {
       "active": 11,
-      "new_30d": 1,
-      "median_dom": 126,
+      "new_30d": 0,
+      "median_dom": 130,
       "median_list": 485000,
       "pct_reduced": 64,
       "median_price_per_sqft": 243
@@ -600,39 +592,39 @@
     "Rangely": {
       "active": 5,
       "new_30d": 1,
-      "median_dom": 76,
+      "median_dom": 80,
       "median_list": 264000,
       "pct_reduced": 40,
       "median_price_per_sqft": 144
     },
     "Sedalia": {
-      "active": 25,
+      "active": 24,
       "new_30d": 2,
-      "median_dom": 138,
-      "median_list": 1600000,
-      "pct_reduced": 52,
-      "median_price_per_sqft": 513
+      "median_dom": 141,
+      "median_list": 1750000,
+      "pct_reduced": 54,
+      "median_price_per_sqft": 524
     },
     "Timnath": {
       "active": 77,
-      "new_30d": 9,
-      "median_dom": 86,
+      "new_30d": 7,
+      "median_dom": 88,
       "median_list": 690000,
-      "pct_reduced": 45,
+      "pct_reduced": 44,
       "median_price_per_sqft": 277
     },
     "Watkins": {
-      "active": 60,
-      "new_30d": 4,
-      "median_dom": 113,
-      "median_list": 431985,
-      "pct_reduced": 68,
-      "median_price_per_sqft": 255
+      "active": 61,
+      "new_30d": 6,
+      "median_dom": 116,
+      "median_list": 435400,
+      "pct_reduced": 66,
+      "median_price_per_sqft": 253
     },
     "Weldona": {
       "active": 5,
       "new_30d": 0,
-      "median_dom": 115,
+      "median_dom": 119,
       "median_list": 650000,
       "pct_reduced": 40,
       "median_price_per_sqft": 292
@@ -640,415 +632,415 @@
     "Wiggins": {
       "active": 21,
       "new_30d": 2,
-      "median_dom": 92,
-      "median_list": 545000,
-      "pct_reduced": 48,
-      "median_price_per_sqft": 240
+      "median_dom": 96,
+      "median_list": 529000,
+      "pct_reduced": 52,
+      "median_price_per_sqft": 257
     },
     "Windsor": {
-      "active": 234,
-      "new_30d": 36,
-      "median_dom": 90,
-      "median_list": 614798,
-      "pct_reduced": 59,
-      "median_price_per_sqft": 263
+      "active": 229,
+      "new_30d": 33,
+      "median_dom": 91,
+      "median_list": 599990,
+      "pct_reduced": 57,
+      "median_price_per_sqft": 259
     },
     "Antonito": {
       "active": 16,
       "new_30d": 0,
-      "median_dom": 219,
+      "median_dom": 223,
       "median_list": 430000,
       "pct_reduced": 75,
       "median_price_per_sqft": 237
     },
     "Berthoud": {
-      "active": 175,
-      "new_30d": 39,
-      "median_dom": 78,
-      "median_list": 699990,
-      "pct_reduced": 39,
-      "median_price_per_sqft": 308
+      "active": 168,
+      "new_30d": 35,
+      "median_dom": 81,
+      "median_list": 680000,
+      "pct_reduced": 36,
+      "median_price_per_sqft": 306
     },
     "Brighton": {
-      "active": 230,
-      "new_30d": 42,
-      "median_dom": 83,
-      "median_list": 549945,
-      "pct_reduced": 57,
+      "active": 225,
+      "new_30d": 35,
+      "median_dom": 87,
+      "median_list": 538900,
+      "pct_reduced": 58,
       "median_price_per_sqft": 255
     },
     "Collbran": {
       "active": 5,
       "new_30d": 0,
-      "median_dom": 107,
+      "median_dom": 111,
       "median_list": 510000,
       "pct_reduced": 40,
       "median_price_per_sqft": 284
     },
     "Cotopaxi": {
-      "active": 36,
-      "new_30d": 2,
-      "median_dom": 177,
-      "median_list": 546750,
-      "pct_reduced": 47,
-      "median_price_per_sqft": 279
+      "active": 33,
+      "new_30d": 1,
+      "median_dom": 173,
+      "median_list": 521000,
+      "pct_reduced": 45,
+      "median_price_per_sqft": 278
     },
     "Crestone": {
-      "active": 32,
-      "new_30d": 0,
-      "median_dom": 183,
-      "median_list": 370000,
-      "pct_reduced": 69,
+      "active": 33,
+      "new_30d": 1,
+      "median_dom": 185,
+      "median_list": 375000,
+      "pct_reduced": 67,
       "median_price_per_sqft": 249
     },
     "Fairplay": {
       "active": 79,
       "new_30d": 4,
-      "median_dom": 153,
-      "median_list": 620000,
-      "pct_reduced": 57,
-      "median_price_per_sqft": 368
+      "median_dom": 164,
+      "median_list": 625000,
+      "pct_reduced": 58,
+      "median_price_per_sqft": 369
     },
     "Florence": {
-      "active": 11,
+      "active": 10,
       "new_30d": 1,
-      "median_dom": 115,
-      "median_list": 270000,
-      "pct_reduced": 73,
-      "median_price_per_sqft": 240
+      "median_dom": 121,
+      "median_list": 260000,
+      "pct_reduced": 70,
+      "median_price_per_sqft": 248
     },
     "Fountain": {
-      "active": 46,
+      "active": 45,
       "new_30d": 8,
-      "median_dom": 74,
-      "median_list": 399500,
-      "pct_reduced": 57,
-      "median_price_per_sqft": 213
+      "median_dom": 81,
+      "median_list": 400000,
+      "pct_reduced": 53,
+      "median_price_per_sqft": 208
     },
     "Keystone": {
       "active": 42,
-      "new_30d": 9,
-      "median_dom": 104,
+      "new_30d": 6,
+      "median_dom": 108,
       "median_list": 1027000,
       "pct_reduced": 40,
-      "median_price_per_sqft": 964
+      "median_price_per_sqft": 929
     },
     "La Junta": {
       "active": 11,
       "new_30d": 1,
-      "median_dom": 205,
+      "median_dom": 209,
       "median_list": 131000,
       "pct_reduced": 82,
       "median_price_per_sqft": 119
     },
     "La Salle": {
       "active": 14,
-      "new_30d": 4,
-      "median_dom": 44,
+      "new_30d": 3,
+      "median_dom": 48,
       "median_list": 499500,
       "pct_reduced": 43,
       "median_price_per_sqft": 261
     },
     "Lakewood": {
-      "active": 345,
-      "new_30d": 81,
+      "active": 337,
+      "new_30d": 71,
       "median_dom": 66,
       "median_list": 499000,
-      "pct_reduced": 54,
+      "pct_reduced": 52,
       "median_price_per_sqft": 290
     },
     "Larkspur": {
-      "active": 40,
-      "new_30d": 5,
-      "median_dom": 97,
-      "median_list": 1144500,
-      "pct_reduced": 58,
+      "active": 39,
+      "new_30d": 3,
+      "median_dom": 100,
+      "median_list": 1150000,
+      "pct_reduced": 56,
       "median_price_per_sqft": 330
     },
     "Lochbuie": {
       "active": 33,
-      "new_30d": 11,
-      "median_dom": 48,
-      "median_list": 490000,
-      "pct_reduced": 48,
+      "new_30d": 9,
+      "median_dom": 52,
+      "median_list": 499900,
+      "pct_reduced": 45,
       "median_price_per_sqft": 237
     },
     "Longmont": {
-      "active": 349,
-      "new_30d": 53,
-      "median_dom": 84,
-      "median_list": 569860,
-      "pct_reduced": 51,
+      "active": 341,
+      "new_30d": 50,
+      "median_dom": 83,
+      "median_list": 565000,
+      "pct_reduced": 52,
       "median_price_per_sqft": 306
     },
     "Loveland": {
-      "active": 427,
-      "new_30d": 76,
-      "median_dom": 77,
-      "median_list": 527000,
+      "active": 416,
+      "new_30d": 63,
+      "median_dom": 81,
+      "median_list": 529306,
       "pct_reduced": 49,
       "median_price_per_sqft": 290
     },
     "Matheson": {
-      "active": 5,
-      "new_30d": 0,
-      "median_dom": 101,
-      "median_list": 269000,
-      "pct_reduced": 80,
-      "median_price_per_sqft": 287
+      "active": 6,
+      "new_30d": 1,
+      "median_dom": 95,
+      "median_list": 274450,
+      "pct_reduced": 67,
+      "median_price_per_sqft": 298
     },
     "Milliken": {
-      "active": 45,
-      "new_30d": 10,
-      "median_dom": 71,
+      "active": 43,
+      "new_30d": 4,
+      "median_dom": 75,
       "median_list": 469000,
       "pct_reduced": 56,
       "median_price_per_sqft": 261
     },
     "Monument": {
-      "active": 97,
+      "active": 93,
       "new_30d": 12,
-      "median_dom": 101,
-      "median_list": 864000,
+      "median_dom": 105,
+      "median_list": 849950,
       "pct_reduced": 61,
-      "median_price_per_sqft": 245
+      "median_price_per_sqft": 241
     },
     "Morrison": {
-      "active": 66,
-      "new_30d": 11,
-      "median_dom": 80,
-      "median_list": 735000,
-      "pct_reduced": 55,
+      "active": 64,
+      "new_30d": 8,
+      "median_dom": 84,
+      "median_list": 747500,
+      "pct_reduced": 53,
       "median_price_per_sqft": 338
     },
     "Saguache": {
       "active": 6,
       "new_30d": 0,
-      "median_dom": 156,
+      "median_dom": 160,
       "median_list": 372500,
       "pct_reduced": 67,
       "median_price_per_sqft": null
     },
     "San Luis": {
-      "active": 16,
+      "active": 15,
       "new_30d": 0,
-      "median_dom": 177,
+      "median_dom": 182,
       "median_list": 175000,
-      "pct_reduced": 50,
-      "median_price_per_sqft": 148
+      "pct_reduced": 47,
+      "median_price_per_sqft": 137
     },
     "Sterling": {
-      "active": 56,
+      "active": 58,
       "new_30d": 10,
-      "median_dom": 114,
-      "median_list": 234200,
+      "median_dom": 118,
+      "median_list": 226700,
       "pct_reduced": 50,
-      "median_price_per_sqft": 185
+      "median_price_per_sqft": 180
     },
     "Superior": {
-      "active": 51,
-      "new_30d": 5,
-      "median_dom": 93,
+      "active": 50,
+      "new_30d": 4,
+      "median_dom": 97,
       "median_list": 769000,
-      "pct_reduced": 51,
+      "pct_reduced": 52,
       "median_price_per_sqft": 364
     },
     "Thornton": {
-      "active": 352,
-      "new_30d": 85,
-      "median_dom": 69,
+      "active": 351,
+      "new_30d": 76,
+      "median_dom": 66,
       "median_list": 492500,
-      "pct_reduced": 49,
-      "median_price_per_sqft": 267
+      "pct_reduced": 50,
+      "median_price_per_sqft": 266
     },
     "Trinidad": {
-      "active": 54,
-      "new_30d": 11,
-      "median_dom": 154,
+      "active": 52,
+      "new_30d": 9,
+      "median_dom": 151,
       "median_list": 302450,
-      "pct_reduced": 43,
-      "median_price_per_sqft": 154
+      "pct_reduced": 42,
+      "median_price_per_sqft": 151
     },
     "Del Norte": {
       "active": 7,
       "new_30d": 1,
-      "median_dom": 129,
+      "median_dom": 133,
       "median_list": 349000,
       "pct_reduced": 43,
       "median_price_per_sqft": 228
     },
     "Edgewater": {
-      "active": 5,
-      "new_30d": 1,
-      "median_dom": 86,
-      "median_list": 699000,
-      "pct_reduced": 60,
-      "median_price_per_sqft": 419
+      "active": 6,
+      "new_30d": 2,
+      "median_dom": 64,
+      "median_list": 692500,
+      "pct_reduced": 67,
+      "median_price_per_sqft": 431
     },
     "Elizabeth": {
-      "active": 148,
-      "new_30d": 24,
+      "active": 141,
+      "new_30d": 23,
       "median_dom": 77,
-      "median_list": 692000,
-      "pct_reduced": 45,
-      "median_price_per_sqft": 288
+      "median_list": 690000,
+      "pct_reduced": 43,
+      "median_price_per_sqft": 287
     },
     "Englewood": {
-      "active": 193,
-      "new_30d": 31,
-      "median_dom": 90,
-      "median_list": 549900,
-      "pct_reduced": 63,
-      "median_price_per_sqft": 315
+      "active": 190,
+      "new_30d": 30,
+      "median_dom": 88,
+      "median_list": 549995,
+      "pct_reduced": 61,
+      "median_price_per_sqft": 317
     },
     "Evergreen": {
-      "active": 146,
+      "active": 144,
       "new_30d": 14,
-      "median_dom": 103,
-      "median_list": 980000,
+      "median_dom": 104,
+      "median_list": 975000,
       "pct_reduced": 60,
-      "median_price_per_sqft": 372
+      "median_price_per_sqft": 376
     },
     "Firestone": {
-      "active": 84,
-      "new_30d": 13,
-      "median_dom": 84,
-      "median_list": 574925,
-      "pct_reduced": 61,
-      "median_price_per_sqft": 222
+      "active": 82,
+      "new_30d": 11,
+      "median_dom": 87,
+      "median_list": 571950,
+      "pct_reduced": 65,
+      "median_price_per_sqft": 227
     },
     "Franktown": {
-      "active": 35,
-      "new_30d": 6,
-      "median_dom": 83,
-      "median_list": 1595000,
-      "pct_reduced": 60,
-      "median_price_per_sqft": 334
+      "active": 34,
+      "new_30d": 5,
+      "median_dom": 86,
+      "median_list": 1597450,
+      "pct_reduced": 56,
+      "median_price_per_sqft": 375
     },
     "Frederick": {
-      "active": 80,
-      "new_30d": 24,
-      "median_dom": 76,
-      "median_list": 527900,
+      "active": 78,
+      "new_30d": 19,
+      "median_dom": 80,
+      "median_list": 517500,
       "pct_reduced": 60,
-      "median_price_per_sqft": 240
+      "median_price_per_sqft": 238
     },
     "Henderson": {
-      "active": 9,
-      "new_30d": 4,
-      "median_dom": 55,
-      "median_list": 475000,
-      "pct_reduced": 67,
-      "median_price_per_sqft": 234
+      "active": 7,
+      "new_30d": 1,
+      "median_dom": 70,
+      "median_list": 545000,
+      "pct_reduced": 86,
+      "median_price_per_sqft": 239
     },
     "Jefferson": {
-      "active": 29,
+      "active": 27,
       "new_30d": 1,
-      "median_dom": 177,
-      "median_list": 519000,
-      "pct_reduced": 55,
-      "median_price_per_sqft": 323
+      "median_dom": 178,
+      "median_list": 485000,
+      "pct_reduced": 59,
+      "median_price_per_sqft": 318
     },
     "Johnstown": {
-      "active": 189,
-      "new_30d": 36,
-      "median_dom": 98,
+      "active": 191,
+      "new_30d": 35,
+      "median_dom": 95,
       "median_list": 475000,
-      "pct_reduced": 62,
-      "median_price_per_sqft": 237
+      "pct_reduced": 60,
+      "median_price_per_sqft": 239
     },
     "Julesburg": {
-      "active": 14,
+      "active": 13,
       "new_30d": 1,
-      "median_dom": 174,
-      "median_list": 194500,
-      "pct_reduced": 64,
-      "median_price_per_sqft": 118
+      "median_dom": 170,
+      "median_list": 189000,
+      "pct_reduced": 62,
+      "median_price_per_sqft": 114
     },
     "Kremmling": {
       "active": 22,
-      "new_30d": 3,
-      "median_dom": 87,
+      "new_30d": 2,
+      "median_dom": 91,
       "median_list": 587000,
       "pct_reduced": 32,
       "median_price_per_sqft": 305
     },
     "Lafayette": {
-      "active": 82,
-      "new_30d": 15,
-      "median_dom": 70,
-      "median_list": 674000,
-      "pct_reduced": 39,
-      "median_price_per_sqft": 369
+      "active": 78,
+      "new_30d": 14,
+      "median_dom": 74,
+      "median_list": 671500,
+      "pct_reduced": 38,
+      "median_price_per_sqft": 368
     },
     "Lake City": {
       "active": 7,
       "new_30d": 0,
-      "median_dom": 143,
+      "median_dom": 147,
       "median_list": 477000,
       "pct_reduced": 0,
       "median_price_per_sqft": 652
     },
     "Leadville": {
-      "active": 60,
-      "new_30d": 3,
-      "median_dom": 111,
-      "median_list": 580000,
+      "active": 61,
+      "new_30d": 4,
+      "median_dom": 114,
+      "median_list": 585000,
       "pct_reduced": 43,
       "median_price_per_sqft": 413
     },
     "Littleton": {
-      "active": 632,
-      "new_30d": 100,
-      "median_dom": 84,
+      "active": 604,
+      "new_30d": 86,
+      "median_dom": 87,
       "median_list": 599000,
-      "pct_reduced": 58,
-      "median_price_per_sqft": 302
+      "pct_reduced": 56,
+      "median_price_per_sqft": 303
     },
     "Livermore": {
-      "active": 34,
+      "active": 33,
       "new_30d": 2,
-      "median_dom": 135,
-      "median_list": 644950,
-      "pct_reduced": 47,
+      "median_dom": 137,
+      "median_list": 650000,
+      "pct_reduced": 45,
       "median_price_per_sqft": 316
     },
     "Lone Tree": {
-      "active": 64,
-      "new_30d": 11,
-      "median_dom": 83,
-      "median_list": 723500,
+      "active": 62,
+      "new_30d": 10,
+      "median_dom": 90,
+      "median_list": 711000,
       "pct_reduced": 48,
-      "median_price_per_sqft": 325
+      "median_price_per_sqft": 327
     },
     "Nederland": {
-      "active": 22,
+      "active": 21,
       "new_30d": 1,
-      "median_dom": 103,
-      "median_list": 889500,
-      "pct_reduced": 68,
-      "median_price_per_sqft": 402
+      "median_dom": 98,
+      "median_list": 880000,
+      "pct_reduced": 67,
+      "median_price_per_sqft": 405
     },
     "Severance": {
-      "active": 68,
-      "new_30d": 15,
-      "median_dom": 79,
-      "median_list": 497000,
-      "pct_reduced": 53,
-      "median_price_per_sqft": 221
+      "active": 66,
+      "new_30d": 13,
+      "median_dom": 75,
+      "median_list": 488950,
+      "pct_reduced": 56,
+      "median_price_per_sqft": 227
     },
     "Strasburg": {
       "active": 49,
-      "new_30d": 11,
-      "median_dom": 69,
-      "median_list": 489900,
+      "new_30d": 12,
+      "median_dom": 73,
+      "median_list": 479900,
       "pct_reduced": 55,
       "median_price_per_sqft": 258
     },
     "Tabernash": {
       "active": 7,
       "new_30d": 0,
-      "median_dom": 140,
+      "median_dom": 144,
       "median_list": 2295000,
       "pct_reduced": 57,
       "median_price_per_sqft": 462
@@ -1056,87 +1048,87 @@
     "Allenspark": {
       "active": 11,
       "new_30d": 3,
-      "median_dom": 135,
-      "median_list": 645000,
-      "pct_reduced": 45,
-      "median_price_per_sqft": 468
+      "median_dom": 133,
+      "median_list": 749000,
+      "pct_reduced": 36,
+      "median_price_per_sqft": 522
     },
     "Black Hawk": {
-      "active": 32,
-      "new_30d": 1,
-      "median_dom": 104,
-      "median_list": 648000,
-      "pct_reduced": 59,
-      "median_price_per_sqft": 313
+      "active": 35,
+      "new_30d": 3,
+      "median_dom": 97,
+      "median_list": 694000,
+      "pct_reduced": 54,
+      "median_price_per_sqft": 288
     },
     "Briggsdale": {
       "active": 10,
       "new_30d": 0,
-      "median_dom": 103,
+      "median_dom": 107,
       "median_list": 567450,
       "pct_reduced": 60,
       "median_price_per_sqft": 276
     },
     "Broomfield": {
-      "active": 231,
-      "new_30d": 41,
-      "median_dom": 72,
+      "active": 223,
+      "new_30d": 39,
+      "median_dom": 74,
       "median_list": 575000,
-      "pct_reduced": 60,
+      "pct_reduced": 57,
       "median_price_per_sqft": 292
     },
     "Burlington": {
       "active": 19,
       "new_30d": 0,
-      "median_dom": 134,
+      "median_dom": 138,
       "median_list": 345000,
-      "pct_reduced": 53,
+      "pct_reduced": 58,
       "median_price_per_sqft": 133
     },
     "Canon City": {
       "active": 44,
-      "new_30d": 6,
-      "median_dom": 91,
-      "median_list": 467500,
-      "pct_reduced": 43,
+      "new_30d": 5,
+      "median_dom": 94,
+      "median_list": 460000,
+      "pct_reduced": 48,
       "median_price_per_sqft": 251
     },
     "Centennial": {
-      "active": 206,
-      "new_30d": 40,
-      "median_dom": 69,
+      "active": 194,
+      "new_30d": 25,
+      "median_dom": 73,
       "median_list": 572500,
-      "pct_reduced": 59,
+      "pct_reduced": 60,
       "median_price_per_sqft": 271
     },
     "Deer Trail": {
-      "active": 20,
+      "active": 19,
       "new_30d": 3,
-      "median_dom": 69,
+      "median_dom": 72,
       "median_list": 410000,
-      "pct_reduced": 40,
-      "median_price_per_sqft": 244
+      "pct_reduced": 37,
+      "median_price_per_sqft": 252
     },
     "Estes Park": {
-      "active": 130,
-      "new_30d": 12,
-      "median_dom": 121,
-      "median_list": 702250,
-      "pct_reduced": 38,
-      "median_price_per_sqft": 388
+      "active": 131,
+      "new_30d": 13,
+      "median_dom": 123,
+      "median_list": 705000,
+      "pct_reduced": 39,
+      "median_price_per_sqft": 389
     },
     "Florissant": {
-      "active": 47,
+      "active": 49,
       "new_30d": 6,
-      "median_dom": 126,
+      "median_dom": 116,
       "median_list": 559000,
-      "pct_reduced": 47,
-      "median_price_per_sqft": 307
+      "pct_reduced": 45,
+      "median_price_per_sqft": 305
     },
     "Georgetown": {
       "active": 18,
-      "new_30d": 5,
-      "median_dom": 131,
+      "new_30d": 4,
+      "median_dom": 135,
       "median_list": 466250,
       "pct_reduced": 61,
       "median_price_per_sqft": 389
@@ -1144,63 +1136,63 @@
     "Glen Haven": {
       "active": 6,
       "new_30d": 0,
-      "median_dom": 162,
+      "median_dom": 166,
       "median_list": 519450,
       "pct_reduced": 83,
       "median_price_per_sqft": 356
     },
     "Grand Lake": {
-      "active": 58,
-      "new_30d": 2,
-      "median_dom": 120,
-      "median_list": 654000,
-      "pct_reduced": 48,
-      "median_price_per_sqft": 446
+      "active": 57,
+      "new_30d": 1,
+      "median_dom": 123,
+      "median_list": 650000,
+      "pct_reduced": 47,
+      "median_price_per_sqft": 448
     },
     "Keenesburg": {
-      "active": 23,
-      "new_30d": 4,
-      "median_dom": 87,
-      "median_list": 539900,
-      "pct_reduced": 65,
-      "median_price_per_sqft": 283
+      "active": 24,
+      "new_30d": 5,
+      "median_dom": 89,
+      "median_list": 537450,
+      "pct_reduced": 58,
+      "median_price_per_sqft": 284
     },
     "Louisville": {
-      "active": 40,
-      "new_30d": 5,
-      "median_dom": 109,
+      "active": 39,
+      "new_30d": 4,
+      "median_dom": 115,
       "median_list": 777000,
-      "pct_reduced": 63,
+      "pct_reduced": 62,
       "median_price_per_sqft": 407
     },
     "New Castle": {
       "active": 5,
       "new_30d": 0,
-      "median_dom": 232,
+      "median_dom": 236,
       "median_list": 1499000,
       "pct_reduced": 80,
       "median_price_per_sqft": 354
     },
     "Northglenn": {
-      "active": 56,
-      "new_30d": 16,
-      "median_dom": 55,
+      "active": 55,
+      "new_30d": 15,
+      "median_dom": 52,
       "median_list": 455000,
-      "pct_reduced": 57,
-      "median_price_per_sqft": 261
+      "pct_reduced": 55,
+      "median_price_per_sqft": 259
     },
     "Rocky Ford": {
-      "active": 5,
-      "new_30d": 2,
-      "median_dom": 48,
-      "median_list": 219900,
-      "pct_reduced": 40,
-      "median_price_per_sqft": 132
+      "active": 6,
+      "new_30d": 3,
+      "median_dom": 36,
+      "median_list": 170450,
+      "pct_reduced": 33,
+      "median_price_per_sqft": 117
     },
     "South Fork": {
       "active": 8,
       "new_30d": 0,
-      "median_dom": 106,
+      "median_dom": 110,
       "median_list": 567000,
       "pct_reduced": 50,
       "median_price_per_sqft": 339
@@ -1208,71 +1200,71 @@
     "Twin Lakes": {
       "active": 11,
       "new_30d": 1,
-      "median_dom": 149,
+      "median_dom": 153,
       "median_list": 899000,
       "pct_reduced": 64,
       "median_price_per_sqft": 449
     },
     "Walsenburg": {
-      "active": 20,
+      "active": 19,
       "new_30d": 1,
-      "median_dom": 177,
-      "median_list": 329000,
-      "pct_reduced": 50,
-      "median_price_per_sqft": 205
+      "median_dom": 181,
+      "median_list": 325000,
+      "pct_reduced": 47,
+      "median_price_per_sqft": 206
     },
     "Wellington": {
-      "active": 71,
-      "new_30d": 19,
-      "median_dom": 69,
-      "median_list": 484586,
-      "pct_reduced": 37,
-      "median_price_per_sqft": 263
+      "active": 72,
+      "new_30d": 18,
+      "median_dom": 71,
+      "median_list": 482293,
+      "pct_reduced": 36,
+      "median_price_per_sqft": 262
     },
     "Westcliffe": {
-      "active": 72,
+      "active": 73,
       "new_30d": 4,
-      "median_dom": 190,
+      "median_dom": 192,
       "median_list": 535000,
-      "pct_reduced": 63,
-      "median_price_per_sqft": 274
+      "pct_reduced": 62,
+      "median_price_per_sqft": 270
     },
     "Buena Vista": {
-      "active": 88,
-      "new_30d": 6,
-      "median_dom": 170,
-      "median_list": 760000,
+      "active": 87,
+      "new_30d": 4,
+      "median_dom": 173,
+      "median_list": 770000,
       "pct_reduced": 60,
-      "median_price_per_sqft": 452
+      "median_price_per_sqft": 451
     },
     "Castle Rock": {
-      "active": 391,
-      "new_30d": 65,
-      "median_dom": 86,
-      "median_list": 735000,
-      "pct_reduced": 63,
+      "active": 371,
+      "new_30d": 58,
+      "median_dom": 87,
+      "median_list": 745000,
+      "pct_reduced": 62,
       "median_price_per_sqft": 269
     },
     "Fort Lupton": {
-      "active": 85,
-      "new_30d": 22,
-      "median_dom": 72,
+      "active": 81,
+      "new_30d": 21,
+      "median_dom": 75,
       "median_list": 459990,
-      "pct_reduced": 42,
-      "median_price_per_sqft": 264
+      "pct_reduced": 44,
+      "median_price_per_sqft": 262
     },
     "Fort Morgan": {
-      "active": 65,
-      "new_30d": 16,
-      "median_dom": 80,
-      "median_list": 345000,
-      "pct_reduced": 43,
+      "active": 64,
+      "new_30d": 14,
+      "median_dom": 82,
+      "median_list": 342450,
+      "pct_reduced": 44,
       "median_price_per_sqft": 183
     },
     "Lake George": {
       "active": 14,
       "new_30d": 1,
-      "median_dom": 172,
+      "median_dom": 176,
       "median_list": 589000,
       "pct_reduced": 64,
       "median_price_per_sqft": 340
@@ -1280,119 +1272,119 @@
     "Monte Vista": {
       "active": 7,
       "new_30d": 0,
-      "median_dom": 66,
+      "median_dom": 70,
       "median_list": 335000,
       "pct_reduced": 71,
       "median_price_per_sqft": 190
     },
     "Palmer Lake": {
-      "active": 11,
-      "new_30d": 2,
-      "median_dom": 63,
-      "median_list": 559000,
-      "pct_reduced": 36,
-      "median_price_per_sqft": 345
+      "active": 9,
+      "new_30d": 1,
+      "median_dom": 67,
+      "median_list": 599000,
+      "pct_reduced": 33,
+      "median_price_per_sqft": 386
     },
     "Platteville": {
-      "active": 17,
-      "new_30d": 3,
-      "median_dom": 63,
-      "median_list": 675000,
-      "pct_reduced": 35,
-      "median_price_per_sqft": 264
+      "active": 20,
+      "new_30d": 5,
+      "median_dom": 66,
+      "median_list": 667500,
+      "pct_reduced": 40,
+      "median_price_per_sqft": 281
     },
     "Pueblo West": {
       "active": 30,
-      "new_30d": 3,
-      "median_dom": 91,
-      "median_list": 399900,
-      "pct_reduced": 57,
+      "new_30d": 1,
+      "median_dom": 96,
+      "median_list": 399450,
+      "pct_reduced": 63,
       "median_price_per_sqft": 223
     },
     "Villa Grove": {
       "active": 6,
-      "new_30d": 2,
-      "median_dom": 104,
+      "new_30d": 1,
+      "median_dom": 108,
       "median_list": 599500,
       "pct_reduced": 33,
       "median_price_per_sqft": 330
     },
     "Westminster": {
-      "active": 273,
-      "new_30d": 60,
-      "median_dom": 63,
-      "median_list": 515000,
-      "pct_reduced": 54,
+      "active": 271,
+      "new_30d": 57,
+      "median_dom": 62,
+      "median_list": 509900,
+      "pct_reduced": 51,
       "median_price_per_sqft": 285
     },
     "Wheat Ridge": {
       "active": 67,
-      "new_30d": 16,
-      "median_dom": 77,
+      "new_30d": 18,
+      "median_dom": 69,
       "median_list": 550000,
-      "pct_reduced": 58,
-      "median_price_per_sqft": 342
+      "pct_reduced": 54,
+      "median_price_per_sqft": 356
     },
     "Winter Park": {
-      "active": 52,
-      "new_30d": 10,
-      "median_dom": 112,
-      "median_list": 1353852,
-      "pct_reduced": 31,
-      "median_price_per_sqft": 793
+      "active": 51,
+      "new_30d": 8,
+      "median_dom": 106,
+      "median_list": 1407704,
+      "pct_reduced": 27,
+      "median_price_per_sqft": 798
     },
     "Breckenridge": {
-      "active": 99,
-      "new_30d": 14,
-      "median_dom": 152,
-      "median_list": 1499500,
-      "pct_reduced": 48,
-      "median_price_per_sqft": 932
+      "active": 98,
+      "new_30d": 12,
+      "median_dom": 142,
+      "median_list": 1499250,
+      "pct_reduced": 49,
+      "median_price_per_sqft": 931
     },
     "Castle Pines": {
-      "active": 52,
-      "new_30d": 6,
-      "median_dom": 77,
-      "median_list": 850500,
-      "pct_reduced": 58,
-      "median_price_per_sqft": 302
+      "active": 51,
+      "new_30d": 4,
+      "median_dom": 81,
+      "median_list": 842000,
+      "pct_reduced": 59,
+      "median_price_per_sqft": 303
     },
     "Central City": {
       "active": 9,
       "new_30d": 1,
-      "median_dom": 196,
+      "median_dom": 200,
       "median_list": 749000,
-      "pct_reduced": 67,
+      "pct_reduced": 78,
       "median_price_per_sqft": 304
     },
     "Fort Collins": {
-      "active": 574,
-      "new_30d": 111,
-      "median_dom": 76,
-      "median_list": 537945,
+      "active": 556,
+      "new_30d": 78,
+      "median_dom": 77,
+      "median_list": 534995,
       "pct_reduced": 49,
       "median_price_per_sqft": 289
     },
     "Fort Garland": {
-      "active": 34,
-      "new_30d": 1,
-      "median_dom": 133,
-      "median_list": 310000,
-      "pct_reduced": 35,
-      "median_price_per_sqft": 235
+      "active": 36,
+      "new_30d": 3,
+      "median_dom": 131,
+      "median_list": 325000,
+      "pct_reduced": 33,
+      "median_price_per_sqft": 234
     },
     "Indian Hills": {
-      "active": 10,
+      "active": 9,
       "new_30d": 0,
-      "median_dom": 237,
-      "median_list": 2762500,
-      "pct_reduced": 40,
-      "median_price_per_sqft": 508
+      "median_dom": 241,
+      "median_list": 3750000,
+      "pct_reduced": 44,
+      "median_price_per_sqft": 516
     },
     "Silverthorne": {
       "active": 67,
       "new_30d": 6,
-      "median_dom": 127,
+      "median_dom": 130,
       "median_list": 930000,
       "pct_reduced": 67,
       "median_price_per_sqft": 562
@@ -1400,119 +1392,111 @@
     "Colorado City": {
       "active": 5,
       "new_30d": 0,
-      "median_dom": 122,
+      "median_dom": 126,
       "median_list": 314999,
       "pct_reduced": 80,
       "median_price_per_sqft": 183
     },
     "Commerce City": {
-      "active": 281,
-      "new_30d": 65,
-      "median_dom": 68,
+      "active": 284,
+      "new_30d": 57,
+      "median_dom": 70,
       "median_list": 500000,
-      "pct_reduced": 49,
-      "median_price_per_sqft": 245
+      "pct_reduced": 48,
+      "median_price_per_sqft": 246
     },
     "Cripple Creek": {
       "active": 27,
       "new_30d": 1,
-      "median_dom": 129,
+      "median_dom": 133,
       "median_list": 345000,
       "pct_reduced": 37,
       "median_price_per_sqft": 269
     },
     "Idaho Springs": {
-      "active": 18,
+      "active": 17,
       "new_30d": 3,
-      "median_dom": 105,
-      "median_list": 589500,
-      "pct_reduced": 50,
-      "median_price_per_sqft": 330
+      "median_dom": 109,
+      "median_list": 600000,
+      "pct_reduced": 47,
+      "median_price_per_sqft": 318
     },
     "Woodland Park": {
-      "active": 57,
-      "new_30d": 6,
-      "median_dom": 95,
-      "median_list": 639900,
-      "pct_reduced": 58,
-      "median_price_per_sqft": 290
+      "active": 56,
+      "new_30d": 5,
+      "median_dom": 97,
+      "median_list": 629400,
+      "pct_reduced": 57,
+      "median_price_per_sqft": 291
     },
     "Grand Junction": {
       "active": 11,
       "new_30d": 1,
-      "median_dom": 111,
+      "median_dom": 115,
       "median_list": 425000,
       "pct_reduced": 45,
       "median_price_per_sqft": 246
     },
-    "Pagosa Springs": {
-      "active": 5,
-      "new_30d": 0,
-      "median_dom": 114,
-      "median_list": 998760,
-      "pct_reduced": 60,
-      "median_price_per_sqft": 430
-    },
     "Poncha Springs": {
       "active": 26,
-      "new_30d": 2,
-      "median_dom": 137,
+      "new_30d": 1,
+      "median_dom": 141,
       "median_list": 645000,
       "pct_reduced": 54,
       "median_price_per_sqft": 362
     },
     "Highlands Ranch": {
-      "active": 178,
-      "new_30d": 33,
-      "median_dom": 63,
-      "median_list": 639450,
-      "pct_reduced": 61,
-      "median_price_per_sqft": 297
+      "active": 163,
+      "new_30d": 28,
+      "median_dom": 65,
+      "median_list": 645900,
+      "pct_reduced": 58,
+      "median_price_per_sqft": 300
     },
     "Manitou Springs": {
-      "active": 15,
-      "new_30d": 2,
-      "median_dom": 147,
-      "median_list": 545000,
-      "pct_reduced": 47,
-      "median_price_per_sqft": 311
+      "active": 11,
+      "new_30d": 0,
+      "median_dom": 151,
+      "median_list": 560000,
+      "pct_reduced": 36,
+      "median_price_per_sqft": 359
     },
     "Colorado Springs": {
-      "active": 797,
-      "new_30d": 120,
-      "median_dom": 91,
-      "median_list": 450000,
+      "active": 779,
+      "new_30d": 107,
+      "median_dom": 94,
+      "median_list": 457000,
       "pct_reduced": 58,
       "median_price_per_sqft": 231
     },
     "Glenwood Springs": {
-      "active": 5,
-      "new_30d": 0,
-      "median_dom": 136,
-      "median_list": 1290000,
-      "pct_reduced": 40,
-      "median_price_per_sqft": 424
+      "active": 6,
+      "new_30d": 1,
+      "median_dom": 107,
+      "median_list": 979500,
+      "pct_reduced": 33,
+      "median_price_per_sqft": 443
     },
     "Greenwood Village": {
-      "active": 39,
-      "new_30d": 7,
-      "median_dom": 69,
-      "median_list": 749900,
-      "pct_reduced": 33,
-      "median_price_per_sqft": 367
+      "active": 37,
+      "new_30d": 6,
+      "median_dom": 64,
+      "median_list": 739000,
+      "pct_reduced": 32,
+      "median_price_per_sqft": 359
     },
     "Red Feather Lakes": {
       "active": 33,
       "new_30d": 2,
-      "median_dom": 163,
-      "median_list": 495000,
-      "pct_reduced": 70,
-      "median_price_per_sqft": 307
+      "median_dom": 167,
+      "median_list": 474900,
+      "pct_reduced": 73,
+      "median_price_per_sqft": 304
     },
     "Hot Sulphur Springs": {
       "active": 5,
       "new_30d": 1,
-      "median_dom": 104,
+      "median_dom": 108,
       "median_list": 698000,
       "pct_reduced": 40,
       "median_price_per_sqft": 367
@@ -1520,15 +1504,15 @@
     "Mount Crested Butte": {
       "active": 12,
       "new_30d": 0,
-      "median_dom": 322,
+      "median_dom": 326,
       "median_list": 1911827,
       "pct_reduced": 67,
       "median_price_per_sqft": 1492
     },
     "Cherry Hills Village": {
       "active": 17,
-      "new_30d": 2,
-      "median_dom": 97,
+      "new_30d": 1,
+      "median_dom": 101,
       "median_list": 4125000,
       "pct_reduced": 53,
       "median_price_per_sqft": 582
