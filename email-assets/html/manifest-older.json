@@ -140,7 +140,7 @@
   "subject": "3 questions to ask any agent you interview",
   "match_subject": null,
   "file": "out/email/O2-07.html",
-  "chars": 14486
+  "chars": 14625
  },
  {
   "name": "O2-07-N",
@@ -151,7 +151,7 @@
   "subject": "3 questions to ask any agent you interview",
   "match_subject": null,
   "file": "out/email/O2-07-N.html",
-  "chars": 14474
+  "chars": 14613
  },
  {
   "name": "O2-08",
@@ -250,7 +250,7 @@
   "subject": "Which home would you compare yours to?",
   "match_subject": null,
   "file": "out/email/O2-12.html",
-  "chars": 11146
+  "chars": 11175
  },
  {
   "name": "O2-12-N",
@@ -261,7 +261,7 @@
   "subject": "Which home would you compare yours to?",
   "match_subject": null,
   "file": "out/email/O2-12-N.html",
-  "chars": 11134
+  "chars": 11163
  },
  {
   "name": "O3-01",
@@ -294,7 +294,7 @@
   "subject": "I made two videos to sell one home",
   "match_subject": null,
   "file": "out/email/O3-02.html",
-  "chars": 14333
+  "chars": 14337
  },
  {
   "name": "O3-02-N",
@@ -305,7 +305,7 @@
   "subject": "I made two videos to sell one home",
   "match_subject": null,
   "file": "out/email/O3-02-N.html",
-  "chars": 14321
+  "chars": 14325
  },
  {
   "name": "O3-03",
@@ -338,7 +338,7 @@
   "subject": "What I'd want to know every week",
   "match_subject": null,
   "file": "out/email/O3-04.html",
-  "chars": 11321
+  "chars": 12228
  },
  {
   "name": "O3-04-N",
@@ -349,7 +349,7 @@
   "subject": "What I'd want to know every week",
   "match_subject": null,
   "file": "out/email/O3-04-N.html",
-  "chars": 11309
+  "chars": 12216
  },
  {
   "name": "O3-05",
@@ -360,7 +360,7 @@
   "subject": "Before you reconsider your price",
   "match_subject": null,
   "file": "out/email/O3-05.html",
-  "chars": 14042
+  "chars": 14046
  },
  {
   "name": "O3-05-N",
@@ -371,7 +371,7 @@
   "subject": "Before you reconsider your price",
   "match_subject": null,
   "file": "out/email/O3-05-N.html",
-  "chars": 14030
+  "chars": 14034
  },
  {
   "name": "O3-06",
@@ -404,7 +404,7 @@
   "subject": "What should change before you list again",
   "match_subject": null,
   "file": "out/email/O3-07.html",
-  "chars": 16287
+  "chars": 16405
  },
  {
   "name": "O3-07-N",
@@ -415,7 +415,7 @@
   "subject": "What should change before you list again",
   "match_subject": null,
   "file": "out/email/O3-07-N.html",
-  "chars": 16275
+  "chars": 16393
  },
  {
   "name": "O3-08",
@@ -426,7 +426,7 @@
   "subject": "What your showings revealed",
   "match_subject": null,
   "file": "out/email/O3-08.html",
-  "chars": 14586
+  "chars": 14590
  },
  {
   "name": "O3-08-N",
@@ -437,7 +437,7 @@
   "subject": "What your showings revealed",
   "match_subject": null,
   "file": "out/email/O3-08-N.html",
-  "chars": 14574
+  "chars": 14578
  },
  {
   "name": "O3-09",
@@ -492,7 +492,7 @@
   "subject": "Would you spend $15,000 to make $10,000?",
   "match_subject": null,
   "file": "out/email/O3-11.html",
-  "chars": 16120
+  "chars": 16124
  },
  {
   "name": "O3-11-N",
@@ -503,7 +503,7 @@
   "subject": "Would you spend $15,000 to make $10,000?",
   "match_subject": null,
   "file": "out/email/O3-11-N.html",
-  "chars": 16108
+  "chars": 16112
  },
  {
   "name": "O3-12",
@@ -514,7 +514,7 @@
   "subject": "What would be hardest to replace?",
   "match_subject": null,
   "file": "out/email/O3-12.html",
-  "chars": 11340
+  "chars": 11369
  },
  {
   "name": "O3-12-N",
@@ -525,6 +525,6 @@
   "subject": "What would be hardest to replace?",
   "match_subject": null,
   "file": "out/email/O3-12-N.html",
-  "chars": 11328
+  "chars": 11357
  }
 ]
