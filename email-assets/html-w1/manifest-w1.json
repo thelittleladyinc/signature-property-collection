@@ -1,0 +1,122 @@
+[
+ {
+  "name": "W1-01",
+  "plan": "W1",
+  "no": 1,
+  "day": 1,
+  "hi_there": false,
+  "subject": "A question about your home",
+  "match_subject": null,
+  "file": "html-w1/W1-01.html",
+  "chars": 12685,
+  "code": "w1-d01"
+ },
+ {
+  "name": "W1-01-N",
+  "plan": "W1",
+  "no": 1,
+  "day": 1,
+  "hi_there": true,
+  "subject": "A question about your home",
+  "match_subject": null,
+  "file": "html-w1/W1-01-N.html",
+  "chars": 12673,
+  "code": "w1-d01"
+ },
+ {
+  "name": "W1-02",
+  "plan": "W1",
+  "no": 2,
+  "day": 5,
+  "hi_there": false,
+  "subject": "What your home is worth right now",
+  "match_subject": null,
+  "file": "html-w1/W1-02.html",
+  "chars": 11999,
+  "code": "w1-d05"
+ },
+ {
+  "name": "W1-02-N",
+  "plan": "W1",
+  "no": 2,
+  "day": 5,
+  "hi_there": true,
+  "subject": "What your home is worth right now",
+  "match_subject": null,
+  "file": "html-w1/W1-02-N.html",
+  "chars": 11987,
+  "code": "w1-d05"
+ },
+ {
+  "name": "W1-03",
+  "plan": "W1",
+  "no": 3,
+  "day": 11,
+  "hi_there": false,
+  "subject": "Selling on your timeline",
+  "match_subject": null,
+  "file": "html-w1/W1-03.html",
+  "chars": 12777,
+  "code": "w1-d11"
+ },
+ {
+  "name": "W1-03-N",
+  "plan": "W1",
+  "no": 3,
+  "day": 11,
+  "hi_there": true,
+  "subject": "Selling on your timeline",
+  "match_subject": null,
+  "file": "html-w1/W1-03-N.html",
+  "chars": 12765,
+  "code": "w1-d11"
+ },
+ {
+  "name": "W1-04",
+  "plan": "W1",
+  "no": 4,
+  "day": 21,
+  "hi_there": false,
+  "subject": "Updates worth doing, and ones to skip",
+  "match_subject": null,
+  "file": "html-w1/W1-04.html",
+  "chars": 12579,
+  "code": "w1-d21"
+ },
+ {
+  "name": "W1-04-N",
+  "plan": "W1",
+  "no": 4,
+  "day": 21,
+  "hi_there": true,
+  "subject": "Updates worth doing, and ones to skip",
+  "match_subject": null,
+  "file": "html-w1/W1-04-N.html",
+  "chars": 12567,
+  "code": "w1-d21"
+ },
+ {
+  "name": "W1-05",
+  "plan": "W1",
+  "no": 5,
+  "day": 36,
+  "hi_there": false,
+  "subject": "Should I keep you posted?",
+  "match_subject": null,
+  "file": "html-w1/W1-05.html",
+  "chars": 12673,
+  "code": "w1-d36"
+ },
+ {
+  "name": "W1-05-N",
+  "plan": "W1",
+  "no": 5,
+  "day": 36,
+  "hi_there": true,
+  "subject": "Should I keep you posted?",
+  "match_subject": null,
+  "file": "html-w1/W1-05-N.html",
+  "chars": 12661,
+  "code": "w1-d36"
+ }
+]
