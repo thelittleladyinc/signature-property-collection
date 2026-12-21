@@ -28,10 +28,10 @@
         let p = null;
         for (let k = 0; k < 2 && !p; k++) { await window.__openEl(nodes[0]); p = await window.__waitPanel(t.subject); }
         if (!p) { res.bad.push(t.no + ': panel never showed'); continue; }
-        let d = diff(p.d, html);
-        if (d && window.__trkOld) { const old = await fetch(window.__trkOld + t.name + '.html').then(x => x.ok ? x.text() : ''); if (old && !diff(p.d, old)) { if (mode !== 'load') { res.lines.push(t.no + ': earlier copy, not tracked yet'); continue; } d = ''; } }
+        let d = diff(p.d, html), stale = false;
+        if (d && window.__trkOld) { const old = await fetch(window.__trkOld + t.name + '.html').then(x => x.ok ? x.text() : ''); if (old && !diff(p.d, old)) { if (mode !== 'load') { res.lines.push(t.no + ': earlier copy, not tracked yet'); continue; } d = ''; stale = true; } }
         if (d) { res.bad.push(t.no + ': live differs in ' + d); continue; }
-        if (go(p.d) === go(html)) { res.tracked++; res.lines.push(t.no + ': tracked'); continue; }
+        if (!stale && go(p.d) === go(html)) { res.tracked++; res.lines.push(t.no + ': tracked'); continue; }
         if (mode !== 'load') { res.lines.push(t.no + ': matches, not tracked yet'); continue; }
         p.ed.setData(html); await sleep(900);
         const now = p.ed.getData();
