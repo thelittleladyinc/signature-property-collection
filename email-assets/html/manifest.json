@@ -316,7 +316,7 @@
   "subject": "What I'd do first for your property",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/E3-03.html",
-  "chars": 16811
+  "chars": 16873
  },
  {
   "name": "E3-03-N",
@@ -327,7 +327,7 @@
   "subject": "What I'd do first for your property",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/E3-03-N.html",
-  "chars": 16799
+  "chars": 16861
  },
  {
   "name": "E3-04",
@@ -338,7 +338,7 @@
   "subject": "What I'd want to know every week",
   "match_subject": null,
   "file": "out/email/E3-04.html",
-  "chars": 12075
+  "chars": 12087
  },
  {
   "name": "E3-04-N",
@@ -349,7 +349,7 @@
   "subject": "What I'd want to know every week",
   "match_subject": null,
   "file": "out/email/E3-04-N.html",
-  "chars": 12063
+  "chars": 12075
  },
  {
   "name": "E3-05",
@@ -360,7 +360,7 @@
   "subject": "Before you reconsider your price",
   "match_subject": null,
   "file": "out/email/E3-05.html",
-  "chars": 13891
+  "chars": 13888
  },
  {
   "name": "E3-05-N",
@@ -371,7 +371,7 @@
   "subject": "Before you reconsider your price",
   "match_subject": null,
   "file": "out/email/E3-05-N.html",
-  "chars": 13879
+  "chars": 13876
  },
  {
   "name": "E3-06",
@@ -426,7 +426,7 @@
   "subject": "What your showings revealed",
   "match_subject": null,
   "file": "out/email/E3-08.html",
-  "chars": 14434
+  "chars": 14427
  },
  {
   "name": "E3-08-N",
@@ -437,7 +437,7 @@
   "subject": "What your showings revealed",
   "match_subject": null,
   "file": "out/email/E3-08-N.html",
-  "chars": 14422
+  "chars": 14415
  },
  {
   "name": "E3-09",
@@ -448,7 +448,7 @@
   "subject": "The closest sale may be the wrong comparison",
   "match_subject": null,
   "file": "out/email/E3-09.html",
-  "chars": 11131
+  "chars": 11145
  },
  {
   "name": "E3-09-N",
@@ -459,7 +459,7 @@
   "subject": "The closest sale may be the wrong comparison",
   "match_subject": null,
   "file": "out/email/E3-09-N.html",
-  "chars": 11119
+  "chars": 11133
  },
  {
   "name": "E3-10",
@@ -514,7 +514,7 @@
   "subject": "What would be hardest to replace?",
   "match_subject": null,
   "file": "out/email/E3-12.html",
-  "chars": 11217
+  "chars": 11221
  },
  {
   "name": "E3-12-N",
@@ -525,7 +525,7 @@
   "subject": "What would be hardest to replace?",
   "match_subject": null,
   "file": "out/email/E3-12-N.html",
-  "chars": 11205
+  "chars": 11209
  },
  {
   "name": "E2-LAND",

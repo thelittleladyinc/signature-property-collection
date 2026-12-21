@@ -316,7 +316,7 @@
   "subject": "What I'd do first for your property",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/O3-03.html",
-  "chars": 16845
+  "chars": 16907
  },
  {
   "name": "O3-03-N",
@@ -327,7 +327,7 @@
   "subject": "What I'd do first for your property",
   "match_subject": "What to ask for from your last listing",
   "file": "out/email/O3-03-N.html",
-  "chars": 16833
+  "chars": 16895
  },
  {
   "name": "O3-04",
@@ -338,7 +338,7 @@
   "subject": "What I'd want to know every week",
   "match_subject": null,
   "file": "out/email/O3-04.html",
-  "chars": 12080
+  "chars": 12092
  },
  {
   "name": "O3-04-N",
@@ -349,7 +349,7 @@
   "subject": "What I'd want to know every week",
   "match_subject": null,
   "file": "out/email/O3-04-N.html",
-  "chars": 12068
+  "chars": 12080
  },
  {
   "name": "O3-05",
@@ -360,7 +360,7 @@
   "subject": "Before you reconsider your price",
   "match_subject": null,
   "file": "out/email/O3-05.html",
-  "chars": 13898
+  "chars": 13895
  },
  {
   "name": "O3-05-N",
@@ -371,7 +371,7 @@
   "subject": "Before you reconsider your price",
   "match_subject": null,
   "file": "out/email/O3-05-N.html",
-  "chars": 13886
+  "chars": 13883
  },
  {
   "name": "O3-06",
@@ -426,7 +426,7 @@
   "subject": "What your showings revealed",
   "match_subject": null,
   "file": "out/email/O3-08.html",
-  "chars": 14442
+  "chars": 14435
  },
  {
   "name": "O3-08-N",
@@ -437,7 +437,7 @@
   "subject": "What your showings revealed",
   "match_subject": null,
   "file": "out/email/O3-08-N.html",
-  "chars": 14430
+  "chars": 14423
  },
  {
   "name": "O3-09",
@@ -448,7 +448,7 @@
   "subject": "The closest sale may be the wrong comparison",
   "match_subject": null,
   "file": "out/email/O3-09.html",
-  "chars": 11135
+  "chars": 11149
  },
  {
   "name": "O3-09-N",
@@ -459,7 +459,7 @@
   "subject": "The closest sale may be the wrong comparison",
   "match_subject": null,
   "file": "out/email/O3-09-N.html",
-  "chars": 11123
+  "chars": 11137
  },
  {
   "name": "O3-10",
@@ -514,7 +514,7 @@
   "subject": "What would be hardest to replace?",
   "match_subject": null,
   "file": "out/email/O3-12.html",
-  "chars": 11221
+  "chars": 11225
  },
  {
   "name": "O3-12-N",
@@ -525,7 +525,7 @@
   "subject": "What would be hardest to replace?",
   "match_subject": null,
   "file": "out/email/O3-12-N.html",
-  "chars": 11209
+  "chars": 11213
  },
  {
   "name": "O2-LAND",
