@@ -81,6 +81,14 @@ def build(m, hi_there):
                     f'<div style="font-family: {SANS}; font-size: 11px; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; color: {b["accent"]}; padding-bottom: 14px">{e(head)}</div>'
                     f'<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse: collapse; "><tbody>{li}</tbody></table>{notehtml}</div></td></tr>')
         rows.append(gap(30))
+    # optional outside links (Past Client Care: check the big sites too)
+    if m.get('links'):
+        head, items = m['links']
+        li = ''.join(f'<tr><td style="padding: 0 0 12px; font-family: {SANS}; font-size: 16px; line-height: 1.5; color: #0A0A0A"><a href="{u}" target="_blank" style="color: {b["accent"]}; font-weight: bold">{e(t)} &rarr;</a> {e(d)}</td></tr>' for t, u, d in items)
+        rows.append(f'<tr><td style="padding: 0 32px"><div style="border-top: 2px solid {b["dark"]}; border-bottom: 1px solid {b["rule"]}; padding: 20px 0 8px">'
+                    f'<div style="font-family: {SANS}; font-size: 11px; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; color: {b["accent"]}; padding-bottom: 14px">{e(head)}</div>'
+                    f'<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse: collapse; "><tbody>{li}</tbody></table></div></td></tr>')
+        rows.append(gap(30))
     # primary action panel
     act = m['action']
     if act['kind'] != 'reply':
