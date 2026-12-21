@@ -23,6 +23,8 @@ VIDEOS = {
     '5W3w3-0U4eg': 'video-dream-ranch', 'XzmrJS3zUI0': 'video-cabin-10-acres', 'JMsOXf8gg4Y': 'video-eaton-home',
     'PxB2iHNqT74': 'video-erie-short', 'dVonJhu_zCo': 'video-pierce-ranch', 'kdR6wbWPMQU': 'video-windsor-home',
 }
+# Known, but not on the live /go list yet: the link stays direct (it works, it is just not counted).
+PENDING = {'oNZBc-MxzUg'}  # Denver Tennyson home, Signature email 3; becomes video-denver-tennyson
 PLACES = {
     'calendly.com/thelittleladysellshomes/30min': 'calendar',
     'www.thelittleladysellshomes.com/search-homes.html': 'search-homes',
@@ -59,6 +61,8 @@ def track(text, given=None):
     def swap(m):
         nonlocal n
         if KEEP.match(m[1]):
+            return m[0]
+        if any(f'watch?v={v}' in m[1] for v in PENDING):
             return m[0]
         p = place(m[1])
         if not p:

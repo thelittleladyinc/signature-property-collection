@@ -2,6 +2,8 @@
 // Run lofty-loader.js first, set window.__trkBase to this folder's raw address at a full commit id, then
 //   __trk('check', 'W1', false)   reads every email and changes nothing
 //   __trk('load', 'W1', false)    replaces a body only when its words, pictures and page codes match ours
+// Words that changed since the live copy: set window.__trkOld to the folder holding what is live now, so only a body
+// that matches that copy or the new one is replaced.
 // Poll window.__trkres. Run 'check' again after 'load': every line must say "tracked" before Save Smart Plan.
 (() => {
   const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -26,7 +28,8 @@
         let p = null;
         for (let k = 0; k < 2 && !p; k++) { await window.__openEl(nodes[0]); p = await window.__waitPanel(t.subject); }
         if (!p) { res.bad.push(t.no + ': panel never showed'); continue; }
-        const d = diff(p.d, html);
+        let d = diff(p.d, html);
+        if (d && window.__trkOld) { const old = await fetch(window.__trkOld + t.name + '.html').then(x => x.ok ? x.text() : ''); if (old && !diff(p.d, old)) { if (mode !== 'load') { res.lines.push(t.no + ': earlier copy, not tracked yet'); continue; } d = ''; } }
         if (d) { res.bad.push(t.no + ': live differs in ' + d); continue; }
         if (go(p.d) === go(html)) { res.tracked++; res.lines.push(t.no + ': tracked'); continue; }
         if (mode !== 'load') { res.lines.push(t.no + ': matches, not tracked yet'); continue; }
