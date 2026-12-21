@@ -73,7 +73,7 @@ EMAILS = [
                      href=utm(CAL, 'w1-d11'), label='Sketch my timeline'),
          video=('2jNGXw5lzAM', 'Why I moved away from Loveland, and why I came back.', 'I moved away from Loveland, and here’s why I’m back'),
          ask=None,
-         proof=('Since 1999', 'living in and selling homes across Northern Colorado'),
+         proof=('Since 1999', 'in Northern Colorado'),
          close=dict(head='Buying next?', text='Start looking at homes now, with no one calling you about it.',
                     href=utm(SEARCH, 'w1-d11'), label='Search homes in Northern Colorado'),
          ps='Thinking about moving somewhere smaller, bigger or closer to family? Reply and tell me where. I’ll send you what’s there.'),

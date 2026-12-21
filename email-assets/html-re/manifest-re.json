@@ -56,7 +56,7 @@
   "subject": "Buying, selling or both?",
   "match_subject": "Here whenever you\u2019re ready",
   "file": "html-re/RE1-03.html",
-  "chars": 13039,
+  "chars": 13055,
   "code": "re1-d22"
  },
  {
@@ -68,7 +68,7 @@
   "subject": "Buying, selling or both?",
   "match_subject": "Here whenever you\u2019re ready",
   "file": "html-re/RE1-03-N.html",
-  "chars": 13027,
+  "chars": 13043,
   "code": "re1-d22"
  },
  {
@@ -104,7 +104,7 @@
   "subject": "Your property's position today",
   "match_subject": null,
   "file": "html-re/RE2-02.html",
-  "chars": 12250,
+  "chars": 12256,
   "code": "re2-d08"
  },
  {
@@ -116,7 +116,7 @@
   "subject": "Your property's position today",
   "match_subject": null,
   "file": "html-re/RE2-02-N.html",
-  "chars": 12238,
+  "chars": 12244,
   "code": "re2-d08"
  },
  {
@@ -128,7 +128,7 @@
   "subject": "Selling and buying, in the right order",
   "match_subject": "Here when the timing is right",
   "file": "html-re/RE2-03.html",
-  "chars": 12820,
+  "chars": 12856,
   "code": "re2-d22"
  },
  {
@@ -140,7 +140,7 @@
   "subject": "Selling and buying, in the right order",
   "match_subject": "Here when the timing is right",
   "file": "html-re/RE2-03-N.html",
-  "chars": 12808,
+  "chars": 12844,
   "code": "re2-d22"
  }
 ]

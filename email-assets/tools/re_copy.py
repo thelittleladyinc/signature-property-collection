@@ -69,7 +69,7 @@ EMAILS = [
          list=('Three ways to do it', [
              ('1', 'Sell first.', 'You know your number before you shop. You may need a short in-between plan.'),
              ('2', 'Buy first.', 'You move once. It takes the right financing, and a lender can tell you if it fits.'),
-             ('3', 'Line them up.', 'Both closings close together. It takes the most negotiating, and that’s my job.')],
+             ('3', 'Line them up.', 'Both closings land within days of each other. It takes the most negotiating, and that’s my job.')],
               'I’m a Certified Real Estate Negotiator (CREN). Every seller gets a written update from me every Friday.'),
          action=dict(kind='calendly', head='Want to map out your move?', text='Pick a time and we’ll sketch it together. You don’t have to be ready, just curious.',
                      href=utm(CAL, 're1-d22'), label='Map out my move'),
@@ -104,7 +104,7 @@ EMAILS = [
          pre='A private valuation, prepared from recent comparable sales.',
          title=('Where it', 'stands today.'),
          dek='The upper tier of the market has shifted. Your property’s position has too.',
-         body=['The upper tier of the Northern Colorado market has shifted over the past few years.',
+         body=['If it has been a while since your property was last valued, a fresh look is worth having.',
                'Online estimates rarely capture what sets a property like yours apart: the view, the acreage, the finish work and the privacy.',
                'If a current, private valuation would be useful, simply reply and I will prepare one from recent comparable sales. It is confidential and carries no obligation.'],
          list=('What I would look at', [
@@ -136,7 +136,7 @@ EMAILS = [
                      href=utm(CAL, 're2-d22'), label='Outline my move'),
          video=('wWTJgZXNZe8', 'Before anything else comes the marketing. This is one of my acreage films.', 'A Loveland property, filmed for the land'),
          ask=None,
-         proof=('Fridays', 'a written update to every seller, every week'),
+         proof=('12,700+', 'followers on Facebook, Instagram, YouTube and TikTok see the properties I market'),
          close=dict(head='Questions about your property?', text='Whenever something comes up, a short reply reaches me directly.',
                     href=utm(CAL, 're2-d22'), label='Schedule a conversation'),
          ps='Prefer to talk? Call or text 303-709-4262.'),
