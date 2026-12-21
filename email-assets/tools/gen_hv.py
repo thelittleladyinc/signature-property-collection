@@ -52,7 +52,7 @@ def build(m, hi_there):
     rows = []
     # masthead strip
     rows.append(f'<tr><td style="padding: 14px 32px; background-color: #FBF9F6"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse: collapse; "><tbody><tr>'
-                f'<td style="font-family: {SANS}; font-size: 10px; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; color: {b["dark"]}">{e(b["masthead"])}</td>'
+                f'<td style="font-family: {SANS}; font-size: 10px; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; color: {b["dark"]}">{e(m.get("masthead") or b["masthead"])}</td>'
                 f'<td align="right" style="font-family: {SANS}; font-size: 10px; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; color: {b["accent"]}">No. {m["no"]:02d} &middot; {e(m["kicker"])}</td></tr></tbody></table></td></tr>')
     # cover
     t1, t2 = m['title']

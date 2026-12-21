@@ -1,0 +1,90 @@
+[
+ {
+  "name": "D1-01",
+  "plan": "D1",
+  "no": 1,
+  "subject": "Is a move still on your mind?",
+  "file": "html-d1r2list/D1-01.html",
+  "code": "d1-01"
+ },
+ {
+  "name": "D1-02",
+  "plan": "D1",
+  "no": 2,
+  "subject": "Money, timing, or the work of moving?",
+  "file": "html-d1r2list/D1-02.html",
+  "code": "d1-02"
+ },
+ {
+  "name": "D1-03",
+  "plan": "D1",
+  "no": 3,
+  "subject": "Start with the part that feels hardest",
+  "file": "html-d1r2list/D1-03.html",
+  "code": "d1-03"
+ },
+ {
+  "name": "D1-04",
+  "plan": "D1",
+  "no": 4,
+  "subject": "Whenever the timing feels right",
+  "file": "html-d1r2list/D1-04.html",
+  "code": "d1-04"
+ },
+ {
+  "name": "R2-01",
+  "plan": "R2",
+  "no": 1,
+  "subject": "About your home value estimate",
+  "file": "html-d1r2list/R2-01.html",
+  "code": "r2-01"
+ },
+ {
+  "name": "R2-02",
+  "plan": "R2",
+  "no": 2,
+  "subject": "What\u2019s moving prices on your street",
+  "file": "html-d1r2list/R2-02.html",
+  "code": "r2-02"
+ },
+ {
+  "name": "R2-03",
+  "plan": "R2",
+  "no": 3,
+  "subject": "Is there a plan behind the number?",
+  "file": "html-d1r2list/R2-03.html",
+  "code": "r2-03"
+ },
+ {
+  "name": "R2-04",
+  "plan": "R2",
+  "no": 4,
+  "subject": "Before you spend money on the house",
+  "file": "html-d1r2list/R2-04.html",
+  "code": "r2-04"
+ },
+ {
+  "name": "R2-05",
+  "plan": "R2",
+  "no": 5,
+  "subject": "What would make the number worth acting on?",
+  "file": "html-d1r2list/R2-05.html",
+  "code": "r2-05"
+ },
+ {
+  "name": "LIST-01",
+  "plan": "LIST",
+  "no": 1,
+  "subject": "About the home you asked about",
+  "file": "html-d1r2list/LIST-01.html",
+  "code": "list-01"
+ },
+ {
+  "name": "LIST-02",
+  "plan": "LIST",
+  "no": 2,
+  "subject": "A few homes like it, to compare",
+  "file": "html-d1r2list/LIST-02.html",
+  "code": "list-02"
+ }
+]
