@@ -25,8 +25,12 @@ R1 = [
       'I saw you’ve been looking at homes on my search this week. I hope it’s been useful.',
       ['Here’s how I can make it more useful: tell me the one or two things that matter most in your next home.',
        'A certain town, a yard, a shorter drive, a price you don’t want to go past. With that, I can watch for homes that fit, including ones that have only just come on.'],
+      list=('What I can watch for you', [
+          ('1', 'New listings.', 'Homes that fit, the day they come on.'),
+          ('2', 'Price drops.', 'On homes you’ve already looked at, so you know when one moves into range.'),
+          ('3', 'Back on the market.', 'A home that went under contract and came back. Those can be worth a second look.')], None),
       ask=('Which home do you keep going back to?', 'Reply with the address, or a line about what you’re looking for. I’ll tell you what I notice.'),
-      close=search('r1-01')),
+      close=search('r1-01', 'Pick up where you left off.', 'Your search is still there. Save the homes you like and I’ll keep an eye on them.', 'Back to my search')),
 
     M('r1', L, 2, 'r1-02', 'What the listing photos won’t tell you', 'Behind the photos',
       'Four things I check on every home a buyer likes.', ('Past the', 'photos.'),
@@ -38,12 +42,12 @@ R1 = [
           ('3', 'Recent sales nearby.', 'What similar homes actually closed for, not what they were listed at.'),
           ('4', 'The monthly cost.', 'Taxes, HOA and any metro district fees, beside the price.')], None),
       ask=('Want me to check one?', 'Reply with the address of a home you like. I’ll send you what I find.'),
-      proof=CREN, close=search('r1-02')),
+      proof=CREN, close=search('r1-02', 'Have a favorite?', 'Find it again and send me the address. I’ll look it up for you.', 'Find my favorite')),
 
     M('r1', L, 3, 'r1-03', 'Which neighborhood fits you?', 'Where to look',
       'The right street matters as much as the right house.', ('Where you', 'live.'),
       'You can change almost anything about a house. You can’t change where it sits.',
-      ['Northern Colorado towns can feel very different from one another, and so can two streets in the same town.',
+      ['Two homes at the same price can come with very different drives, dues and neighbors, sometimes in the same town.',
        'A few questions help narrow it down before you fall for a house in the wrong spot.'],
       list=('Questions worth asking', [
           ('1', 'The daily drive.', 'Try it at rush hour, not on a Sunday.'),
@@ -60,6 +64,10 @@ R1 = [
       'A few homes seen back to back will teach you more than a week of scrolling.',
       ['Pick three or four you like and we’ll see them in one afternoon. Side by side, it gets clear fast which features matter to you and which ones don’t.',
        'No commitment. If none of them is the one, you’ll still know more about what you want.'],
+      list=('To get the most from the afternoon', [
+          ('1', 'Bring your must-haves.', 'Two or three things a home has to have. We check those first.'),
+          ('2', 'Take one photo per room.', 'By the third house, they start to blur.'),
+          ('3', 'Score each one before the next.', 'A quick 1 to 10 in the driveway. Your gut is usually right.')], None),
       action=dict(kind='calendly', head='Pick an afternoon.', text='Choose a time and send me the homes you’d like to see. I’ll set up the showings.',
                   href=utm(CAL, 'r1-04'), label='Pick a showing time'),
       ask=('Which homes are on your list?', 'Reply with the addresses. I’ll check that each is still available first.'),
@@ -91,7 +99,7 @@ HOT = [
       action=dict(kind='calendly', head='Rather talk it through?', text='Pick a time and we’ll map out your next two weeks.',
                   href=utm(CAL, 'hot-01'), label='Pick a time to talk'),
       ask=('Which step is first for you?', 'Reply with 1, 2 or 3, or just tell me what’s on your mind.'),
-      proof=CREN, close=search('hot-01', 'See what’s available now.', 'Browse homes across Northern Colorado and send me any you’d like to see.', 'Browse homes now')),
+      proof=TOP, close=search('hot-01', 'See what’s available now.', 'Browse homes across Northern Colorado and send me the ones you’d like to see first.', 'Browse homes now')),
 
     M('hot', L, 2, 'hot-02', 'What works for your timing?', 'Your timing',
       'Work backward from the date that matters most.', ('Your date,', 'your plan.'),
@@ -103,6 +111,7 @@ HOT = [
           ('3', 'Your offer.', 'So the search runs a few weeks before that.'),
           ('4', 'Pre-approval.', 'Before you start making offers, so you’re ready when the right home shows up.')],
            'Every loan and contract is different. These are typical ranges, not promises.'),
+      proof=CREN,
       ask=('What’s your date?', 'Reply with it, even a rough month. I’ll send back a simple timeline. If your timing has changed, that’s useful to know too.'),
       close=cal('hot-02', 'Want a timeline built for you?', 'Pick a time and we’ll put real dates on your plan.', 'Pick a time to talk')),
 ]
