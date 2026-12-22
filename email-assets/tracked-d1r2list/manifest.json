@@ -1,0 +1,112 @@
+[
+ {
+  "name": "D1-01",
+  "plan": "D1",
+  "no": 1,
+  "subject": "Is a move still on your mind?",
+  "file": "tracked-d1r2list/D1-01.html",
+  "code": "d1-01",
+  "chars": 10270,
+  "counted_links": 5
+ },
+ {
+  "name": "D1-02",
+  "plan": "D1",
+  "no": 2,
+  "subject": "Money, timing, or the work of moving?",
+  "file": "tracked-d1r2list/D1-02.html",
+  "code": "d1-02",
+  "chars": 9337,
+  "counted_links": 5
+ },
+ {
+  "name": "D1-03",
+  "plan": "D1",
+  "no": 3,
+  "subject": "Start with the part that feels hardest",
+  "file": "tracked-d1r2list/D1-03.html",
+  "code": "d1-03",
+  "chars": 11020,
+  "counted_links": 5
+ },
+ {
+  "name": "D1-04",
+  "plan": "D1",
+  "no": 4,
+  "subject": "Whenever the timing feels right",
+  "file": "tracked-d1r2list/D1-04.html",
+  "code": "d1-04",
+  "chars": 9806,
+  "counted_links": 5
+ },
+ {
+  "name": "R2-01",
+  "plan": "R2",
+  "no": 1,
+  "subject": "About your home value estimate",
+  "file": "tracked-d1r2list/R2-01.html",
+  "code": "r2-01",
+  "chars": 11561,
+  "counted_links": 6
+ },
+ {
+  "name": "R2-02",
+  "plan": "R2",
+  "no": 2,
+  "subject": "What’s moving prices on your street",
+  "file": "tracked-d1r2list/R2-02.html",
+  "code": "r2-02",
+  "chars": 10759,
+  "counted_links": 5
+ },
+ {
+  "name": "R2-03",
+  "plan": "R2",
+  "no": 3,
+  "subject": "Is there a plan behind the number?",
+  "file": "tracked-d1r2list/R2-03.html",
+  "code": "r2-03",
+  "chars": 10470,
+  "counted_links": 5
+ },
+ {
+  "name": "R2-04",
+  "plan": "R2",
+  "no": 4,
+  "subject": "Before you spend money on the house",
+  "file": "tracked-d1r2list/R2-04.html",
+  "code": "r2-04",
+  "chars": 10445,
+  "counted_links": 5
+ },
+ {
+  "name": "R2-05",
+  "plan": "R2",
+  "no": 5,
+  "subject": "What would make the number worth acting on?",
+  "file": "tracked-d1r2list/R2-05.html",
+  "code": "r2-05",
+  "chars": 8863,
+  "counted_links": 5
+ },
+ {
+  "name": "LIST-01",
+  "plan": "LIST",
+  "no": 1,
+  "subject": "About the home you asked about",
+  "file": "tracked-d1r2list/LIST-01.html",
+  "code": "list-01",
+  "chars": 11441,
+  "counted_links": 6
+ },
+ {
+  "name": "LIST-02",
+  "plan": "LIST",
+  "no": 2,
+  "subject": "A few homes like it, to compare",
+  "file": "tracked-d1r2list/LIST-02.html",
+  "code": "list-02",
+  "chars": 10833,
+  "counted_links": 5
+ }
+]
