@@ -38,7 +38,7 @@ PLACES = {
     'www.realtor.com/myhome': 'realtor',
 }
 KEEP = re.compile(r'^(tel:|#custom_field_|https://noco-newsletter\.onrender\.com/email-choices$|https://intelligence\.homeownerdb\.com/go/)')
-CODE = re.compile(r'^(?:e[23]o?|w1|re[12]|hv[12](?:m|y2)|b1|pc)-(?:land|d?\d{2}s?)$')
+CODE = re.compile(r'^(?:e[23]o?|w1|re[12]|hv[12](?:m|y2)|b1|pc|d1|r2|list)-(?:land|d?\d{2}s?)$')
 
 
 def place(url):
