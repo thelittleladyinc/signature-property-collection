@@ -1,0 +1,58 @@
+[
+ {
+  "name": "R1-01",
+  "plan": "R1",
+  "no": 1,
+  "subject": "A quick question about your search",
+  "file": "html-r1hot/R1-01.html",
+  "code": "r1-01"
+ },
+ {
+  "name": "R1-02",
+  "plan": "R1",
+  "no": 2,
+  "subject": "What the listing photos won\u2019t tell you",
+  "file": "html-r1hot/R1-02.html",
+  "code": "r1-02"
+ },
+ {
+  "name": "R1-03",
+  "plan": "R1",
+  "no": 3,
+  "subject": "Which neighborhood fits you?",
+  "file": "html-r1hot/R1-03.html",
+  "code": "r1-03"
+ },
+ {
+  "name": "R1-04",
+  "plan": "R1",
+  "no": 4,
+  "subject": "Want to see a few in person?",
+  "file": "html-r1hot/R1-04.html",
+  "code": "r1-04"
+ },
+ {
+  "name": "R1-05",
+  "plan": "R1",
+  "no": 5,
+  "subject": "What would you change about your search?",
+  "file": "html-r1hot/R1-05.html",
+  "code": "r1-05"
+ },
+ {
+  "name": "HOT-01",
+  "plan": "HOT",
+  "no": 1,
+  "subject": "Next steps toward your purchase",
+  "file": "html-r1hot/HOT-01.html",
+  "code": "hot-01"
+ },
+ {
+  "name": "HOT-02",
+  "plan": "HOT",
+  "no": 2,
+  "subject": "What works for your timing?",
+  "file": "html-r1hot/HOT-02.html",
+  "code": "hot-02"
+ }
+]

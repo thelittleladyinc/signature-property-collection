@@ -1,0 +1,110 @@
+[
+ {
+  "name": "B1-01",
+  "plan": "B1",
+  "no": 1,
+  "hi_there": false,
+  "subject": "What does the right home need to do for you?",
+  "file": "html-b1/B1-01.html",
+  "code": "b1-01"
+ },
+ {
+  "name": "B1-01-N",
+  "plan": "B1",
+  "no": 1,
+  "hi_there": true,
+  "subject": "What does the right home need to do for you?",
+  "file": "html-b1/B1-01-N.html",
+  "code": "b1-01"
+ },
+ {
+  "name": "B1-02",
+  "plan": "B1",
+  "no": 2,
+  "hi_there": false,
+  "subject": "The price is only part of the picture",
+  "file": "html-b1/B1-02.html",
+  "code": "b1-02"
+ },
+ {
+  "name": "B1-02-N",
+  "plan": "B1",
+  "no": 2,
+  "hi_there": true,
+  "subject": "The price is only part of the picture",
+  "file": "html-b1/B1-02-N.html",
+  "code": "b1-02"
+ },
+ {
+  "name": "B1-03",
+  "plan": "B1",
+  "no": 3,
+  "hi_there": false,
+  "subject": "A showing is your chance to ask better questions",
+  "file": "html-b1/B1-03.html",
+  "code": "b1-03"
+ },
+ {
+  "name": "B1-03-N",
+  "plan": "B1",
+  "no": 3,
+  "hi_there": true,
+  "subject": "A showing is your chance to ask better questions",
+  "file": "html-b1/B1-03-N.html",
+  "code": "b1-03"
+ },
+ {
+  "name": "B1-04",
+  "plan": "B1",
+  "no": 4,
+  "hi_there": false,
+  "subject": "The terms matter as much as the price",
+  "file": "html-b1/B1-04.html",
+  "code": "b1-04"
+ },
+ {
+  "name": "B1-04-N",
+  "plan": "B1",
+  "no": 4,
+  "hi_there": true,
+  "subject": "The terms matter as much as the price",
+  "file": "html-b1/B1-04-N.html",
+  "code": "b1-04"
+ },
+ {
+  "name": "B1-05",
+  "plan": "B1",
+  "no": 5,
+  "hi_there": false,
+  "subject": "What have the homes you have seen taught you?",
+  "file": "html-b1/B1-05.html",
+  "code": "b1-05"
+ },
+ {
+  "name": "B1-05-N",
+  "plan": "B1",
+  "no": 5,
+  "hi_there": true,
+  "subject": "What have the homes you have seen taught you?",
+  "file": "html-b1/B1-05-N.html",
+  "code": "b1-05"
+ },
+ {
+  "name": "B1-06",
+  "plan": "B1",
+  "no": 6,
+  "hi_there": false,
+  "subject": "Keep looking, change direction, or pause?",
+  "file": "html-b1/B1-06.html",
+  "code": "b1-06"
+ },
+ {
+  "name": "B1-06-N",
+  "plan": "B1",
+  "no": 6,
+  "hi_there": true,
+  "subject": "Keep looking, change direction, or pause?",
+  "file": "html-b1/B1-06-N.html",
+  "code": "b1-06"
+ }
+]
