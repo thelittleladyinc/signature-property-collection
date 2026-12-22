@@ -87,7 +87,7 @@ HOT = [
       list=('Pick your first step', [
           ('1', 'See a home.', 'Send me the address and a few times that work. I’ll confirm it’s still available and set it up.'),
           ('2', 'Understand the financing.', 'Talk with a lender you choose about a pre-approval. I’m happy to share a few names I work with.'),
-          ('3', 'Plan the move.', 'If you have a lease or a home to sell, we’ll line up the dates so you aren’t paying for two places.')], None),
+          ('3', 'Plan the move.', 'If you have a lease or a home to sell, we’ll line up the dates to keep any overlap as short as possible.')], None),
       action=dict(kind='calendly', head='Rather talk it through?', text='Pick a time and we’ll map out your next two weeks.',
                   href=utm(CAL, 'hot-01'), label='Pick a time to talk'),
       ask=('Which step is first for you?', 'Reply with 1, 2 or 3, or just tell me what’s on your mind.'),
