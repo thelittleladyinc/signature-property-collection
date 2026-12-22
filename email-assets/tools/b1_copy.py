@@ -110,3 +110,9 @@ EMAILS = [
       close=search('b1-06', 'Keep an eye on the market.', 'Save a search with your must-haves and new homes will come to you.',
                    'Set up my saved search')),
 ]
+
+
+# Buyer heading (Christine Dec 22, 2026: "yes" to fixing the buyer email heading). Buyers are not homeowners,
+# so the masthead matches R1/LIST instead of "The Homeowner Letter".
+for _m in EMAILS:
+    _m['masthead'] = 'Your Home Search'

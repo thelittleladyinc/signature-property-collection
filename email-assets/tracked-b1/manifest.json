@@ -1,0 +1,134 @@
+[
+ {
+  "name": "B1-01",
+  "plan": "B1",
+  "no": 1,
+  "hi_there": false,
+  "subject": "What does the right home need to do for you?",
+  "file": "tracked-b1/B1-01.html",
+  "code": "b1-01",
+  "chars": 11313,
+  "counted_links": 7
+ },
+ {
+  "name": "B1-01-N",
+  "plan": "B1",
+  "no": 1,
+  "hi_there": true,
+  "subject": "What does the right home need to do for you?",
+  "file": "tracked-b1/B1-01-N.html",
+  "code": "b1-01",
+  "chars": 11301,
+  "counted_links": 7
+ },
+ {
+  "name": "B1-02",
+  "plan": "B1",
+  "no": 2,
+  "hi_there": false,
+  "subject": "The price is only part of the picture",
+  "file": "tracked-b1/B1-02.html",
+  "code": "b1-02",
+  "chars": 11075,
+  "counted_links": 5
+ },
+ {
+  "name": "B1-02-N",
+  "plan": "B1",
+  "no": 2,
+  "hi_there": true,
+  "subject": "The price is only part of the picture",
+  "file": "tracked-b1/B1-02-N.html",
+  "code": "b1-02",
+  "chars": 11063,
+  "counted_links": 5
+ },
+ {
+  "name": "B1-03",
+  "plan": "B1",
+  "no": 3,
+  "hi_there": false,
+  "subject": "A showing is your chance to ask better questions",
+  "file": "tracked-b1/B1-03.html",
+  "code": "b1-03",
+  "chars": 11738,
+  "counted_links": 7
+ },
+ {
+  "name": "B1-03-N",
+  "plan": "B1",
+  "no": 3,
+  "hi_there": true,
+  "subject": "A showing is your chance to ask better questions",
+  "file": "tracked-b1/B1-03-N.html",
+  "code": "b1-03",
+  "chars": 11726,
+  "counted_links": 7
+ },
+ {
+  "name": "B1-04",
+  "plan": "B1",
+  "no": 4,
+  "hi_there": false,
+  "subject": "The terms matter as much as the price",
+  "file": "tracked-b1/B1-04.html",
+  "code": "b1-04",
+  "chars": 12476,
+  "counted_links": 6
+ },
+ {
+  "name": "B1-04-N",
+  "plan": "B1",
+  "no": 4,
+  "hi_there": true,
+  "subject": "The terms matter as much as the price",
+  "file": "tracked-b1/B1-04-N.html",
+  "code": "b1-04",
+  "chars": 12464,
+  "counted_links": 6
+ },
+ {
+  "name": "B1-05",
+  "plan": "B1",
+  "no": 5,
+  "hi_there": false,
+  "subject": "What have the homes you have seen taught you?",
+  "file": "tracked-b1/B1-05.html",
+  "code": "b1-05",
+  "chars": 11230,
+  "counted_links": 7
+ },
+ {
+  "name": "B1-05-N",
+  "plan": "B1",
+  "no": 5,
+  "hi_there": true,
+  "subject": "What have the homes you have seen taught you?",
+  "file": "tracked-b1/B1-05-N.html",
+  "code": "b1-05",
+  "chars": 11218,
+  "counted_links": 7
+ },
+ {
+  "name": "B1-06",
+  "plan": "B1",
+  "no": 6,
+  "hi_there": false,
+  "subject": "Keep looking, change direction, or pause?",
+  "file": "tracked-b1/B1-06.html",
+  "code": "b1-06",
+  "chars": 10338,
+  "counted_links": 5
+ },
+ {
+  "name": "B1-06-N",
+  "plan": "B1",
+  "no": 6,
+  "hi_there": true,
+  "subject": "Keep looking, change direction, or pause?",
+  "file": "tracked-b1/B1-06-N.html",
+  "code": "b1-06",
+  "chars": 10326,
+  "counted_links": 5
+ }
+]
