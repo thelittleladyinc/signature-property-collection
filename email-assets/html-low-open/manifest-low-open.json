@@ -1,0 +1,50 @@
+[
+ {
+  "name": "HV1-01",
+  "plan": "HV1",
+  "no": 1,
+  "day": 0,
+  "hi_there": false,
+  "subject": "I made a page just for your home",
+  "match_subject": "What your home is worth today",
+  "file": "html-low-open/HV1-01.html",
+  "chars": 13384,
+  "code": "hv1m-01"
+ },
+ {
+  "name": "HV1-01-N",
+  "plan": "HV1",
+  "no": 1,
+  "day": 0,
+  "hi_there": true,
+  "subject": "I made a page just for your home",
+  "match_subject": "What your home is worth today",
+  "file": "html-low-open/HV1-01-N.html",
+  "chars": 13372,
+  "code": "hv1m-01"
+ },
+ {
+  "name": "RE1-03",
+  "plan": "RE1",
+  "no": 3,
+  "day": 22,
+  "hi_there": false,
+  "subject": "Where would you move next?",
+  "match_subject": "Buying, selling or both?",
+  "file": "html-low-open/RE1-03.html",
+  "chars": 13691,
+  "code": "re1-d22"
+ },
+ {
+  "name": "RE1-03-N",
+  "plan": "RE1",
+  "no": 3,
+  "day": 22,
+  "hi_there": true,
+  "subject": "Where would you move next?",
+  "match_subject": "Buying, selling or both?",
+  "file": "html-low-open/RE1-03-N.html",
+  "chars": 13679,
+  "code": "re1-d22"
+ }
+]
