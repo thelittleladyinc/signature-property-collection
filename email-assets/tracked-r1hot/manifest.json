@@ -1,0 +1,72 @@
+[
+ {
+  "name": "R1-01",
+  "plan": "R1",
+  "no": 1,
+  "subject": "A quick question about your search",
+  "file": "tracked-r1hot/R1-01.html",
+  "code": "r1-01",
+  "chars": 10185,
+  "counted_links": 5
+ },
+ {
+  "name": "R1-02",
+  "plan": "R1",
+  "no": 2,
+  "subject": "What the listing photos won’t tell you",
+  "file": "tracked-r1hot/R1-02.html",
+  "code": "r1-02",
+  "chars": 10955,
+  "counted_links": 5
+ },
+ {
+  "name": "R1-03",
+  "plan": "R1",
+  "no": 3,
+  "subject": "Which neighborhood fits you?",
+  "file": "tracked-r1hot/R1-03.html",
+  "code": "r1-03",
+  "chars": 11497,
+  "counted_links": 7
+ },
+ {
+  "name": "R1-04",
+  "plan": "R1",
+  "no": 4,
+  "subject": "Want to see a few in person?",
+  "file": "tracked-r1hot/R1-04.html",
+  "code": "r1-04",
+  "chars": 10974,
+  "counted_links": 6
+ },
+ {
+  "name": "R1-05",
+  "plan": "R1",
+  "no": 5,
+  "subject": "What would you change about your search?",
+  "file": "tracked-r1hot/R1-05.html",
+  "code": "r1-05",
+  "chars": 10054,
+  "counted_links": 5
+ },
+ {
+  "name": "HOT-01",
+  "plan": "HOT",
+  "no": 1,
+  "subject": "Next steps toward your purchase",
+  "file": "tracked-r1hot/HOT-01.html",
+  "code": "hot-01",
+  "chars": 11573,
+  "counted_links": 6
+ },
+ {
+  "name": "HOT-02",
+  "plan": "HOT",
+  "no": 2,
+  "subject": "What works for your timing?",
+  "file": "tracked-r1hot/HOT-02.html",
+  "code": "hot-02",
+  "chars": 11204,
+  "counted_links": 5
+ }
+]
