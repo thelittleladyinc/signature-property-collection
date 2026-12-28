@@ -1347,6 +1347,7 @@ exports.handler = async (event) => {
     if (r.ok) return `${head}Working — Google returned ${r.status}.`;
     return `${head}Google says ${r.status}${r.message ? `: ${r.message}` : ""}.`;
   };
+  checks.push(require("./lib/_settings-check").settingsRow());
   checks.push({
     name: "Google Maps key set",
     ok: !!googleKey,
