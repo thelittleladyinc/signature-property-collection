@@ -29,5 +29,5 @@ const unread = MUST_BE_SET.filter((n) => !new RegExp(`\\b${n}\\b`).test(code));
 check("every name on the list is one the functions read", unread.length === 0, unread.join(", "));
 check("/status has the row", fs.readFileSync(`${FN}/site-health.js`, "utf8").includes('require("./lib/_settings-check").settingsRow()'));
 
-console.log(failures ? `\n${failures} failed` : "\nAll passed");
+console.log(failures ? `\n${failures} failed` : "\nAll checks passed.");
 process.exitCode = failures ? 1 : 0;
