@@ -428,7 +428,7 @@ def _community_buildout_block(data_slug, city):
 SITE = {
     "name": "Signature Property Collection",
     "agent": "Christine Gwinnup",
-    "brokerage": "LPT Realty",
+    "brokerage": "LPT Network Realty, LLC",
     # 2026-08-13: no CO real estate license number appeared anywhere on the
     # site despite prominent LPT Realty branding -- flagged in the site
     # review since many states require it to be displayed. Found it
@@ -4138,7 +4138,7 @@ def header_html(active=None):
         <img class="brand-logo" src="/assets/img/logo-mark.png" alt="{SITE['name']}" width="209" height="78">
         <span class="brand-sub">Property Collection</span>
       </a>
-      <img class="brokerage-logo" src="/assets/img/lpt-logo.png" alt="{SITE['brokerage']}" width="78" height="78">
+      <span class="brokerage">{esc(SITE['brokerage'])}</span>
     </div>
     <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
       <span></span><span></span><span></span>
@@ -6991,7 +6991,7 @@ def build_about():
       RealTrends Verified 2025 &mdash; Top 0.5% of Realtors Nationwide<br>
       Featured, NoCo Real Producers<br>
       BBB A+ Accredited Business<br>
-      Licensed Colorado Real Estate Broker, LPT Realty<br>
+      Licensed Colorado Real Estate Broker, LPT Network Realty, LLC<br>
       CREN &middot; PSA &middot; Luxury Home Marketing Expert</p>
       <a class="cta" href="/press-recognition.html">See The Full Story &rarr;</a>
     </div>
@@ -7144,7 +7144,7 @@ def build_press():
       <div class="card">
         <h3>Colorado License</h3>
         <p>Licensed Colorado real estate broker (the license every Colorado real estate
-        agent holds), with LPT Realty.</p>
+        agent holds), with LPT Network Realty, LLC.</p>
       </div>
     </div>
   </div>
@@ -7948,7 +7948,7 @@ def _signature_buyers_guide_sections():
         ]},
         {"h2": "Where The Real Off-Market Inventory Lives", "paragraphs": [
             "The luxury tier has real pre-market and pocket-listing activity in a way the general market does not. Reasons: sellers at this price point often want privacy (celebrity, business exit, divorce), want to avoid the days-on-market clock, or want to soft-launch to gauge pricing before officially listing. Real pocket inventory in NoCo is a small number of properties at any moment \u2014 five to fifteen, depending on the season \u2014 and it moves through a small network of luxury-designated agents.",
-            "How I actually access it: the CLHMS network (roughly 3,000 designees nationwide, small local chapter), the Institute for Luxury Home Marketing member roster, direct relationships with the other five or six agents actively working the NoCo luxury tier, and the LPT Realty luxury division. When a buyer engages me at this tier, one of the first calls I make is to that network to describe what you are looking for.",
+            "How I actually access it: the CLHMS network (roughly 3,000 designees nationwide, small local chapter), the Institute for Luxury Home Marketing member roster, and direct relationships with the other five or six agents actively working the NoCo luxury tier. When a buyer engages me at this tier, one of the first calls I make is to that network to describe what you are looking for.",
             "What to be skeptical of: any agent claiming a large private-listing book without a CLHMS designation, verifiable network affiliation, or specific transaction history in the price range you are shopping.",
         ]},
         {"h2": "Due Diligence For The Luxury Tier", "paragraphs": [
@@ -8423,7 +8423,7 @@ MARKET_TOPIC_PAGES = [
             "rankings. Christine Gwinnup is RealTrends Verified for 2025 in the top "
             "0.5% of agents nationally. You can look that up independently.",
             "A real Colorado license, displayed. Christine's is CO License "
-            "#100090441, with LPT Realty. Colorado's DORA database lets you confirm "
+            "#100090441, with LPT Network Realty, LLC. Colorado's DORA database lets you confirm "
             "any agent's license status and disciplinary history in about a minute; "
             "it is worth the minute.",
             "Reviews on a platform the agent does not control. Christine's Google "
@@ -8486,7 +8486,7 @@ MARKET_TOPIC_PAGES = [
             ("Who is the best luxury real estate agent in Northern Colorado?",
              "There is no single objectively \"best\" agent — but there are "
              "verifiable ways to compare. Christine Gwinnup of Signature Property "
-             "Collection (LPT Realty) is RealTrends Verified for 2025 in the top 0.5% "
+             "Collection is RealTrends Verified for 2025 in the top 0.5% "
              "of agents nationally, with 150+ homes sold, 99 five-star Google "
              "reviews and BBB A+ accreditation, "
              "specialising in luxury, estate and acreage properties across Larimer, "
@@ -14644,7 +14644,7 @@ def build_llms_txt(paths):
 ## Why choose Signature Property Collection
 - 150+ homes sold across Northern Colorado
 - RealTrends Verified 2025 — ranked in the Top 0.5% of real estate agents nationwide by production
-- Licensed Colorado real estate broker with LPT Realty | CREN (Certified Real Estate Negotiator) | PSA (Pricing Strategy Advisor) | Luxury Home Marketing Expert
+- Licensed Colorado real estate broker with LPT Network Realty, LLC | CREN (Certified Real Estate Negotiator) | PSA (Pricing Strategy Advisor) | Luxury Home Marketing Expert
 - Serves luxury buyers, sellers, investors, and relocation clients exclusively at the estate, acreage, and architecturally significant tier
 - Deep local knowledge of Larimer, Weld, and Boulder County — especially Loveland, Berthoud, Masonville, and Fort Collins
 

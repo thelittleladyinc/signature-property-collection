@@ -67,7 +67,7 @@ function footerHtml(alert) {
   const postal = String(process.env.ALERT_MAILING_ADDRESS || "").trim();
   return `<p style="color:#999;font-size:12px;margin-top:28px;line-height:1.5">` +
     `You asked for these alerts on my website.<br>` +
-    `Christine Gwinnup · LPT Realty · <a href="tel:+13037094262" style="color:#999">303-709-4262</a> · ` +
+    `Christine Gwinnup · LPT Network Realty, LLC · <a href="tel:+13037094262" style="color:#999">303-709-4262</a> · ` +
     `<a href="${SITE}" style="color:#999">signaturepropertycollection.com</a><br>` +
     (postal ? `${esc(postal)}<br>` : "") +
     `Listing information from IRES MLS, deemed reliable but not guaranteed. Equal Housing Opportunity.<br>` +

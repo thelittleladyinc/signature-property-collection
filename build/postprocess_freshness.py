@@ -177,7 +177,7 @@ def _blank(text: str) -> str:
 # the comparison only; the page written out is always the fresh build. Positional
 # date restoration stays safe because no date field is touched here.
 _OLD_ADDRESS = r"2411 Glade Rd, Loveland, CO 80538"
-_NEW_NAP = (r"Christine Gwinnup (?:&middot;|·) LPT Realty (?:&middot;|·) "
+_NEW_NAP = (r"Christine Gwinnup (?:&middot;|·) (?:LPT Realty|LPT Network Realty, LLC) (?:&middot;|·) "
             r"303-709-4262 (?:&middot;|·) Serving Northern Colorado")
 
 
