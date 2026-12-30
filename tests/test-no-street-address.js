@@ -3,7 +3,7 @@
 // 2026-09-26 (Christine): she does not want her street address shown anywhere on
 // the site. Colorado advertising rules require the brokerage name, not an address,
 // so the footer and the Contact card now read
-// "Christine Gwinnup · LPT Realty · 303-709-4262 · Serving Northern Colorado" (the
+// "Christine Gwinnup · LPT Network Realty, LLC · 303-709-4262 · Serving Northern Colorado" (the
 // June 2026 luxury report's sign-off ends "· Serving Northern Colorado"), and
 // the RealEstateAgent schema carries a city/region-only PostalAddress.
 //
@@ -30,7 +30,7 @@ function walk(dir, out = []) {
 const files = walk(path.join(ROOT, "site"));
 for (const s of ["_listing-page-shell.html", "_listing-page-shell-tllsh.html"]) files.push(path.join(ROOT, "netlify", "functions", "lib", s));
 const ADDRESS = /2411\s+Glade\s+R(?:oa)?d/i;
-const NAP = "Christine Gwinnup &middot; LPT Realty &middot; 303-709-4262 &middot; Serving Northern Colorado";
+const NAP = "Christine Gwinnup &middot; LPT Network Realty, LLC &middot; 303-709-4262 &middot; Serving Northern Colorado";
 
 const withAddress = [], noSchemaZip = [], missingNap = [];
 for (const f of files) {

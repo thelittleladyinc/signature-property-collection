@@ -11,18 +11,18 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://signaturepropertycollection.com/communities/loveland/downtown-loveland-real-estate.html">
 <meta property="og:image" content="https://signaturepropertycollection.com/assets/img/og-card.png">
-<meta property="og:updated_time" content="2026-11-23">
+<meta property="og:updated_time" content="2026-12-30">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Downtown Loveland: Lofts, Historic Homes &amp; The 4th Street Core">
 <meta name="twitter:description" content="Buying in downtown Loveland — live/work lofts, historic bungalows and the walkable 4th Street core">
-<meta name="last-modified" content="2026-11-23">
+<meta name="last-modified" content="2026-12-30">
 <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#141415">
-<!-- Self-hosted fonts (2026-08-20, see the header in build/assets/css/style.8ddf196d.css).
+<!-- Self-hosted fonts (2026-08-20, see the header in build/assets/css/style.1bd964fc.css).
      Only the two faces that render above-the-fold text (hero serif, body sans)
      are preloaded: preloading all ten would crowd the CSS on slow links.
      `crossorigin` is required on font preloads even same-origin, or the
@@ -243,14 +243,15 @@ a { color: inherit; text-decoration: none; }
 .brand-logo { height: 26px; width: auto; display: block; filter: brightness(0) invert(1); }
 .brand-mark { font-family: var(--font-script); font-size: 30px; line-height: 1; color: var(--white); }
 .brand-sub { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; color: var(--charcoal); }
-.brokerage { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; border-left: 1px solid rgba(255,255,255,.5); padding-left: 14px; margin-left: 4px; opacity: .95; }
-/* 2026-08-13: replaced the plain-text "LPT Realty" brokerage label in the
-   header with the real LPT Realty logo (transparent PNG, any-color source
-   per Christine — inverted to white here to match .brand-logo's existing
-   treatment so both marks read consistently on the dark header). Same
-   left-border divider and spacing the text version used, so the swap
-   didn't change the header's layout. */
-.brokerage-logo { height: 30px; width: auto; display: block; filter: brightness(0) invert(1); opacity: .95; border-left: 1px solid rgba(255,255,255,.5); padding-left: 14px; margin-left: 4px; }
+/* Brokerage legal name as text, not the former brokerage mark. Keep the full
+   firm name readable, including when the navigation collapses on phones. */
+.brokerage { display: block; color: var(--charcoal); font-size: 11px; font-weight: 600; line-height: 1.2; max-width: 114px; border-left: 1px solid rgba(255,255,255,.5); padding-left: 10px; margin-left: 0; }
+@media (max-width: 450px) {
+  .site-header .wrap { gap: 8px; }
+  .brand { gap: 8px; }
+  .brokerage { max-width: 94px; padding-left: 8px; font-size: 10px; }
+}
+@media (max-width: 360px) { .brand-monogram-badge { display: none; } }
 
 nav.primary-nav { display: flex; gap: 28px; }
 nav.primary-nav a {
@@ -510,6 +511,8 @@ h2.section-title {
 @media (max-width: 900px) {
   .grid-3 { grid-template-columns: 1fr; }
   .grid-2 { grid-template-columns: 1fr; }
+}
+@media (max-width: 1100px) {
   .nav-toggle { display: flex; }
   nav.primary-nav {
     display: none;
@@ -1598,7 +1601,7 @@ a.ra-link:focus-visible { outline: 2px solid var(--deep-mauve); outline-offset: 
 @media (prefers-reduced-motion: reduce) { .ra-link { transition: none; } }
 </style>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "@id": "https://signaturepropertycollection.com/#christine-gwinnup", "name": "Christine Gwinnup", "url": "https://signaturepropertycollection.com/", "image": "https://signaturepropertycollection.com/assets/img/logo-full.png", "telephone": "303-709-4262", "email": "thelittleladyinc@gmail.com", "priceRange": "$$$$", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "08:00", "closes": "20:00"}], "worksFor": {"@type": "Organization", "name": "LPT Realty"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Adams County"}, {"@type": "AdministrativeArea", "name": "Arapahoe County"}, {"@type": "AdministrativeArea", "name": "Boulder County"}, {"@type": "AdministrativeArea", "name": "Broomfield County"}, {"@type": "AdministrativeArea", "name": "Denver County"}, {"@type": "AdministrativeArea", "name": "Jefferson County"}, {"@type": "AdministrativeArea", "name": "Larimer County"}, {"@type": "AdministrativeArea", "name": "Morgan County"}, {"@type": "AdministrativeArea", "name": "Weld County"}], "sameAs": ["https://www.facebook.com/thelittleladysellshomes/", "https://www.instagram.com/thelittleladysellshomes/", "https://www.linkedin.com/in/thelittleladysellshomes/", "https://www.youtube.com/@thelittleladysellshomes", "https://www.tiktok.com/@thelittleladysellshomes", "https://www.pinterest.com/THELITTLELADYSELLSHOMES/", "https://www.zillow.com/profile/TheLittleLady", "https://www.bbb.org/us/co/loveland/profile/real-estate-agent/christine-gwinnup-the-little-lady-sells-homes-0805-46149390", "https://www.yelp.com/biz/christine-gwinnup-the-little-lady-sells-homes-loveland-2", "https://christinegwinnup.lpt.com/", "https://www.thelittleladysellshomes.com/"], "knowsAbout": ["Luxury real estate", "Relocation to Northern Colorado", "Acreage and horse property", "Downsizing", "Estate homes", "New construction", "Land development", "Multi-generational homes", "Retirement relocation", "Expired listings", "Home valuation", "Real estate negotiation"], "geo": {"@type": "GeoCoordinates", "latitude": 40.3978, "longitude": -105.075}, "address": {"@type": "PostalAddress", "addressLocality": "Loveland", "addressRegion": "CO", "addressCountry": "US"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "@id": "https://signaturepropertycollection.com/#christine-gwinnup", "name": "Christine Gwinnup", "url": "https://signaturepropertycollection.com/", "image": "https://signaturepropertycollection.com/assets/img/logo-full.png", "telephone": "303-709-4262", "email": "thelittleladyinc@gmail.com", "priceRange": "$$$$", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "08:00", "closes": "20:00"}], "worksFor": {"@type": "Organization", "name": "LPT Network Realty, LLC"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Adams County"}, {"@type": "AdministrativeArea", "name": "Arapahoe County"}, {"@type": "AdministrativeArea", "name": "Boulder County"}, {"@type": "AdministrativeArea", "name": "Broomfield County"}, {"@type": "AdministrativeArea", "name": "Denver County"}, {"@type": "AdministrativeArea", "name": "Jefferson County"}, {"@type": "AdministrativeArea", "name": "Larimer County"}, {"@type": "AdministrativeArea", "name": "Morgan County"}, {"@type": "AdministrativeArea", "name": "Weld County"}], "sameAs": ["https://www.facebook.com/thelittleladysellshomes/", "https://www.instagram.com/thelittleladysellshomes/", "https://www.linkedin.com/in/thelittleladysellshomes/", "https://www.youtube.com/@thelittleladysellshomes", "https://www.tiktok.com/@thelittleladysellshomes", "https://www.pinterest.com/THELITTLELADYSELLSHOMES/", "https://www.zillow.com/profile/TheLittleLady", "https://www.bbb.org/us/co/loveland/profile/real-estate-agent/christine-gwinnup-the-little-lady-sells-homes-0805-46149390", "https://www.yelp.com/biz/christine-gwinnup-the-little-lady-sells-homes-loveland-2", "https://christinegwinnup.lpt.com/", "https://www.thelittleladysellshomes.com/"], "knowsAbout": ["Luxury real estate", "Relocation to Northern Colorado", "Acreage and horse property", "Downsizing", "Estate homes", "New construction", "Land development", "Multi-generational homes", "Retirement relocation", "Expired listings", "Home valuation", "Real estate negotiation"], "geo": {"@type": "GeoCoordinates", "latitude": 40.3978, "longitude": -105.075}, "address": {"@type": "PostalAddress", "addressLocality": "Loveland", "addressRegion": "CO", "addressCountry": "US"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://signaturepropertycollection.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "Communities", "item": "https://signaturepropertycollection.com/communities/index.html"}, {"@type": "ListItem", "position": 3, "name": "Loveland", "item": "https://signaturepropertycollection.com/communities/larimer/loveland.html"}, {"@type": "ListItem", "position": 4, "name": "Downtown Loveland: Lofts, Historic Homes & The 4th Street Core"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can you buy a loft or condo in downtown Loveland?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Most of the attached housing in the core came out of redevelopment \u2014 Artspace Loveland Lofts on West 3rd Street holds 30 live/work units, the restored Feed & Grain adds nine more, and The Gallery Flats is a five-storey, 66-unit building in the core. Inventory is thin because the total number of units is small, not because nothing sells."}}, {"@type": "Question", "name": "What should I check before buying an older home near downtown Loveland?", "acceptedAnswer": {"@type": "Answer", "text": "Have the sewer lateral scoped, and have the electrical and supply plumbing looked at specifically rather than generally. Homes on the blocks around 4th Street can carry knob-and-tube wiring, galvanised or cast-iron supply lines, unpermitted basement finishes and a sewer line of unknown age under mature trees. These are normal for the age and all of them are cheaper to find before closing."}}, {"@type": "Question", "name": "Is downtown Loveland walkable?", "acceptedAnswer": {"@type": "Answer", "text": "Genuinely, yes \u2014 which is unusual for a Northern Colorado city of this size. The 4th Street core has restaurants, the Rialto Theater, galleries and shops within a few blocks, and Lake Loveland and Benson Sculpture Garden are close by. The trade is event traffic, shared parking, and garages that are often detached or off an alley."}}, {"@type": "Question", "name": "Is downtown Loveland a good investment?", "acceptedAnswer": {"@type": "Answer", "text": "It behaves differently from the rest of the city, which is the point: a limited number of units in a walkable core does not get built again, so supply stays tight. That cuts both ways \u2014 it supports value and it means you may wait for the right one. Anyone quoting you a confident appreciation figure for a market this small is guessing."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ImageObject", "contentUrl": "https://signaturepropertycollection.com/assets/img/communities/downtown-loveland.jpg", "caption": "Historic 4th Street in downtown Loveland, Colorado \u2014 the brick storefronts between Lincoln and Cleveland, with one of the city's bronze sculptures on the sidewalk.", "description": "Two-storey historic brick commercial buildings along 4th Street in downtown Loveland, with parked cars and a bronze sculpture of a cameraman on the sidewalk", "width": 1600, "height": 900, "representativeOfPage": true, "creditText": "Christine Gwinnup", "copyrightNotice": "Christine Gwinnup", "creator": {"@type": "Person", "name": "Christine Gwinnup"}, "contentLocation": {"@type": "Place", "name": "Downtown Loveland", "geo": {"@type": "GeoCoordinates", "latitude": 40.3977, "longitude": -105.0758}}}</script>
@@ -1619,7 +1622,7 @@ a.ra-link:focus-visible { outline: 2px solid var(--deep-mauve); outline-offset: 
         <img class="brand-logo" src="/assets/img/logo-mark.png" alt="Signature Property Collection" width="209" height="78">
         <span class="brand-sub">Property Collection</span>
       </a>
-      <img class="brokerage-logo" src="/assets/img/lpt-logo.png" alt="LPT Realty" width="78" height="78">
+      <span class="brokerage">LPT Network Realty, LLC</span>
     </div>
     <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
       <span></span><span></span><span></span>
@@ -2062,7 +2065,7 @@ window.__ytPlay = function (b) {
       <div>
         <h2 class="footer-col-title">Signature Property Collection</h2>
         <p style="max-width:340px;color:rgba(255,255,255,.7);line-height:1.6">
-          Christine Gwinnup &middot; LPT Realty<br>
+          Christine Gwinnup &middot; LPT Network Realty, LLC<br>
           Luxury homes, acreage and estate property across Northern Colorado &mdash;
           Denver north through Larimer and Weld counties.
         </p>
@@ -2112,7 +2115,7 @@ window.__ytPlay = function (b) {
           <li><a href="tel:3037094262" data-contact="call">303-709-4262</a></li>
           <li><a href="sms:3037094262" data-contact="text">Text 303-709-4262</a></li>
           <li><a href="mailto:thelittleladyinc@gmail.com" data-contact="email">thelittleladyinc@gmail.com</a></li>
-          <li>Christine Gwinnup &middot; LPT Realty &middot; 303-709-4262 &middot; Serving Northern Colorado</li>
+          <li>Christine Gwinnup &middot; LPT Network Realty, LLC &middot; 303-709-4262 &middot; Serving Northern Colorado</li>
           <li><a href="https://www.facebook.com/thelittleladysellshomes/" target="_blank" rel="noopener">Facebook</a></li>
         <li><a href="https://www.instagram.com/thelittleladysellshomes/" target="_blank" rel="noopener">Instagram</a></li>
         <li><a href="https://www.linkedin.com/in/thelittleladysellshomes/" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -2124,7 +2127,7 @@ window.__ytPlay = function (b) {
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 Signature Property Collection &middot; Christine Gwinnup, LPT Realty &middot; CO License #100090441. All information deemed reliable but not guaranteed.
+      <span>&copy; 2026 Signature Property Collection &middot; Christine Gwinnup, LPT Network Realty, LLC &middot; CO License #100090441. All information deemed reliable but not guaranteed.
       &middot; <a href="https://www.thelittleladysellshomes.com/privacy-policy.html" style="text-decoration:underline">Privacy Policy</a>
       &middot; <a href="https://www.thelittleladysellshomes.com/terms-of-service.html" style="text-decoration:underline">Terms of Service</a>
       &middot; <a href="https://www.thelittleladysellshomes.com/accessibility.html" style="text-decoration:underline">Accessibility</a>

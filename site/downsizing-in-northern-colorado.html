@@ -11,18 +11,18 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.thelittleladysellshomes.com/downsizing-in-northern-colorado.html">
 <meta property="og:image" content="https://signaturepropertycollection.com/assets/img/og-card.png">
-<meta property="og:updated_time" content="2026-11-23">
+<meta property="og:updated_time" content="2026-12-30">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Downsizing In Northern Colorado: Ranch Homes, Patio Homes &amp; 55+">
 <meta name="twitter:description" content="How to downsize in Northern Colorado — whether to sell or buy first, what smaller homes actually cost with HOA, and the 55+ options. From Christine Gwinnup.">
-<meta name="last-modified" content="2026-11-23">
+<meta name="last-modified" content="2026-12-30">
 <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#141415">
-<!-- Self-hosted fonts (2026-08-20, see the header in build/assets/css/style.8ddf196d.css).
+<!-- Self-hosted fonts (2026-08-20, see the header in build/assets/css/style.1bd964fc.css).
      Only the two faces that render above-the-fold text (hero serif, body sans)
      are preloaded: preloading all ten would crowd the CSS on slow links.
      `crossorigin` is required on font preloads even same-origin, or the
@@ -243,14 +243,15 @@ a { color: inherit; text-decoration: none; }
 .brand-logo { height: 26px; width: auto; display: block; filter: brightness(0) invert(1); }
 .brand-mark { font-family: var(--font-script); font-size: 30px; line-height: 1; color: var(--white); }
 .brand-sub { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; color: var(--charcoal); }
-.brokerage { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; border-left: 1px solid rgba(255,255,255,.5); padding-left: 14px; margin-left: 4px; opacity: .95; }
-/* 2026-08-13: replaced the plain-text "LPT Realty" brokerage label in the
-   header with the real LPT Realty logo (transparent PNG, any-color source
-   per Christine — inverted to white here to match .brand-logo's existing
-   treatment so both marks read consistently on the dark header). Same
-   left-border divider and spacing the text version used, so the swap
-   didn't change the header's layout. */
-.brokerage-logo { height: 30px; width: auto; display: block; filter: brightness(0) invert(1); opacity: .95; border-left: 1px solid rgba(255,255,255,.5); padding-left: 14px; margin-left: 4px; }
+/* Brokerage legal name as text, not the former brokerage mark. Keep the full
+   firm name readable, including when the navigation collapses on phones. */
+.brokerage { display: block; color: var(--charcoal); font-size: 11px; font-weight: 600; line-height: 1.2; max-width: 114px; border-left: 1px solid rgba(255,255,255,.5); padding-left: 10px; margin-left: 0; }
+@media (max-width: 450px) {
+  .site-header .wrap { gap: 8px; }
+  .brand { gap: 8px; }
+  .brokerage { max-width: 94px; padding-left: 8px; font-size: 10px; }
+}
+@media (max-width: 360px) { .brand-monogram-badge { display: none; } }
 
 nav.primary-nav { display: flex; gap: 28px; }
 nav.primary-nav a {
@@ -510,6 +511,8 @@ h2.section-title {
 @media (max-width: 900px) {
   .grid-3 { grid-template-columns: 1fr; }
   .grid-2 { grid-template-columns: 1fr; }
+}
+@media (max-width: 1100px) {
   .nav-toggle { display: flex; }
   nav.primary-nav {
     display: none;
@@ -1598,7 +1601,7 @@ a.ra-link:focus-visible { outline: 2px solid var(--deep-mauve); outline-offset: 
 @media (prefers-reduced-motion: reduce) { .ra-link { transition: none; } }
 </style>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "@id": "https://signaturepropertycollection.com/#christine-gwinnup", "name": "Christine Gwinnup", "url": "https://signaturepropertycollection.com/", "image": "https://signaturepropertycollection.com/assets/img/logo-full.png", "telephone": "303-709-4262", "email": "thelittleladyinc@gmail.com", "priceRange": "$$$$", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "08:00", "closes": "20:00"}], "worksFor": {"@type": "Organization", "name": "LPT Realty"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Adams County"}, {"@type": "AdministrativeArea", "name": "Arapahoe County"}, {"@type": "AdministrativeArea", "name": "Boulder County"}, {"@type": "AdministrativeArea", "name": "Broomfield County"}, {"@type": "AdministrativeArea", "name": "Denver County"}, {"@type": "AdministrativeArea", "name": "Jefferson County"}, {"@type": "AdministrativeArea", "name": "Larimer County"}, {"@type": "AdministrativeArea", "name": "Morgan County"}, {"@type": "AdministrativeArea", "name": "Weld County"}], "sameAs": ["https://www.facebook.com/thelittleladysellshomes/", "https://www.instagram.com/thelittleladysellshomes/", "https://www.linkedin.com/in/thelittleladysellshomes/", "https://www.youtube.com/@thelittleladysellshomes", "https://www.tiktok.com/@thelittleladysellshomes", "https://www.pinterest.com/THELITTLELADYSELLSHOMES/", "https://www.zillow.com/profile/TheLittleLady", "https://www.bbb.org/us/co/loveland/profile/real-estate-agent/christine-gwinnup-the-little-lady-sells-homes-0805-46149390", "https://www.yelp.com/biz/christine-gwinnup-the-little-lady-sells-homes-loveland-2", "https://christinegwinnup.lpt.com/", "https://www.thelittleladysellshomes.com/"], "knowsAbout": ["Luxury real estate", "Relocation to Northern Colorado", "Acreage and horse property", "Downsizing", "Estate homes", "New construction", "Land development", "Multi-generational homes", "Retirement relocation", "Expired listings", "Home valuation", "Real estate negotiation"], "geo": {"@type": "GeoCoordinates", "latitude": 40.3978, "longitude": -105.075}, "address": {"@type": "PostalAddress", "addressLocality": "Loveland", "addressRegion": "CO", "addressCountry": "US"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "@id": "https://signaturepropertycollection.com/#christine-gwinnup", "name": "Christine Gwinnup", "url": "https://signaturepropertycollection.com/", "image": "https://signaturepropertycollection.com/assets/img/logo-full.png", "telephone": "303-709-4262", "email": "thelittleladyinc@gmail.com", "priceRange": "$$$$", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "08:00", "closes": "20:00"}], "worksFor": {"@type": "Organization", "name": "LPT Network Realty, LLC"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Adams County"}, {"@type": "AdministrativeArea", "name": "Arapahoe County"}, {"@type": "AdministrativeArea", "name": "Boulder County"}, {"@type": "AdministrativeArea", "name": "Broomfield County"}, {"@type": "AdministrativeArea", "name": "Denver County"}, {"@type": "AdministrativeArea", "name": "Jefferson County"}, {"@type": "AdministrativeArea", "name": "Larimer County"}, {"@type": "AdministrativeArea", "name": "Morgan County"}, {"@type": "AdministrativeArea", "name": "Weld County"}], "sameAs": ["https://www.facebook.com/thelittleladysellshomes/", "https://www.instagram.com/thelittleladysellshomes/", "https://www.linkedin.com/in/thelittleladysellshomes/", "https://www.youtube.com/@thelittleladysellshomes", "https://www.tiktok.com/@thelittleladysellshomes", "https://www.pinterest.com/THELITTLELADYSELLSHOMES/", "https://www.zillow.com/profile/TheLittleLady", "https://www.bbb.org/us/co/loveland/profile/real-estate-agent/christine-gwinnup-the-little-lady-sells-homes-0805-46149390", "https://www.yelp.com/biz/christine-gwinnup-the-little-lady-sells-homes-loveland-2", "https://christinegwinnup.lpt.com/", "https://www.thelittleladysellshomes.com/"], "knowsAbout": ["Luxury real estate", "Relocation to Northern Colorado", "Acreage and horse property", "Downsizing", "Estate homes", "New construction", "Land development", "Multi-generational homes", "Retirement relocation", "Expired listings", "Home valuation", "Real estate negotiation"], "geo": {"@type": "GeoCoordinates", "latitude": 40.3978, "longitude": -105.075}, "address": {"@type": "PostalAddress", "addressLocality": "Loveland", "addressRegion": "CO", "addressCountry": "US"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://signaturepropertycollection.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "Downsizing In Northern Colorado"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is now a good time to downsize in Northern Colorado?", "acceptedAnswer": {"@type": "Answer", "text": "It depends far more on your own numbers than on the market's. The question that matters is what your current home would sell for against what the smaller one costs, plus the HOA you may be taking on \u2014 and in this market a newer, smaller home often costs more per square foot than the larger older one you are leaving. Run those two figures before anything else; if the gap does not work, timing will not fix it."}}, {"@type": "Question", "name": "Should I sell my current home first or buy the smaller one first?", "acceptedAnswer": {"@type": "Answer", "text": "Most downsizers should sell first, because buying first usually means either a bridge loan or an offer contingent on your sale \u2014 and in a normal market a contingent offer competes badly. Selling first is stronger and cheaper, and the gap can be handled with a rent-back from your buyer, which is common and worth negotiating for. If you genuinely cannot move twice, that changes the plan and is worth talking through before you list."}}, {"@type": "Question", "name": "What kind of smaller homes are actually available in Northern Colorado?", "acceptedAnswer": {"@type": "Answer", "text": "Three broad options. Ranch and main-floor-primary homes in established neighborhoods, which is what most people mean by downsizing here. Patio homes and townhomes where an HOA takes over the yard and the snow. And 55+ active-adult communities \u2014 Trilogy by Shea Homes at Kinston in Loveland's Centerra is a planned 550-home community with a first phase of roughly 149 homesites and a wellness club including a pool and pickleball courts."}}, {"@type": "Question", "name": "Will I pay capital gains tax when I sell the home I have lived in for years?", "acceptedAnswer": {"@type": "Answer", "text": "Often not, but do not take that from a website. Federal rules allow a significant exclusion of gain on a primary residence when you meet the ownership and use tests, and many long-term owners fall inside it. Whether YOU do depends on your basis, improvements, any period the home was rented, and your filing status. Ask your CPA before you list, not after you close \u2014 the answer occasionally changes the timing."}}, {"@type": "Question", "name": "Is a smaller home really cheaper to own?", "acceptedAnswer": {"@type": "Answer", "text": "Not automatically, and this is where downsizers get caught. Utilities and maintenance usually drop. But an HOA of two to four hundred a month, a newer home's higher price per square foot, and property tax on a higher assessed value can eat the difference. The honest way to decide is to compare total monthly cost on both, not purchase price."}}, {"@type": "Question", "name": "What do I do with forty years of belongings?", "acceptedAnswer": {"@type": "Answer", "text": "Start earlier than feels necessary, and start with the rooms you do not use. The practical order that works: decide what furniture fits the new floor plan first, then work outward, because a room-by-room sort with no destination in mind stalls. Estate-sale companies and senior-move managers exist for exactly this and are worth the money if the volume is large."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "How I Made My House Fit My Life! Is It Time For A Ranch Home?", "description": "Christine Gwinnup on downsizing into a ranch home in Northern Colorado, and how to tell when it is time.", "thumbnailUrl": "https://i.ytimg.com/vi/xiEklJtZUrk/maxresdefault.jpg", "embedUrl": "https://www.youtube-nocookie.com/embed/xiEklJtZUrk", "contentUrl": "https://www.youtube.com/watch?v=xiEklJtZUrk", "publisher": {"@id": "https://signaturepropertycollection.com/#christine-gwinnup"}}</script>
@@ -1619,7 +1622,7 @@ a.ra-link:focus-visible { outline: 2px solid var(--deep-mauve); outline-offset: 
         <img class="brand-logo" src="/assets/img/logo-mark.png" alt="Signature Property Collection" width="209" height="78">
         <span class="brand-sub">Property Collection</span>
       </a>
-      <img class="brokerage-logo" src="/assets/img/lpt-logo.png" alt="LPT Realty" width="78" height="78">
+      <span class="brokerage">LPT Network Realty, LLC</span>
     </div>
     <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
       <span></span><span></span><span></span>
@@ -1789,7 +1792,7 @@ window.__ytPlay = function (b) {
       <div>
         <h2 class="footer-col-title">Signature Property Collection</h2>
         <p style="max-width:340px;color:rgba(255,255,255,.7);line-height:1.6">
-          Christine Gwinnup &middot; LPT Realty<br>
+          Christine Gwinnup &middot; LPT Network Realty, LLC<br>
           Luxury homes, acreage and estate property across Northern Colorado &mdash;
           Denver north through Larimer and Weld counties.
         </p>
@@ -1839,7 +1842,7 @@ window.__ytPlay = function (b) {
           <li><a href="tel:3037094262" data-contact="call">303-709-4262</a></li>
           <li><a href="sms:3037094262" data-contact="text">Text 303-709-4262</a></li>
           <li><a href="mailto:thelittleladyinc@gmail.com" data-contact="email">thelittleladyinc@gmail.com</a></li>
-          <li>Christine Gwinnup &middot; LPT Realty &middot; 303-709-4262 &middot; Serving Northern Colorado</li>
+          <li>Christine Gwinnup &middot; LPT Network Realty, LLC &middot; 303-709-4262 &middot; Serving Northern Colorado</li>
           <li><a href="https://www.facebook.com/thelittleladysellshomes/" target="_blank" rel="noopener">Facebook</a></li>
         <li><a href="https://www.instagram.com/thelittleladysellshomes/" target="_blank" rel="noopener">Instagram</a></li>
         <li><a href="https://www.linkedin.com/in/thelittleladysellshomes/" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -1851,7 +1854,7 @@ window.__ytPlay = function (b) {
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 Signature Property Collection &middot; Christine Gwinnup, LPT Realty &middot; CO License #100090441. All information deemed reliable but not guaranteed.
+      <span>&copy; 2026 Signature Property Collection &middot; Christine Gwinnup, LPT Network Realty, LLC &middot; CO License #100090441. All information deemed reliable but not guaranteed.
       &middot; <a href="https://www.thelittleladysellshomes.com/privacy-policy.html" style="text-decoration:underline">Privacy Policy</a>
       &middot; <a href="https://www.thelittleladysellshomes.com/terms-of-service.html" style="text-decoration:underline">Terms of Service</a>
       &middot; <a href="https://www.thelittleladysellshomes.com/accessibility.html" style="text-decoration:underline">Accessibility</a>
